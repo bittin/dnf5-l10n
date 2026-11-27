@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-23 14:41+0000\n"
-"PO-Revision-Date: 2026-11-21 13:18+0000\n"
+"PO-Revision-Date: 2026-11-28 15:18+0000\n"
 "Last-Translator: Tomasz Bojanowski <tomasz@bojanowski.me>\n"
 "Language-Team: Polish <https://translate.fedoraproject.org/projects/dnf5/"
 "dnf5/pl/>\n"
@@ -437,29 +437,27 @@ msgstr "Sprawdzanie wykryło {} problemów w {} pakietach"
 
 #: commands/clean/clean.cpp:52
 msgid "Delete all cached data from the repositories cache"
-msgstr ""
+msgstr "Usuń wszystkie dane z pamięci podręcznej repozytoriów"
 
 #: commands/clean/clean.cpp:53
-#, fuzzy
-#| msgid "List packages recently added into the repositories."
 msgid "Delete packages from the repositories cache"
-msgstr "Wyświetl listę pakietów ostatnio dodanych do repozytoriów."
+msgstr "Usuń pakiety z pamięci podręcznej repozytoriów"
 
 #: commands/clean/clean.cpp:55
 msgid "Delete the metadata and dbcache from the repositories cache"
-msgstr ""
+msgstr "Usuń metadane i dbcache z pamięci podręcznej repozytoriów"
 
 #: commands/clean/clean.cpp:57
 msgid "Delete dbcache from the repositories cache"
-msgstr ""
+msgstr "Usuń dbcache z pamięci podręcznej repozytoriów"
 
 #: commands/clean/clean.cpp:58
 msgid "Mark the repositories cache as expired"
-msgstr ""
+msgstr "Oznacz pamięć podręczną repozytoriów jako wygasłą"
 
 #: commands/clean/clean.cpp:76
 msgid "Remove or expire cached data"
-msgstr ""
+msgstr "Usuń lub unieważnij dane w pamięci podręcznej"
 
 #: commands/clean/clean.cpp:91
 #, c++-format
@@ -475,7 +473,7 @@ msgstr "Nieznany typ pamięci podręcznej „{0}”. Obsługiwane typy: {1}"
 #: commands/clean/clean.cpp:123
 #, c++-format
 msgid "{:15} ({})"
-msgstr ""
+msgstr "{:15} ({})"
 
 #: commands/clean/clean.cpp:167
 #, c++-format
@@ -499,18 +497,18 @@ msgstr "Nie można iterować katalogu pamięci podręcznej „{}”: {}"
 #, c++-format
 msgid "{} file"
 msgid_plural "{} files"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "{} plik"
+msgstr[1] "{} pliki"
+msgstr[2] "{} plików"
 
 #. Note for translators: The argument is a counter.
 #: commands/clean/clean.cpp:193
 #, c++-format
 msgid "{} directory"
 msgid_plural "{} directories"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "{} katalog"
+msgstr[1] "{} katalogi"
+msgstr[2] "{} katalogów"
 
 #. Note for translators: The first two arguments are "{} files" and
 #. "{} directories" translated above. The third and forth arguments are
@@ -520,9 +518,9 @@ msgstr[2] ""
 #, c++-format
 msgid "Removed {}, {} (total of {:.0f} {:s}). {} error occurred."
 msgid_plural "Removed {}, {} (total of {:.0f} {:s}). {} errors occurred."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Usunięto {}, {} (łącznie {:.0f} {:s}). Wystąpił {} błąd."
+msgstr[1] "Usunięto {}, {} (łącznie {:.0f} {:s}). Wystąpiły {} błędy."
+msgstr[2] "Usunięto {}, {} (łącznie {:.0f} {:s}). Wystąpiło {} błędów."
 
 #: commands/debuginfo-install/debuginfo-install.cpp:45
 msgid "Install debuginfo packages."
@@ -1107,7 +1105,7 @@ msgstr "Wyświetl dzienniki z poprzednich transakcji offline"
 msgid ""
 "Which log to show. Run without any arguments to get a list of available logs."
 msgstr ""
-"Który dziennik pokazać. Uruchom bez żadnych argumentów, aby uzyskać listę "
+"Który dziennik wyświetlić. Uruchom bez żadnych argumentów, aby uzyskać listę "
 "dostępnych dzienników."
 
 #: commands/offline/offline.cpp:817
