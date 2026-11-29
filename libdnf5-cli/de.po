@@ -4,7 +4,7 @@
 # Dennis Koerner <dennis@bumblebeeman.dev>, 2024.
 # Weblate Translation Memory <noreply-mt-weblate-translation-memory@weblate.org>, 2024, 2026.
 # Fabio D <fabio1977@arcor.de>, 2024.
-# Ettore Atalan <atalanttore@googlemail.com>, 2024, 2025.
+# Ettore Atalan <atalanttore@googlemail.com>, 2024, 2025, 2026.
 # Mario Blättermann <mario.blaettermann@gmail.com>, 2025, 2026.
 # Moritz Baumann <codemonkey@landkeks.de>, 2026.
 msgid ""
@@ -13,8 +13,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-23 14:41+0000\n"
 "PO-Revision-Date: 2026-11-30 12:20+0000\n"
-"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
-"memory@weblate.org>\n"
+"Last-Translator: Ettore Atalan <atalanttore@googlemail.com>\n"
 "Language-Team: German <https://translate.fedoraproject.org/projects/dnf5/"
 "libdnf5-cli/de/>\n"
 "Language: de\n"
@@ -276,23 +275,19 @@ msgstr "Pakete"
 
 #: output/status.cpp:74
 msgid "user-installed"
-msgstr ""
+msgstr "vom Benutzer installiert"
 
 #: output/status.cpp:84
 msgid "Installed Size"
-msgstr "Installationsgröße"
+msgstr "Installierte Größe"
 
 #: output/status.cpp:90
-#, fuzzy
-#| msgid "Repository"
 msgid "Enabled Repositories"
-msgstr "Paketquelle"
+msgstr "Aktivierte Paketquellen"
 
 #: output/status.cpp:101
-#, fuzzy
-#| msgid "Transaction Summary:\n"
 msgid "Last Transaction"
-msgstr "Transaktionszusammenfassung:\n"
+msgstr "Letzte Transaktion"
 
 #: output/transaction_table.cpp:129
 msgid "Transaction Summary:\n"
@@ -462,10 +457,8 @@ msgid "Upgrading groups:"
 msgstr "Gruppen werden aktualisiert:"
 
 #: output/transaction_table.cpp:631
-#, fuzzy
-#| msgid "Changing reason:"
 msgid "Changing reason of installed groups:"
-msgstr "Grund wird geändert:"
+msgstr "Änderungsgrund für installierte Gruppen:"
 
 #: output/transaction_table.cpp:658
 msgid "Installing environmental groups:"
@@ -527,7 +520,7 @@ msgstr "Transaktionszusammenfassung:\n"
 
 #: output/transactioninfo.cpp:99
 msgid "Begin time"
-msgstr "Anmeldezeit"
+msgstr "Startzeit"
 
 #: output/transactioninfo.cpp:100
 msgid "Begin rpmdb"
@@ -535,7 +528,7 @@ msgstr ""
 
 #: output/transactioninfo.cpp:101
 msgid "End time"
-msgstr ""
+msgstr "Endzeit"
 
 #: output/transactioninfo.cpp:102
 msgid "End rpmdb"
@@ -561,15 +554,15 @@ msgstr "Kommentar"
 
 #: output/transactioninfo.cpp:111
 msgid "Packages altered:"
-msgstr ""
+msgstr "Geänderte Pakete:"
 
 #: output/transactioninfo.cpp:112
 msgid "Groups altered:"
-msgstr ""
+msgstr "Geänderte Gruppen:"
 
 #: output/transactioninfo.cpp:113
 msgid "Environments altered:"
-msgstr ""
+msgstr "Geänderte Umgebungen:"
 
 #: output/transactionlist.cpp:65
 msgid "ID"
