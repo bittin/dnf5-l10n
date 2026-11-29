@@ -2047,7 +2047,7 @@ msgstr "Ersetzen"
 
 #: transaction/transaction_item_action.cpp:84
 msgid "Switch"
-msgstr ""
+msgstr "Umschalter"
 
 #: transaction/transaction_item_reason.cpp:30
 #, c++-format
