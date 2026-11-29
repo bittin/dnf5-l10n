@@ -2064,7 +2064,7 @@ msgstr "Abhängigkeiten"
 
 #: transaction/transaction_item_reason.cpp:60
 msgid "User"
-msgstr ""
+msgstr "Benutzer"
 
 #: transaction/transaction_item_reason.cpp:62
 msgid "Clean"
@@ -2072,7 +2072,7 @@ msgstr ""
 
 #: transaction/transaction_item_reason.cpp:64
 msgid "Weak Dependency"
-msgstr ""
+msgstr "Weiche Abhängigkeiten"
 
 #: transaction/transaction_item_reason.cpp:66
 msgid "Group"
