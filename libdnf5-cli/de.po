@@ -497,7 +497,7 @@ msgstr "Modul-Streams werden umgeschaltet:"
 
 #: output/transaction_table.cpp:776 output/transaction_table.cpp:777
 msgid "(none)"
-msgstr ""
+msgstr "(keine)"
 
 #: output/transaction_table.cpp:783
 #, c++-format
@@ -513,11 +513,11 @@ msgstr "Nichts zu tun."
 #. The two spaces indent the table the same way as child lines in KeyValueTable
 #: output/transactioninfo.cpp:73
 msgid "Action"
-msgstr ""
+msgstr "Aktion"
 
 #: output/transactioninfo.cpp:75
 msgid "Reason"
-msgstr ""
+msgstr "Grund"
 
 #: output/transactioninfo.cpp:98
 #, fuzzy
@@ -527,7 +527,7 @@ msgstr "Transaktionszusammenfassung:\n"
 
 #: output/transactioninfo.cpp:99
 msgid "Begin time"
-msgstr ""
+msgstr "Anmeldezeit"
 
 #: output/transactioninfo.cpp:100
 msgid "Begin rpmdb"
