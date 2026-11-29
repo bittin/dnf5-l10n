@@ -5,7 +5,7 @@
 # Dennis Koerner <dennis@bumblebeeman.dev>, 2024.
 # Henning <boredsquirrel@users.noreply.translate.fedoraproject.org>, 2024.
 # Fabio D <fabio1977@arcor.de>, 2024.
-# Ettore Atalan <atalanttore@googlemail.com>, 2024, 2025.
+# Ettore Atalan <atalanttore@googlemail.com>, 2024, 2025, 2026.
 # J C <valsu@vivaldi.net>, 2025.
 # Sijmen Schoon <fedora@vijf.life>, 2025.
 # Moritz Baumann <codemonkey@landkeks.de>, 2026.
@@ -16,8 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-23 14:41+0000\n"
 "PO-Revision-Date: 2026-11-30 12:19+0000\n"
-"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
-"memory@weblate.org>\n"
+"Last-Translator: Ettore Atalan <atalanttore@googlemail.com>\n"
 "Language-Team: German <https://translate.fedoraproject.org/projects/dnf5/"
 "libdnf5/de/>\n"
 "Language: de\n"
@@ -1931,10 +1930,9 @@ msgid "Filter '{}' only supports string comparators: =, ^, $, *, =*, =~"
 msgstr ""
 
 #: solv/vendor_change_manager.cpp:1330
-#, fuzzy, c++-format
-#| msgid "Invalid package type: {}"
+#, c++-format
 msgid "Invalid regex '{}': {}"
-msgstr "Ungültiger Pakettyp: {}"
+msgstr "Ungültiger regulärer Ausdruck ‚{}‘: {}"
 
 #: solv/vendor_change_manager.cpp:1341
 msgid "Package filters do not support 'eq' direction. Use 'in' or 'out'"
@@ -2043,11 +2041,11 @@ msgstr "Ungültige Aktion des Transaktionselements: {}"
 
 #: transaction/transaction_item_action.cpp:74
 msgid "Replaced"
-msgstr "Ersetzen"
+msgstr "Ersetzt"
 
 #: transaction/transaction_item_action.cpp:84
 msgid "Switch"
-msgstr "Umschalter"
+msgstr "Umschalten"
 
 #: transaction/transaction_item_reason.cpp:30
 #, c++-format
@@ -2060,7 +2058,7 @@ msgstr "Kein"
 
 #: transaction/transaction_item_reason.cpp:58
 msgid "Dependency"
-msgstr "Abhängigkeiten"
+msgstr "Abhängigkeit"
 
 #: transaction/transaction_item_reason.cpp:60
 msgid "User"
@@ -2072,7 +2070,7 @@ msgstr ""
 
 #: transaction/transaction_item_reason.cpp:64
 msgid "Weak Dependency"
-msgstr "Weiche Abhängigkeiten"
+msgstr "Weiche Abhängigkeit"
 
 #: transaction/transaction_item_reason.cpp:66
 msgid "Group"
@@ -2438,7 +2436,7 @@ msgstr "Abrufen der Sperre „{}“ fehlgeschlagen"
 
 #: utils/locker.cpp:111
 msgid "File is already open."
-msgstr ""
+msgstr "Datei ist bereits geöffnet."
 
 #: utils/locker.cpp:124
 #, c++-format
@@ -2446,10 +2444,9 @@ msgid "Failed to open lock file \"{}\""
 msgstr "Öffnen der Sperrdatei „{}“ fehlgeschlagen"
 
 #: utils/locker.cpp:130 utils/locker.cpp:167
-#, fuzzy, c++-format
-#| msgid "The package is not signed."
+#, c++-format
 msgid "The lock file \"{}\" is not opened"
-msgstr "Das Paket ist nicht signiert."
+msgstr "Die Sperrdatei „{}“ ist nicht geöffnet"
 
 #: utils/locker.cpp:135
 #, fuzzy, c++-format
@@ -2482,10 +2479,9 @@ msgid "Failed to read from lock file \"{}\""
 msgstr "Öffnen der Sperrdatei „{}“ fehlgeschlagen"
 
 #: utils/locker.cpp:194
-#, fuzzy, c++-format
-#| msgid "The package is not signed."
+#, c++-format
 msgid "The lock file \"{}\" is not locked"
-msgstr "Das Paket ist nicht signiert."
+msgstr "Die Sperrdatei „{}“ ist nicht gesperrt"
 
 #: utils/locker.cpp:207
 #, c++-format
