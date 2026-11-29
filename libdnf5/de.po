@@ -2056,11 +2056,11 @@ msgstr "Ungültiger Grund des Transaktionselements: {}"
 
 #: transaction/transaction_item_reason.cpp:56
 msgid "None"
-msgstr ""
+msgstr "Kein"
 
 #: transaction/transaction_item_reason.cpp:58
 msgid "Dependency"
-msgstr ""
+msgstr "Abhängigkeiten"
 
 #: transaction/transaction_item_reason.cpp:60
 msgid "User"
