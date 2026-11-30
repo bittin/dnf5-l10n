@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-23 14:41+0000\n"
-"PO-Revision-Date: 2026-11-15 04:20+0000\n"
+"PO-Revision-Date: 2026-11-30 12:20+0000\n"
 "Last-Translator: w s <gilfobert@gmail.com>\n"
 "Language-Team: Ukrainian <https://translate.fedoraproject.org/projects/dnf5/"
 "dnf5/uk/>\n"
@@ -433,29 +433,27 @@ msgstr "Перевірка виявила {} проблем(и) у {} пакун
 
 #: commands/clean/clean.cpp:52
 msgid "Delete all cached data from the repositories cache"
-msgstr ""
+msgstr "Видалити всі кешовані дані з кешу репозиторіїв"
 
 #: commands/clean/clean.cpp:53
-#, fuzzy
-#| msgid "List packages recently added into the repositories."
 msgid "Delete packages from the repositories cache"
-msgstr "Показати пакунки, нещодавно додані до репозиторіїв."
+msgstr "Видалити пакунки з кешу репозиторіїв"
 
 #: commands/clean/clean.cpp:55
 msgid "Delete the metadata and dbcache from the repositories cache"
-msgstr ""
+msgstr "Видалити метадані й кеш бази даних з кешу репозиторіїв"
 
 #: commands/clean/clean.cpp:57
 msgid "Delete dbcache from the repositories cache"
-msgstr ""
+msgstr "Видалити кеш бази даних з кешу репозиторіїв"
 
 #: commands/clean/clean.cpp:58
 msgid "Mark the repositories cache as expired"
-msgstr ""
+msgstr "Позначити кеш репозиторіїв застарілим"
 
 #: commands/clean/clean.cpp:76
 msgid "Remove or expire cached data"
-msgstr ""
+msgstr "Вилучити або позначити застарілими кешовані дані"
 
 #: commands/clean/clean.cpp:91
 #, c++-format
@@ -471,7 +469,7 @@ msgstr "Невідомий тип кешу \"{0}\". Підтримувані т�
 #: commands/clean/clean.cpp:123
 #, c++-format
 msgid "{:15} ({})"
-msgstr ""
+msgstr "{:15} ({})"
 
 #: commands/clean/clean.cpp:167
 #, c++-format
@@ -493,18 +491,18 @@ msgstr "Не вдалося переглянути каталог кешу \"{}\
 #, c++-format
 msgid "{} file"
 msgid_plural "{} files"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "{} файл"
+msgstr[1] "{} файли"
+msgstr[2] "{} файлів"
 
 #. Note for translators: The argument is a counter.
 #: commands/clean/clean.cpp:193
 #, c++-format
 msgid "{} directory"
 msgid_plural "{} directories"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "{} каталог"
+msgstr[1] "{} каталоги"
+msgstr[2] "{} каталогів"
 
 #. Note for translators: The first two arguments are "{} files" and
 #. "{} directories" translated above. The third and forth arguments are
@@ -514,9 +512,9 @@ msgstr[2] ""
 #, c++-format
 msgid "Removed {}, {} (total of {:.0f} {:s}). {} error occurred."
 msgid_plural "Removed {}, {} (total of {:.0f} {:s}). {} errors occurred."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Вилучено {}, {} (загалом {:.0f} {:s}). Сталася {} помилка."
+msgstr[1] "Вилучено {}, {} (загалом {:.0f} {:s}). Сталося {} помилки."
+msgstr[2] "Вилучено {}, {} (загалом {:.0f} {:s}). Сталося {} помилок."
 
 #: commands/debuginfo-install/debuginfo-install.cpp:45
 msgid "Install debuginfo packages."
@@ -599,10 +597,8 @@ msgid "Unsupported architecture \"{0}\". Please choose one from {1}"
 msgstr "Непідтримувана архітектура \"{0}\". Виберіть одну з {1}"
 
 #: commands/download/download.cpp:214
-#, fuzzy
-#| msgid "Option \"--alldeps\" should be used with \"--resolve\""
 msgid "Option \"--together\" should be used with \"--resolve\""
-msgstr "Параметр \"--alldeps\" слід використовувати разом із \"--resolve\""
+msgstr "Параметр \"--together\" слід використовувати разом із \"--resolve\""
 
 #. TODO(jrohel): Add support for requiring an argument by another argument in ArgumentParser?
 #: commands/download/download.cpp:221
