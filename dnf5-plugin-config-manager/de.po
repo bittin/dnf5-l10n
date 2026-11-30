@@ -12,8 +12,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-30 09:49+0000\n"
 "PO-Revision-Date: 2026-12-01 23:18+0000\n"
-"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
-"memory@weblate.org>\n"
+"Last-Translator: Ettore Atalan <atalanttore@googlemail.com>\n"
 "Language-Team: German <https://translate.fedoraproject.org/projects/dnf5/"
 "dnf5-plugin-config-manager/de/>\n"
 "Language: de\n"
@@ -242,7 +241,7 @@ msgstr ""
 #. Add policy info
 #: listvendorpolicies.cpp:155
 msgid "Policy"
-msgstr "Regeln"
+msgstr "Richtlinie"
 
 #: listvendorpolicies.cpp:156
 msgid "Source"
@@ -254,7 +253,7 @@ msgstr ""
 
 #: listvendorpolicies.cpp:157
 msgid "System (manageable)"
-msgstr ""
+msgstr "System (verwaltbar)"
 
 #: listvendorpolicies.cpp:157
 msgid "Type"
@@ -266,7 +265,7 @@ msgstr ""
 
 #: listvendorpolicies.cpp:165
 msgid "Masked by"
-msgstr "Maskiert"
+msgstr "Maskiert von"
 
 #: listvendorpolicies.cpp:174
 msgid "<conversion failed: {what}>"
