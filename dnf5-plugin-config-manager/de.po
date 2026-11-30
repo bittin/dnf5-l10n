@@ -242,7 +242,7 @@ msgstr ""
 #. Add policy info
 #: listvendorpolicies.cpp:155
 msgid "Policy"
-msgstr ""
+msgstr "Regeln"
 
 #: listvendorpolicies.cpp:156
 msgid "Source"
@@ -258,7 +258,7 @@ msgstr ""
 
 #: listvendorpolicies.cpp:157
 msgid "Type"
-msgstr ""
+msgstr "Typ"
 
 #: listvendorpolicies.cpp:160
 msgid "Masks"
