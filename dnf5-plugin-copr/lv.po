@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-30 09:49+0000\n"
-"PO-Revision-Date: 2026-11-21 13:18+0000\n"
+"PO-Revision-Date: 2026-12-03 15:57+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/dnf5/"
 "dnf5-plugin-copr/lv/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.11.2\n"
+"X-Generator: Weblate 2026.12\n"
 
 #: copr.cpp:48
 msgid "Copr hub (the web-UI/API server) hostname"
@@ -38,10 +38,10 @@ msgstr ""
 "Copr projekta ID, ko {}. Lietojiet formātu OWNER/PROJECT vai HUB/OWNER/"
 "PROJECT (ja HUB nav norādīts, tiek lietots noklusējuma vai --hub <ARG>). "
 "OWNER ir lietotājvārds vai @grupas_nosaukums. PROJECT var būt vienkāršs "
-"projekta nosaukums vai „projekta direktorija” ar koliem, piemēram, "
+"projekta nosaukums vai „projekta mape” ar koliem, piemēram, "
 "'project:custom:123'. HUB var būt Copr priekšsaskarnes resursdatora "
-"nosaukums (piemēram, copr.fedorainfracloud.org) vai saīsne (piemēram, "
-"fedora). Piemērs: 'fedora/@footeam/coolproject'."
+"nosaukums (piemēram, copr.fedorainfracloud.org) vai saīsne (piemēram, fedora)"
+". Piemērs: 'fedora/@footeam/coolproject'."
 
 #: copr.cpp:106
 #, c++-format
@@ -119,7 +119,7 @@ msgid ""
 "disable specified Copr repository (if exists), keep {}/*.repo file - just "
 "mark enabled=0"
 msgstr ""
-"atspējot norādīto Copr repozitoriju (ja eksistē), paturēt {}/*.repo failu — "
+"atspējot norādīto Copr repozitoriju (ja eksistē), paturēt {}/*.repo datni — "
 "tikai atzīmēt enabled=0"
 
 #: copr_enable.cpp:38
@@ -129,7 +129,7 @@ msgid ""
 "*.repo file"
 msgstr ""
 "lejupielādēt repozitorija informāciju no Copr servera un instalēt to kā {}/"
-"*.repo failu"
+"*.repo datni"
 
 #: copr_enable.cpp:46
 msgid ""
@@ -156,16 +156,16 @@ msgstr ""
 #, c++-format
 msgid ""
 "remove specified Copr repository from the system (removes the {}/*.repo file)"
-msgstr "noņemt norādīto Copr repozitoriju no sistēmas (noņem {}/*.repo failu)"
+msgstr "noņemt norādīto Copr repozitoriju no sistēmas (noņem {}/*.repo datni)"
 
 #: copr_repo.cpp:91
 #, c++-format
 msgid "Directory '{}' not found in '{}' Copr project."
-msgstr "Direktorija „{}” nav atrasta Copr projektā „{}”."
+msgstr "Mape „{}” nav atrasta Copr projektā „{}”."
 
 #: copr_repo.cpp:97
 msgid "You can use one of these available directories:"
-msgstr "Varat lietot kādu no šīm pieejamajām direktorijām:"
+msgstr "Varat lietot kādu no šīm pieejamajām mapēm:"
 
 #: copr_repo.cpp:113
 msgid "Chroot not found in the given Copr project"
@@ -190,12 +190,12 @@ msgstr "Nevar parsēt Copr repozitorija specifikāciju: "
 #: copr_repo.cpp:344
 #, c++-format
 msgid "Can't remove the {} repo file"
-msgstr "Nevar noņemt {} repozitorija failu"
+msgstr "Nevar noņemt {} repozitorija datni"
 
 #: copr_repo.cpp:347
 #, c++-format
 msgid "Repo file {} successfully removed"
-msgstr "Repozitorija fails {} veiksmīgi noņemts"
+msgstr "Repozitorija datne {} veiksmīgi noņemta"
 
 #: copr_repo.cpp:393
 #, c++-format
@@ -205,7 +205,7 @@ msgstr "Nevar atrast vienumu {} (meklēts: {})"
 #: copr_repo.cpp:449
 #, c++-format
 msgid "Removing old config file '{}'"
-msgstr "Noņem veco konfigurācijas failu „{}”"
+msgstr "Noņem veco konfigurācijas datni „{}”"
 
 #: copr_repo.cpp:452
 msgid "Can't remove"
@@ -217,23 +217,23 @@ msgid ""
 "Copr repofile '{}' has an old format, fix by re-enabling it $ {} copr enable "
 "{}"
 msgstr ""
-"Copr repozitorija failam „{}” ir vecs formāts, salabojiet, to atkārtoti "
+"Copr repozitorija datnei „{}” ir vecs formāts, salabojiet, to atkārtoti "
 "iespējojot: $ {} copr enable {}"
 
 #: copr_repo.cpp:560
 #, c++-format
 msgid "Repo id '{}' in '{}' is suspicious"
-msgstr "Repozitorija id „{}” failā „{}” ir aizdomīgs"
+msgstr "Repozitorija id „{}” datnē „{}” ir aizdomīgs"
 
 #: copr_repo.cpp:567
 #, c++-format
 msgid "Repo id '{}' doesn't belong to '{}' repofile"
-msgstr "Repozitorija id „{}” nepieder repozitorija failam „{}”"
+msgstr "Repozitorija id „{}” nepieder repozitorija datnei „{}”"
 
 #: copr_repo.cpp:618
 #, c++-format
 msgid "Copr repository '{}' in '{}' disabled."
-msgstr "Copr repozitorijs „{}” failā „{}” atspējots."
+msgstr "Copr repozitorijs „{}” datnē „{}” atspējots."
 
 #: copr_repo.cpp:632 copr_repo.cpp:657
 #, c++-format
