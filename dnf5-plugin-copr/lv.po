@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 09:49+0000\n"
+"POT-Creation-Date: 2026-12-04 22:38+0000\n"
 "PO-Revision-Date: 2026-12-03 15:57+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/dnf5/"
@@ -40,13 +40,20 @@ msgstr ""
 "OWNER ir lietotājvārds vai @grupas_nosaukums. PROJECT var būt vienkāršs "
 "projekta nosaukums vai „projekta mape” ar koliem, piemēram, "
 "'project:custom:123'. HUB var būt Copr priekšsaskarnes resursdatora "
-"nosaukums (piemēram, copr.fedorainfracloud.org) vai saīsne (piemēram, fedora)"
-". Piemērs: 'fedora/@footeam/coolproject'."
+"nosaukums (piemēram, copr.fedorainfracloud.org) vai saīsne (piemēram, "
+"fedora). Piemērs: 'fedora/@footeam/coolproject'."
 
 #: copr.cpp:106
 #, c++-format
 msgid "Invalid PROJECT_SPEC format '{}'"
 msgstr "Nederīgs PROJECT_SPEC formāts „{}”"
+
+#: copr_config.cpp:134
+#, c++-format
+msgid ""
+"vendor_change config: Invalid value \"{}\" (expected \"auto\", \"to-repo\", "
+"\"from-repo\", or a boolean value)"
+msgstr ""
 
 #: copr_constants.hpp:27
 msgid ""
@@ -122,7 +129,96 @@ msgstr ""
 "atspējot norādīto Copr repozitoriju (ja eksistē), paturēt {}/*.repo datni — "
 "tikai atzīmēt enabled=0"
 
-#: copr_enable.cpp:38
+#: copr_enable.cpp:70
+#, c++-format
+msgid "Failed to save vendor policy file '{}': {}"
+msgstr ""
+
+#: copr_enable.cpp:73
+#, c++-format
+msgid "Saved vendor policy file: {}\n"
+msgstr ""
+
+#: copr_enable.cpp:83
+msgid ""
+"allow packages from these repositories to replace an already installed "
+"package from a different vendor"
+msgstr ""
+
+#: copr_enable.cpp:87
+msgid ""
+"allow a package installed from these repositories to be replaced by a "
+"package from a different vendor"
+msgstr ""
+
+#: copr_enable.cpp:90
+msgid "allow a vendor change in both directions"
+msgstr ""
+
+#: copr_enable.cpp:92
+msgid "do not allow a vendor change in either direction"
+msgstr ""
+
+#: copr_enable.cpp:143
+#, c++-format
+msgid ""
+"Using --vendor-change for the repositories enabled by this command: {}\n"
+msgstr ""
+
+#: copr_enable.cpp:148
+#, c++-format
+msgid ""
+"Using the vendor change setting from the Copr configuration (or its default) "
+"for the\n"
+"repositories enabled by this command: {}\n"
+msgstr ""
+
+#: copr_enable.cpp:154
+msgid ""
+"Packages from the repositories enabled by this command can be allowed to\n"
+"replace, or be replaced by, packages from a different vendor during package\n"
+"replacement (upgrade/downgrade/reinstall) operations:\n"
+msgstr ""
+
+#: copr_enable.cpp:157
+msgid "  1. Do not allow a vendor change in either direction\n"
+msgstr ""
+
+#: copr_enable.cpp:159
+msgid ""
+"  2. Allow packages from the repositories enabled by this command to\n"
+"     replace an already installed package from a different vendor\n"
+msgstr ""
+
+#: copr_enable.cpp:162
+msgid ""
+"  3. Allow a package installed from the repositories enabled by this\n"
+"     command to be replaced by a package from a different vendor\n"
+msgstr ""
+
+#: copr_enable.cpp:164
+msgid ""
+"  4. Allow both of the above (vendor change allowed in both directions)\n"
+msgstr ""
+
+#: copr_enable.cpp:176
+#, c++-format
+msgid "Enter your choice [1-4, default {}]: "
+msgstr ""
+
+#: copr_enable.cpp:193
+msgid "Invalid choice, please enter a number between 1 and 4.\n"
+msgstr ""
+
+#: copr_enable.cpp:202
+msgid ""
+"Warning: allow_vendor_change is currently set to true, allowing all vendor "
+"changes.\n"
+"The vendor change policy is saved, but will only be enforced once this "
+"option is changed to false.\n"
+msgstr ""
+
+#: copr_enable.cpp:230
 #, c++-format
 msgid ""
 "download the repository info from a Copr server and install it as a {}/"
@@ -131,13 +227,31 @@ msgstr ""
 "lejupielādēt repozitorija informāciju no Copr servera un instalēt to kā {}/"
 "*.repo datni"
 
-#: copr_enable.cpp:46
+#: copr_enable.cpp:238
 msgid ""
 "Chroot specified in the NAME-RELEASE-ARCH format, e.g. 'fedora-rawhide-"
 "ppc64le'.  When not specified, the 'dnf copr' command attempts to detect it."
 msgstr ""
 "Chroot, norādīts formātā NAME-RELEASE-ARCH, piemēram, 'fedora-rawhide-"
 "ppc64le'. Ja nav norādīts, komanda „dnf copr” mēģina to noteikt."
+
+#: copr_enable.cpp:255
+msgid ""
+"Allow a vendor change for packages of the repositories enabled by this "
+"command, without asking interactively. \"to-repo\" allows packages from "
+"these repositories to replace an already installed package from a different "
+"vendor; \"from-repo\" allows a package installed from these repositories to "
+"be replaced by a package from a different vendor; \"true\" allows both; "
+"\"false\" allows neither; \"auto\" (the default) follows the global "
+"allow_vendor_change setting."
+msgstr ""
+
+#: copr_enable.cpp:270
+#, c++-format
+msgid ""
+"--vendor-change: Invalid value \"{}\" (expected \"auto\", \"to-repo\", "
+"\"from-repo\", or a boolean value)"
+msgstr ""
 
 #: copr_list.cpp:53
 msgid "list Copr repositories"
@@ -158,60 +272,65 @@ msgid ""
 "remove specified Copr repository from the system (removes the {}/*.repo file)"
 msgstr "noņemt norādīto Copr repozitoriju no sistēmas (noņem {}/*.repo datni)"
 
-#: copr_repo.cpp:91
+#: copr_repo.cpp:97
 #, c++-format
 msgid "Directory '{}' not found in '{}' Copr project."
 msgstr "Mape „{}” nav atrasta Copr projektā „{}”."
 
-#: copr_repo.cpp:97
+#: copr_repo.cpp:103
 msgid "You can use one of these available directories:"
 msgstr "Varat lietot kādu no šīm pieejamajām mapēm:"
 
-#: copr_repo.cpp:113
+#: copr_repo.cpp:119
 msgid "Chroot not found in the given Copr project"
 msgstr "Norādītajā Copr projektā chroot nav atrasts"
 
-#: copr_repo.cpp:115
+#: copr_repo.cpp:121
 msgid "Unable to detect chroot, specify it explicitly."
 msgstr "Nevar noteikt chroot, norādiet to tieši."
 
-#: copr_repo.cpp:121
+#: copr_repo.cpp:127
 msgid "We tried to find these repos without a success:"
 msgstr "Mēģinājām atrast šos repozitorijus, bet nesekmīgi:"
 
-#: copr_repo.cpp:126
+#: copr_repo.cpp:132
 msgid "You can choose one of the available chroots explicitly:"
 msgstr "Varat tieši izvēlēties kādu no pieejamajiem chroot:"
 
-#: copr_repo.cpp:200
+#: copr_repo.cpp:211
 msgid "Can't parse Copr repo spec: "
 msgstr "Nevar parsēt Copr repozitorija specifikāciju: "
 
-#: copr_repo.cpp:344
+#: copr_repo.cpp:371
 #, c++-format
 msgid "Can't remove the {} repo file"
 msgstr "Nevar noņemt {} repozitorija datni"
 
-#: copr_repo.cpp:347
+#: copr_repo.cpp:374
 #, c++-format
 msgid "Repo file {} successfully removed"
 msgstr "Repozitorija datne {} veiksmīgi noņemta"
 
-#: copr_repo.cpp:393
+#: copr_repo.cpp:420
 #, c++-format
 msgid "Can't find item {} in {}"
 msgstr "Nevar atrast vienumu {} (meklēts: {})"
 
-#: copr_repo.cpp:449
+#: copr_repo.cpp:477
 #, c++-format
 msgid "Removing old config file '{}'"
 msgstr "Noņem veco konfigurācijas datni „{}”"
 
-#: copr_repo.cpp:452
+#: copr_repo.cpp:480
 msgid "Can't remove"
 msgstr "Nevar noņemt"
 
-#: copr_repo.cpp:526
+#: copr_repo.cpp:517
+#, c++-format
+msgid "copr: Invalid repository id \"{}\": unexpected character '{}'"
+msgstr ""
+
+#: copr_repo.cpp:560
 #, c++-format
 msgid ""
 "Copr repofile '{}' has an old format, fix by re-enabling it $ {} copr enable "
@@ -220,22 +339,43 @@ msgstr ""
 "Copr repozitorija datnei „{}” ir vecs formāts, salabojiet, to atkārtoti "
 "iespējojot: $ {} copr enable {}"
 
-#: copr_repo.cpp:560
+#: copr_repo.cpp:594
 #, c++-format
 msgid "Repo id '{}' in '{}' is suspicious"
 msgstr "Repozitorija id „{}” datnē „{}” ir aizdomīgs"
 
-#: copr_repo.cpp:567
+#: copr_repo.cpp:601
 #, c++-format
 msgid "Repo id '{}' doesn't belong to '{}' repofile"
 msgstr "Repozitorija id „{}” nepieder repozitorija datnei „{}”"
 
-#: copr_repo.cpp:618
+#: copr_repo.cpp:649
+#, c++-format
+msgid "Failed to update vendor policy file '{}': {}"
+msgstr ""
+
+#: copr_repo.cpp:652
+#, c++-format
+msgid "Vendor policy file updated: {}"
+msgstr ""
+
+#: copr_repo.cpp:671
+#, c++-format
+msgid "Failed to remove vendor policy file '{}': {}"
+msgstr ""
+
+#: copr_repo.cpp:674
+#, fuzzy, c++-format
+#| msgid "Removing old config file '{}'"
+msgid "Removed vendor policy file: {}"
+msgstr "Noņem veco konfigurācijas datni „{}”"
+
+#: copr_repo.cpp:698
 #, c++-format
 msgid "Copr repository '{}' in '{}' disabled."
 msgstr "Copr repozitorijs „{}” datnē „{}” atspējots."
 
-#: copr_repo.cpp:632 copr_repo.cpp:657
+#: copr_repo.cpp:718 copr_repo.cpp:750
 #, c++-format
 msgid "Repository '{}' not found on this system"
 msgstr "Repozitorijs „{}” šajā sistēmā nav atrasts"
