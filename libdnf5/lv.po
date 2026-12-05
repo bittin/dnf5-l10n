@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 09:49+0000\n"
+"POT-Creation-Date: 2026-12-04 22:38+0000\n"
 "PO-Revision-Date: 2026-12-03 15:57+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/dnf5/"
@@ -1615,14 +1615,15 @@ msgid ""
 "Filter \"cmdline_repo\" is only allowed in the 'incoming_packages' section. "
 "Error in \"{}\" in table starting on line {}"
 msgstr ""
-"Filtrs „cmdline_repo” atļauts tikai sadaļā „incoming_packages”. Kļūda datnē „"
-"{}” tabulā, kas sākas rindā {}"
+"Filtrs „cmdline_repo” atļauts tikai sadaļā „incoming_packages”. Kļūda datnē "
+"„{}” tabulā, kas sākas rindā {}"
 
 #: solv/vendor_change_manager.cpp:467
 #, c++-format
 msgid ""
 "Missing package filter definition in \"{}\" in table starting on line {}"
-msgstr "Trūkst pakotņu filtra definīcijas datnē „{}” tabulā, kas sākas rindā {}"
+msgstr ""
+"Trūkst pakotņu filtra definīcijas datnē „{}” tabulā, kas sākas rindā {}"
 
 #: solv/vendor_change_manager.cpp:498
 #, c++-format
@@ -1709,8 +1710,8 @@ msgid ""
 "for this filter"
 msgstr ""
 "Filtrs „cmdline_repo” datnē „{}” tabulā, kas sākas rindā {}, neatbalsta "
-"salīdzinātāju „{}”. Šim filtram atļauts tikai noklusējuma salīdzinātājs „"
-"EXACT”"
+"salīdzinātāju „{}”. Šim filtram atļauts tikai noklusējuma salīdzinātājs "
+"„EXACT”"
 
 #: solv/vendor_change_manager.cpp:769
 #, c++-format
@@ -1727,8 +1728,8 @@ msgid ""
 "Filter \"{}\" in \"{}\" in table starting on line {} does not support "
 "comparator \"{}\""
 msgstr ""
-"Filtrs „{}” datnē „{}” tabulā, kas sākas rindā {}, neatbalsta salīdzinātāju „"
-"{}”"
+"Filtrs „{}” datnē „{}” tabulā, kas sākas rindā {}, neatbalsta salīdzinātāju "
+"„{}”"
 
 #: solv/vendor_change_manager.cpp:806
 #, c++-format
@@ -1882,8 +1883,8 @@ msgstr "{} stāvoklis „{}” nav atrasts."
 #, c++-format
 msgid "Loading system state TOML file {} failed (see dnf5-system-state(7)): {}"
 msgstr ""
-"Sistēmas stāvokļa TOML datnes {} ielāde neizdevās (skatiet dnf5-system-state"
-"(7)): {}"
+"Sistēmas stāvokļa TOML datnes {} ielāde neizdevās (skatiet dnf5-system-"
+"state(7)): {}"
 
 #: system/state.cpp:650
 #, c++-format
