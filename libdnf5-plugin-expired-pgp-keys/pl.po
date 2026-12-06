@@ -2,13 +2,14 @@
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
 # Tomasz Bojanowski <tomasz@bojanowski.me>, 2026.
+# Paweł Marciniak <sunwire+fas@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-04 22:38+0000\n"
-"PO-Revision-Date: 2026-12-05 11:11+0000\n"
-"Last-Translator: Tomasz Bojanowski <tomasz@bojanowski.me>\n"
+"PO-Revision-Date: 2026-12-07 06:18+0000\n"
+"Last-Translator: Paweł Marciniak <sunwire+fas@gmail.com>\n"
 "Language-Team: Polish <https://translate.fedoraproject.org/projects/dnf5/"
 "libdnf5-plugin-expired-pgp-keys/pl/>\n"
 "Language: pl\n"
@@ -42,7 +43,7 @@ msgstr " Identyfikator użytkownika: „{}”\n"
 #: expired-pgp-keys.cpp:117
 #, c++-format
 msgid " Fingerprint: {}\n"
-msgstr " Odcisk klucza            : {}\n"
+msgstr " Odcisk klucza : {}\n"
 
 #: expired-pgp-keys.cpp:123
 msgid ""
@@ -50,10 +51,11 @@ msgid ""
 "It is recommended to remove the expired key to allow importing\n"
 "an updated key. This might leave already installed packages unverifiable."
 msgstr ""
-"W rezultacie instalacja pakietów podpisanych tym kluczem zakończy się\n"
-"niepowodzeniem. Zaleca się usunięcie wygasłego klucza, aby umożliwić\n"
-"zaimportowanie zaktualizowanego klucza. Może to uniemożliwić weryfikację\n"
-"już zainstalowanych pakietów."
+"W rezultacie instalacja pakietów podpisanych tym kluczem zakończy się "
+"niepowodzeniem. \n"
+"Zaleca się usunięcie wygasłego klucza, aby umożliwić zaimportowanie "
+"zaktualizowanego klucza.\n"
+"Może to uniemożliwić weryfikację już zainstalowanych pakietów."
 
 #: expired-pgp-keys.cpp:128
 msgid "The system will now proceed with removing the key."
