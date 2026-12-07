@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 22:38+0000\n"
+"POT-Creation-Date: 2026-12-07 10:02+0000\n"
 "PO-Revision-Date: 2026-12-07 06:18+0000\n"
 "Last-Translator: naly zzwd <xeanhort007@gmail.com>\n"
 "Language-Team: Catalan <https://translate.fedoraproject.org/projects/dnf5/"
@@ -460,7 +460,8 @@ msgstr "Suprimeix els paquets de la memòria cau dels repositoris"
 
 #: commands/clean/clean.cpp:55
 msgid "Delete the metadata and dbcache from the repositories cache"
-msgstr "Suprimeix les metadades i la dbcache de la memòria cau dels repositoris"
+msgstr ""
+"Suprimeix les metadades i la dbcache de la memòria cau dels repositoris"
 
 #: commands/clean/clean.cpp:57
 msgid "Delete dbcache from the repositories cache"
@@ -531,8 +532,10 @@ msgstr[1] "{} directoris"
 #, c++-format
 msgid "Removed {}, {} (total of {:.0f} {:s}). {} error occurred."
 msgid_plural "Removed {}, {} (total of {:.0f} {:s}). {} errors occurred."
-msgstr[0] "S'han eliminat {}, {} (total de {:.0f} {:s}). S'ha produït {} error."
-msgstr[1] "S'han eliminat {}, {} (total de {:.0f} {:s}). S'han produït {} errors."
+msgstr[0] ""
+"S'han eliminat {}, {} (total de {:.0f} {:s}). S'ha produït {} error."
+msgstr[1] ""
+"S'han eliminat {}, {} (total de {:.0f} {:s}). S'han produït {} errors."
 
 #: commands/debuginfo-install/debuginfo-install.cpp:45
 msgid "Install debuginfo packages."
