@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-04 22:38+0000\n"
-"PO-Revision-Date: 2026-09-22 08:18+0000\n"
+"PO-Revision-Date: 2026-12-07 12:07+0000\n"
 "Last-Translator: Luna Jernberg <droidbittin@gmail.com>\n"
 "Language-Team: Swedish <https://translate.fedoraproject.org/projects/dnf5/"
 "dnf5-plugin-copr/sv/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.9.1\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: copr.cpp:48
 msgid "Copr hub (the web-UI/API server) hostname"
@@ -53,6 +53,8 @@ msgid ""
 "vendor_change config: Invalid value \"{}\" (expected \"auto\", \"to-repo\", "
 "\"from-repo\", or a boolean value)"
 msgstr ""
+"vendor_change konfiguration: Ogiltigt värde \"{}\" (förväntade \"auto\", "
+"\"to-repo\", \"from-repo\" eller ett booleskt värde)"
 
 #: copr_constants.hpp:27
 msgid ""
@@ -133,38 +135,43 @@ msgstr ""
 #: copr_enable.cpp:70
 #, c++-format
 msgid "Failed to save vendor policy file '{}': {}"
-msgstr ""
+msgstr "Misslyckades med att spara leverantörspolicyfil '{}': {}"
 
 #: copr_enable.cpp:73
 #, c++-format
 msgid "Saved vendor policy file: {}\n"
-msgstr ""
+msgstr "Sparad leverantörspolicyfil: {}\n"
 
 #: copr_enable.cpp:83
 msgid ""
 "allow packages from these repositories to replace an already installed "
 "package from a different vendor"
 msgstr ""
+"tillåt paket från dessa förråd att ersätta ett redan installerat paket från "
+"en annan leverantör"
 
 #: copr_enable.cpp:87
 msgid ""
 "allow a package installed from these repositories to be replaced by a "
 "package from a different vendor"
 msgstr ""
+"tillåt att ett paket som installerats från dessa förråd ersätts av ett paket "
+"från en annan leverantör"
 
 #: copr_enable.cpp:90
 msgid "allow a vendor change in both directions"
-msgstr ""
+msgstr "tillåt byte av leverantör i båda riktningarna"
 
 #: copr_enable.cpp:92
 msgid "do not allow a vendor change in either direction"
-msgstr ""
+msgstr "tillåt inte byte av leverantör i någon riktning"
 
 #: copr_enable.cpp:143
 #, c++-format
 msgid ""
 "Using --vendor-change for the repositories enabled by this command: {}\n"
 msgstr ""
+"Använd --vendor-change för de förråd som aktiveras av detta kommando: {}\n"
 
 #: copr_enable.cpp:148
 #, c++-format
@@ -173,6 +180,9 @@ msgid ""
 "for the\n"
 "repositories enabled by this command: {}\n"
 msgstr ""
+"Använd inställningen för leverantörsändring från Copr-konfigurationen (eller "
+"dess standardinställning) för\n"
+"förråd som aktiveras av detta kommando: {}\n"
 
 #: copr_enable.cpp:154
 msgid ""
@@ -180,36 +190,46 @@ msgid ""
 "replace, or be replaced by, packages from a different vendor during package\n"
 "replacement (upgrade/downgrade/reinstall) operations:\n"
 msgstr ""
+"Paket från de förråd som aktiveras av detta kommando kan tillåtas att\n"
+"ersätta, eller ersättas av paket från en annan leverantör under paket\n"
+"åtgärder för utbyte (uppgradering/nedgradering/ominstallation):\n"
 
 #: copr_enable.cpp:157
 msgid "  1. Do not allow a vendor change in either direction\n"
-msgstr ""
+msgstr "  1. Tillåt inte byte av leverantör i någon riktning\n"
 
 #: copr_enable.cpp:159
 msgid ""
 "  2. Allow packages from the repositories enabled by this command to\n"
 "     replace an already installed package from a different vendor\n"
 msgstr ""
+"  2. Tillåt paket från de förådden som aktiveras av det här kommandot att\n"
+"     ersätta ett redan installerat paket från en annan leverantör\n"
 
 #: copr_enable.cpp:162
 msgid ""
 "  3. Allow a package installed from the repositories enabled by this\n"
 "     command to be replaced by a package from a different vendor\n"
 msgstr ""
+"  3. Tillåt ett paket som installerats från de förråden som aktiveras av "
+"detta\n"
+"     kommando som ska ersättas av ett paket från en annan leverantör\n"
 
 #: copr_enable.cpp:164
 msgid ""
 "  4. Allow both of the above (vendor change allowed in both directions)\n"
 msgstr ""
+"  4. Tillåt båda ovanstående (byte av leverantör tillåtet i båda riktningar)"
+"\n"
 
 #: copr_enable.cpp:176
 #, c++-format
 msgid "Enter your choice [1-4, default {}]: "
-msgstr ""
+msgstr "Ange ditt val [1-4, standard {}]: "
 
 #: copr_enable.cpp:193
 msgid "Invalid choice, please enter a number between 1 and 4.\n"
-msgstr ""
+msgstr "Ogiltigt val, ange ett nummer mellan 1 och 4.\n"
 
 #: copr_enable.cpp:202
 msgid ""
@@ -218,6 +238,10 @@ msgid ""
 "The vendor change policy is saved, but will only be enforced once this "
 "option is changed to false.\n"
 msgstr ""
+"Varning: allow_vendor_change är för närvarande satt till true, vilket "
+"tillåter alla leverantörsändringar.\n"
+"Leverantörsändringspolicyn sparas men tillämpas endast när det här "
+"alternativet ändras till false.\n"
 
 #: copr_enable.cpp:230
 #, c++-format
@@ -246,6 +270,13 @@ msgid ""
 "\"false\" allows neither; \"auto\" (the default) follows the global "
 "allow_vendor_change setting."
 msgstr ""
+"Tillåt byte av leverantör för paket från de förråd som aktiveras av detta "
+"kommando, utan att fråga interaktivt. ”to-repo” tillåter att paket från "
+"dessa förråd ersätter ett redan installerat paket från en annan leverantör; ”"
+"from-repo” tillåter att ett paket som installerats från dessa förråd ersätts "
+"av ett paket från en annan leverantör; ”true” tillåter båda; ”false” "
+"tillåter ingetdera; ”auto” (standardvärdet) följer den globala inställningen "
+"för ”allow_vendor_change”."
 
 #: copr_enable.cpp:270
 #, c++-format
@@ -253,6 +284,8 @@ msgid ""
 "--vendor-change: Invalid value \"{}\" (expected \"auto\", \"to-repo\", "
 "\"from-repo\", or a boolean value)"
 msgstr ""
+"--vendor-change: Ogiltigt värde\"{}\" (förväntade \"auto\", \"to-repo\", "
+"\"from-repo\" eller ett booleskt värde)"
 
 #: copr_list.cpp:53
 msgid "list Copr repositories"
@@ -328,7 +361,7 @@ msgstr "Kan inte ta bort"
 #: copr_repo.cpp:517
 #, c++-format
 msgid "copr: Invalid repository id \"{}\": unexpected character '{}'"
-msgstr ""
+msgstr "copr: Ogiltigt förråds-id \"{}\": oväntat tecken '{}'"
 
 #: copr_repo.cpp:560
 #, c++-format
@@ -352,23 +385,22 @@ msgstr "Repo-id '{}' tillhör inte '{}'-förrådsfilen"
 #: copr_repo.cpp:649
 #, c++-format
 msgid "Failed to update vendor policy file '{}': {}"
-msgstr ""
+msgstr "Misslyckades med att uppdatera leverantörspolicyfil '{}': {}"
 
 #: copr_repo.cpp:652
 #, c++-format
 msgid "Vendor policy file updated: {}"
-msgstr ""
+msgstr "Leverantörspolicyfil uppdaterad: {}"
 
 #: copr_repo.cpp:671
 #, c++-format
 msgid "Failed to remove vendor policy file '{}': {}"
-msgstr ""
+msgstr "Misslyckades med att ta bort leverantörspolicyfil '{}': {}"
 
 #: copr_repo.cpp:674
-#, fuzzy, c++-format
-#| msgid "Removing old config file '{}'"
+#, c++-format
 msgid "Removed vendor policy file: {}"
-msgstr "Tar bort äldre konfigurationsfil '{}'"
+msgstr "Tog bort leverantörspolicyfil: {}"
 
 #: copr_repo.cpp:698
 #, c++-format
