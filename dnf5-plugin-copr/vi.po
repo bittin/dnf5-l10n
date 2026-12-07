@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 22:38+0000\n"
+"POT-Creation-Date: 2026-12-07 10:02+0000\n"
 "PO-Revision-Date: 2026-04-12 12:58+0000\n"
 "Last-Translator: Khoa Le <inctenone@gmail.com>\n"
 "Language-Team: Vietnamese <https://translate.fedoraproject.org/projects/dnf5/"
@@ -286,65 +286,65 @@ msgid ""
 "remove specified Copr repository from the system (removes the {}/*.repo file)"
 msgstr "xóa kho Copr được chỉ định khỏi hệ thống (xóa tệp {}/*.repo)"
 
-#: copr_repo.cpp:97
+#: copr_repo.cpp:98
 #, c++-format
 msgid "Directory '{}' not found in '{}' Copr project."
 msgstr "Thư mục '{}' không được tìm thấy trong dự án Copr '{}'."
 
-#: copr_repo.cpp:103
+#: copr_repo.cpp:104
 msgid "You can use one of these available directories:"
 msgstr "Bạn có thể sử dụng một trong các thư mục có sẵn này:"
 
-#: copr_repo.cpp:119
+#: copr_repo.cpp:120
 msgid "Chroot not found in the given Copr project"
 msgstr "Không tìm thấy chroot trong dự án Copr đã cho"
 
-#: copr_repo.cpp:121
+#: copr_repo.cpp:122
 msgid "Unable to detect chroot, specify it explicitly."
 msgstr "Không thể phát hiện chroot, hãy chỉ định rõ ràng."
 
-#: copr_repo.cpp:127
+#: copr_repo.cpp:128
 msgid "We tried to find these repos without a success:"
 msgstr "Chúng tôi đã cố gắng tìm các kho lưu trữ này nhưng không thành công:"
 
-#: copr_repo.cpp:132
+#: copr_repo.cpp:133
 msgid "You can choose one of the available chroots explicitly:"
 msgstr "Bạn có thể chọn một trong các chroot có sẵn một cách rõ ràng:"
 
-#: copr_repo.cpp:211
+#: copr_repo.cpp:212
 msgid "Can't parse Copr repo spec: "
 msgstr "Không thể phân tích cú pháp đặc tả repo Copr: "
 
-#: copr_repo.cpp:371
+#: copr_repo.cpp:372
 #, c++-format
 msgid "Can't remove the {} repo file"
 msgstr "Không thể xóa tệp repo {}"
 
-#: copr_repo.cpp:374
+#: copr_repo.cpp:375
 #, c++-format
 msgid "Repo file {} successfully removed"
 msgstr "Tệp repo {} đã được xóa thành công"
 
-#: copr_repo.cpp:420
+#: copr_repo.cpp:421
 #, c++-format
 msgid "Can't find item {} in {}"
 msgstr "Không thể tìm thấy mục {} trong {}"
 
-#: copr_repo.cpp:477
+#: copr_repo.cpp:478
 #, c++-format
 msgid "Removing old config file '{}'"
 msgstr "Đang xóa tệp cấu hình cũ '{}'"
 
-#: copr_repo.cpp:480
+#: copr_repo.cpp:481
 msgid "Can't remove"
 msgstr "Không thể xóa"
 
-#: copr_repo.cpp:517
+#: copr_repo.cpp:518
 #, c++-format
 msgid "copr: Invalid repository id \"{}\": unexpected character '{}'"
 msgstr ""
 
-#: copr_repo.cpp:560
+#: copr_repo.cpp:561
 #, c++-format
 msgid ""
 "Copr repofile '{}' has an old format, fix by re-enabling it $ {} copr enable "
@@ -353,43 +353,43 @@ msgstr ""
 "Hồ sơ Copr '{}' có định dạng cũ, hãy khắc phục bằng cách kích hoạt lại nó: $ "
 "{} copr enable {}"
 
-#: copr_repo.cpp:594
+#: copr_repo.cpp:595
 #, c++-format
 msgid "Repo id '{}' in '{}' is suspicious"
 msgstr "Mã ID '{}' trong '{}' có dấu hiệu đáng ngờ"
 
-#: copr_repo.cpp:601
+#: copr_repo.cpp:602
 #, c++-format
 msgid "Repo id '{}' doesn't belong to '{}' repofile"
 msgstr "ID kho lưu trữ '{}' không thuộc về tệp thông tin kho lưu trữ '{}'"
 
-#: copr_repo.cpp:649
+#: copr_repo.cpp:650
 #, c++-format
 msgid "Failed to update vendor policy file '{}': {}"
 msgstr ""
 
-#: copr_repo.cpp:652
+#: copr_repo.cpp:653
 #, c++-format
 msgid "Vendor policy file updated: {}"
 msgstr ""
 
-#: copr_repo.cpp:671
+#: copr_repo.cpp:672
 #, c++-format
 msgid "Failed to remove vendor policy file '{}': {}"
 msgstr ""
 
-#: copr_repo.cpp:674
+#: copr_repo.cpp:675
 #, fuzzy, c++-format
 #| msgid "Removing old config file '{}'"
 msgid "Removed vendor policy file: {}"
 msgstr "Đang xóa tệp cấu hình cũ '{}'"
 
-#: copr_repo.cpp:698
+#: copr_repo.cpp:699
 #, c++-format
 msgid "Copr repository '{}' in '{}' disabled."
 msgstr "Kho lưu trữ Copr '{}' trong '{}' đã bị vô hiệu hóa."
 
-#: copr_repo.cpp:718 copr_repo.cpp:750
+#: copr_repo.cpp:719 copr_repo.cpp:751
 #, c++-format
 msgid "Repository '{}' not found on this system"
 msgstr "Không tìm thấy kho lưu trữ '{}' trên hệ thống"

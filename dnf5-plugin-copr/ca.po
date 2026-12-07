@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 22:38+0000\n"
+"POT-Creation-Date: 2026-12-07 10:02+0000\n"
 "PO-Revision-Date: 2026-11-05 09:18+0000\n"
 "Last-Translator: David Medina <dmedinacpnl@gmail.com>\n"
 "Language-Team: Catalan <https://translate.fedoraproject.org/projects/dnf5/"
@@ -277,65 +277,65 @@ msgstr ""
 "Elimina el repositori Copr especificat del sistema (elimina el fitxer {}/"
 "*.repo)"
 
-#: copr_repo.cpp:97
+#: copr_repo.cpp:98
 #, c++-format
 msgid "Directory '{}' not found in '{}' Copr project."
 msgstr "No s'ha trobat el directori «{}» al projecte «{}» Copr."
 
-#: copr_repo.cpp:103
+#: copr_repo.cpp:104
 msgid "You can use one of these available directories:"
 msgstr "Podeu utilitzar un d'aquests directoris disponibles:"
 
-#: copr_repo.cpp:119
+#: copr_repo.cpp:120
 msgid "Chroot not found in the given Copr project"
 msgstr "No s'ha trobat el «chroot» en el projecte Copr donat"
 
-#: copr_repo.cpp:121
+#: copr_repo.cpp:122
 msgid "Unable to detect chroot, specify it explicitly."
 msgstr "No s'ha pogut detectar chroot, especifiqueu-lo explícitament."
 
-#: copr_repo.cpp:127
+#: copr_repo.cpp:128
 msgid "We tried to find these repos without a success:"
 msgstr "Intentem trobar aquests repos sense èxit:"
 
-#: copr_repo.cpp:132
+#: copr_repo.cpp:133
 msgid "You can choose one of the available chroots explicitly:"
 msgstr "Podeu triar explícitament un dels chroots disponibles:"
 
-#: copr_repo.cpp:211
+#: copr_repo.cpp:212
 msgid "Can't parse Copr repo spec: "
 msgstr "No es pot analitzar l'especificació de dipòsit Copr: "
 
-#: copr_repo.cpp:371
+#: copr_repo.cpp:372
 #, c++-format
 msgid "Can't remove the {} repo file"
 msgstr "No es pot eliminar el fitxer de dipòsit {}"
 
-#: copr_repo.cpp:374
+#: copr_repo.cpp:375
 #, c++-format
 msgid "Repo file {} successfully removed"
 msgstr "S'ha eliminat el fitxer de publicació {}"
 
-#: copr_repo.cpp:420
+#: copr_repo.cpp:421
 #, c++-format
 msgid "Can't find item {} in {}"
 msgstr "No es pot trobar l'element {} a {}"
 
-#: copr_repo.cpp:477
+#: copr_repo.cpp:478
 #, c++-format
 msgid "Removing old config file '{}'"
 msgstr "Se suprimeix el fitxer de configuració antic «{}»"
 
-#: copr_repo.cpp:480
+#: copr_repo.cpp:481
 msgid "Can't remove"
 msgstr "No es pot eliminar"
 
-#: copr_repo.cpp:517
+#: copr_repo.cpp:518
 #, c++-format
 msgid "copr: Invalid repository id \"{}\": unexpected character '{}'"
 msgstr ""
 
-#: copr_repo.cpp:560
+#: copr_repo.cpp:561
 #, c++-format
 msgid ""
 "Copr repofile '{}' has an old format, fix by re-enabling it $ {} copr enable "
@@ -344,43 +344,43 @@ msgstr ""
 "El fitxer de repòs Copr '{}' té un format antic, esmeneu-lo tornant a "
 "habilitar $ {} copr enable {}"
 
-#: copr_repo.cpp:594
+#: copr_repo.cpp:595
 #, c++-format
 msgid "Repo id '{}' in '{}' is suspicious"
 msgstr "L'identificador de repositori «{}» a «{}» és sospitós"
 
-#: copr_repo.cpp:601
+#: copr_repo.cpp:602
 #, c++-format
 msgid "Repo id '{}' doesn't belong to '{}' repofile"
 msgstr "L'ID del dipòsit «{}» no pertany al fitxer de dipòsits «{}»"
 
-#: copr_repo.cpp:649
+#: copr_repo.cpp:650
 #, c++-format
 msgid "Failed to update vendor policy file '{}': {}"
 msgstr ""
 
-#: copr_repo.cpp:652
+#: copr_repo.cpp:653
 #, c++-format
 msgid "Vendor policy file updated: {}"
 msgstr ""
 
-#: copr_repo.cpp:671
+#: copr_repo.cpp:672
 #, c++-format
 msgid "Failed to remove vendor policy file '{}': {}"
 msgstr ""
 
-#: copr_repo.cpp:674
+#: copr_repo.cpp:675
 #, fuzzy, c++-format
 #| msgid "Removing old config file '{}'"
 msgid "Removed vendor policy file: {}"
 msgstr "Se suprimeix el fitxer de configuració antic «{}»"
 
-#: copr_repo.cpp:698
+#: copr_repo.cpp:699
 #, c++-format
 msgid "Copr repository '{}' in '{}' disabled."
 msgstr "Repositori Copr «{}» a «{}» desactivat."
 
-#: copr_repo.cpp:718 copr_repo.cpp:750
+#: copr_repo.cpp:719 copr_repo.cpp:751
 #, c++-format
 msgid "Repository '{}' not found on this system"
 msgstr "No s'ha trobat el repositori «{}» en aquest sistema"

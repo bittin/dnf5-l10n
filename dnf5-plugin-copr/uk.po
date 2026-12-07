@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 22:38+0000\n"
+"POT-Creation-Date: 2026-12-07 10:02+0000\n"
 "PO-Revision-Date: 2026-11-15 03:49+0000\n"
 "Last-Translator: w s <gilfobert@gmail.com>\n"
 "Language-Team: Ukrainian <https://translate.fedoraproject.org/projects/dnf5/"
@@ -271,65 +271,65 @@ msgid ""
 "remove specified Copr repository from the system (removes the {}/*.repo file)"
 msgstr "вилучити вказаний репозиторій Copr із системи (вилучає файл {}/*.repo)"
 
-#: copr_repo.cpp:97
+#: copr_repo.cpp:98
 #, c++-format
 msgid "Directory '{}' not found in '{}' Copr project."
 msgstr "Каталог '{}' не знайдено в проєкті Copr '{}'."
 
-#: copr_repo.cpp:103
+#: copr_repo.cpp:104
 msgid "You can use one of these available directories:"
 msgstr "Можна використати один із цих доступних каталогів:"
 
-#: copr_repo.cpp:119
+#: copr_repo.cpp:120
 msgid "Chroot not found in the given Copr project"
 msgstr "Chroot не знайдено у вказаному проєкті Copr"
 
-#: copr_repo.cpp:121
+#: copr_repo.cpp:122
 msgid "Unable to detect chroot, specify it explicitly."
 msgstr "Не вдалося визначити chroot; вкажіть його явно."
 
-#: copr_repo.cpp:127
+#: copr_repo.cpp:128
 msgid "We tried to find these repos without a success:"
 msgstr "Не вдалося знайти такі репозиторії:"
 
-#: copr_repo.cpp:132
+#: copr_repo.cpp:133
 msgid "You can choose one of the available chroots explicitly:"
 msgstr "Можна явно вибрати один із доступних chroot:"
 
-#: copr_repo.cpp:211
+#: copr_repo.cpp:212
 msgid "Can't parse Copr repo spec: "
 msgstr "Не вдалося розібрати специфікацію репозиторію Copr: "
 
-#: copr_repo.cpp:371
+#: copr_repo.cpp:372
 #, c++-format
 msgid "Can't remove the {} repo file"
 msgstr "Не вдалося вилучити файл репозиторію {}"
 
-#: copr_repo.cpp:374
+#: copr_repo.cpp:375
 #, c++-format
 msgid "Repo file {} successfully removed"
 msgstr "Файл репозиторію {} успішно вилучено"
 
-#: copr_repo.cpp:420
+#: copr_repo.cpp:421
 #, c++-format
 msgid "Can't find item {} in {}"
 msgstr "Не вдалося знайти елемент {} у {}"
 
-#: copr_repo.cpp:477
+#: copr_repo.cpp:478
 #, c++-format
 msgid "Removing old config file '{}'"
 msgstr "Вилучення старого файлу конфігурації '{}'"
 
-#: copr_repo.cpp:480
+#: copr_repo.cpp:481
 msgid "Can't remove"
 msgstr "Не вдалося вилучити"
 
-#: copr_repo.cpp:517
+#: copr_repo.cpp:518
 #, c++-format
 msgid "copr: Invalid repository id \"{}\": unexpected character '{}'"
 msgstr ""
 
-#: copr_repo.cpp:560
+#: copr_repo.cpp:561
 #, c++-format
 msgid ""
 "Copr repofile '{}' has an old format, fix by re-enabling it $ {} copr enable "
@@ -338,43 +338,43 @@ msgstr ""
 "Файл репозиторію Copr '{}' має старий формат, виправте це повторним "
 "увімкненням: $ {} copr enable {}"
 
-#: copr_repo.cpp:594
+#: copr_repo.cpp:595
 #, c++-format
 msgid "Repo id '{}' in '{}' is suspicious"
 msgstr "Ідентифікатор репозиторію '{}' у '{}' виглядає підозріло"
 
-#: copr_repo.cpp:601
+#: copr_repo.cpp:602
 #, c++-format
 msgid "Repo id '{}' doesn't belong to '{}' repofile"
 msgstr "Ідентифікатор репозиторію '{}' не належить файлу репозиторію '{}'"
 
-#: copr_repo.cpp:649
+#: copr_repo.cpp:650
 #, c++-format
 msgid "Failed to update vendor policy file '{}': {}"
 msgstr ""
 
-#: copr_repo.cpp:652
+#: copr_repo.cpp:653
 #, c++-format
 msgid "Vendor policy file updated: {}"
 msgstr ""
 
-#: copr_repo.cpp:671
+#: copr_repo.cpp:672
 #, c++-format
 msgid "Failed to remove vendor policy file '{}': {}"
 msgstr ""
 
-#: copr_repo.cpp:674
+#: copr_repo.cpp:675
 #, fuzzy, c++-format
 #| msgid "Removing old config file '{}'"
 msgid "Removed vendor policy file: {}"
 msgstr "Вилучення старого файлу конфігурації '{}'"
 
-#: copr_repo.cpp:698
+#: copr_repo.cpp:699
 #, c++-format
 msgid "Copr repository '{}' in '{}' disabled."
 msgstr "Репозиторій Copr '{}' у '{}' вимкнено."
 
-#: copr_repo.cpp:718 copr_repo.cpp:750
+#: copr_repo.cpp:719 copr_repo.cpp:751
 #, c++-format
 msgid "Repository '{}' not found on this system"
 msgstr "Репозиторій '{}' не знайдено в цій системі"

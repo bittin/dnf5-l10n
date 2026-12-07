@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 22:38+0000\n"
+"POT-Creation-Date: 2026-12-07 10:02+0000\n"
 "PO-Revision-Date: 2026-11-03 10:03+0000\n"
 "Last-Translator: Bone NI <bounkirdni@gmail.com>\n"
 "Language-Team: Lao <https://translate.fedoraproject.org/projects/dnf5/dnf5-"
@@ -261,65 +261,65 @@ msgid ""
 "remove specified Copr repository from the system (removes the {}/*.repo file)"
 msgstr "ລຶບຄັງເກັບ Copr ທີ່ລະບຸອອກຈາກລະບົບ (ລຶບໄຟລ໌ {}/*.repo)"
 
-#: copr_repo.cpp:97
+#: copr_repo.cpp:98
 #, c++-format
 msgid "Directory '{}' not found in '{}' Copr project."
 msgstr "ບໍ່ພົບໂຟນເດີ '{}' ໃນໂຄງການ Copr '{}'."
 
-#: copr_repo.cpp:103
+#: copr_repo.cpp:104
 msgid "You can use one of these available directories:"
 msgstr "ທ່ານສາມາດໃຊ້ໜຶ່ງໃນໂຟນເດີທີ່ມີຢູ່ເຫຼົ່ານີ້:"
 
-#: copr_repo.cpp:119
+#: copr_repo.cpp:120
 msgid "Chroot not found in the given Copr project"
 msgstr "ບໍ່ພົບ Chroot ໃນໂໂຄງການ Copr ທີ່ລະບຸ"
 
-#: copr_repo.cpp:121
+#: copr_repo.cpp:122
 msgid "Unable to detect chroot, specify it explicitly."
 msgstr "ບໍ່ສາມາດກວດຫາ chroot ໄດ້, ກະລຸນາລະບຸໃຫ້ຊັດເຈນ."
 
-#: copr_repo.cpp:127
+#: copr_repo.cpp:128
 msgid "We tried to find these repos without a success:"
 msgstr "ພວກເຮົາໄດ້ພະຍາຍາມຊອກຫາຄັງເກັບເຫຼົ່ານີ້ແຕ່ບໍ່ສຳເລັດ:"
 
-#: copr_repo.cpp:132
+#: copr_repo.cpp:133
 msgid "You can choose one of the available chroots explicitly:"
 msgstr "ທ່ານສາມາດເລືອກໜຶ່ງໃນ chroots ທີ່ມີຢູ່ໃຫ້ຊັດເຈນ:"
 
-#: copr_repo.cpp:211
+#: copr_repo.cpp:212
 msgid "Can't parse Copr repo spec: "
 msgstr "ບໍ່ສາມາດວິເຄາະ (parse) ຂໍ້ກຳນົດຄັງເກັບ Copr: "
 
-#: copr_repo.cpp:371
+#: copr_repo.cpp:372
 #, c++-format
 msgid "Can't remove the {} repo file"
 msgstr "ບໍ່ສາມາດລຶບໄຟລ໌ຄັງເກັບ {}"
 
-#: copr_repo.cpp:374
+#: copr_repo.cpp:375
 #, c++-format
 msgid "Repo file {} successfully removed"
 msgstr "ລຶບໄຟລ໌ຄັງເກັບ {} ສຳເລັດແລ້ວ"
 
-#: copr_repo.cpp:420
+#: copr_repo.cpp:421
 #, c++-format
 msgid "Can't find item {} in {}"
 msgstr "ບໍ່ພົບລາຍການ {} ໃນ {}"
 
-#: copr_repo.cpp:477
+#: copr_repo.cpp:478
 #, c++-format
 msgid "Removing old config file '{}'"
 msgstr "ກຳລັງລຶບໄຟລ໌ກຳນົດຄ່າເກົ່າ '{}'"
 
-#: copr_repo.cpp:480
+#: copr_repo.cpp:481
 msgid "Can't remove"
 msgstr "ບໍ່ສາມາດລຶບໄດ້"
 
-#: copr_repo.cpp:517
+#: copr_repo.cpp:518
 #, c++-format
 msgid "copr: Invalid repository id \"{}\": unexpected character '{}'"
 msgstr ""
 
-#: copr_repo.cpp:560
+#: copr_repo.cpp:561
 #, c++-format
 msgid ""
 "Copr repofile '{}' has an old format, fix by re-enabling it $ {} copr enable "
@@ -328,43 +328,43 @@ msgstr ""
 "ໄຟລ໌ຄັງເກັບ Copr '{}' ເປັນຮູບແບບເກົ່າ, ແກ້ໄຂໂດຍການເປີດໃຊ້ງານໃໝ່ດ້ວຍຄຳສັ່ງ $ {} copr enable "
 "{}"
 
-#: copr_repo.cpp:594
+#: copr_repo.cpp:595
 #, c++-format
 msgid "Repo id '{}' in '{}' is suspicious"
 msgstr "ໄອດີຄັງເກັບ '{}' ໃນ '{}' ເບິ່ງຄືວ່າຜິດປົກກະຕິ"
 
-#: copr_repo.cpp:601
+#: copr_repo.cpp:602
 #, c++-format
 msgid "Repo id '{}' doesn't belong to '{}' repofile"
 msgstr "ໄອດີຄັງເກັບ '{}' ບໍ່ໄດ້ເປັນຂອງໄຟລ໌ຄັງເກັບ '{}'"
 
-#: copr_repo.cpp:649
+#: copr_repo.cpp:650
 #, c++-format
 msgid "Failed to update vendor policy file '{}': {}"
 msgstr ""
 
-#: copr_repo.cpp:652
+#: copr_repo.cpp:653
 #, c++-format
 msgid "Vendor policy file updated: {}"
 msgstr ""
 
-#: copr_repo.cpp:671
+#: copr_repo.cpp:672
 #, c++-format
 msgid "Failed to remove vendor policy file '{}': {}"
 msgstr ""
 
-#: copr_repo.cpp:674
+#: copr_repo.cpp:675
 #, fuzzy, c++-format
 #| msgid "Removing old config file '{}'"
 msgid "Removed vendor policy file: {}"
 msgstr "ກຳລັງລຶບໄຟລ໌ກຳນົດຄ່າເກົ່າ '{}'"
 
-#: copr_repo.cpp:698
+#: copr_repo.cpp:699
 #, c++-format
 msgid "Copr repository '{}' in '{}' disabled."
 msgstr "ຄັງເກັບ Copr '{}' ໃນ '{}' ຖືກປິດໃຊ້ງານແລ້ວ."
 
-#: copr_repo.cpp:718 copr_repo.cpp:750
+#: copr_repo.cpp:719 copr_repo.cpp:751
 #, c++-format
 msgid "Repository '{}' not found on this system"
 msgstr "ບໍ່ພົບຄັງເກັບ '{}' ໃນລະບົບນີ້"
