@@ -365,7 +365,7 @@ msgstr ""
 #: copr_repo.cpp:672
 #, c++-format
 msgid "Failed to remove vendor policy file '{}': {}"
-msgstr ""
+msgstr "정책 파일 제거하는 데 실패함: {path}"
 
 #: copr_repo.cpp:675
 #, fuzzy, c++-format
