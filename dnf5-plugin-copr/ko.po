@@ -368,10 +368,9 @@ msgid "Failed to remove vendor policy file '{}': {}"
 msgstr "정책 파일 제거하는 데 실패함: {path}"
 
 #: copr_repo.cpp:675
-#, fuzzy, c++-format
-#| msgid "Removing old config file '{}'"
+#, c++-format
 msgid "Removed vendor policy file: {}"
-msgstr "오래된 config 파일 '{}'을 제거 중"
+msgstr "제거된 공급업체 정책 파일: {path}"
 
 #: copr_repo.cpp:699
 #, c++-format
