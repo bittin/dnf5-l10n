@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 10:02+0000\n"
+"POT-Creation-Date: 2026-12-08 11:13+0000\n"
 "PO-Revision-Date: 2026-12-05 08:11+0000\n"
 "Last-Translator: Tomasz Bojanowski <tomasz@bojanowski.me>\n"
 "Language-Team: Polish <https://translate.fedoraproject.org/projects/dnf5/"
@@ -89,49 +89,64 @@ msgstr "Zakończono transakcję."
 msgid "Transaction failed: "
 msgstr "Transakcja się nie powiodła: "
 
-#: automatic.cpp:516
+#: automatic.cpp:517
 #, c++-format
 msgid "Unknown report emitter for dnf5 automatic: \"{}\"."
 msgstr "Nieznany emiter raportów dla dnf5 automatic: „{}”."
 
-#: automatic.cpp:531
+#: automatic.cpp:523
+#, c++-format
+msgid "Failed to send email: {}"
+msgstr ""
+
+#: automatic.cpp:537
 #, c++-format
 msgid "Error: reboot command returned nonzero exit code: {}"
 msgstr ""
 "Błąd: polecenie ponownego uruchomienia zwróciło niezerowy kod wyjścia: {}"
 
-#: emitters.cpp:64
+#: emitters.cpp:69
 msgid "No new upgrades available."
 msgstr "Brak nowych aktualizacji."
 
-#: emitters.cpp:68
+#: emitters.cpp:73
 #, c++-format
 msgid "{} packages can be upgraded."
 msgstr "Pakiety, które można zaktualizować: {}."
 
-#: emitters.cpp:71
+#: emitters.cpp:76
 #, c++-format
 msgid "{} new upgrades have been downloaded."
 msgstr "Pobrane nowe aktualizacje: {}."
 
-#: emitters.cpp:74
+#: emitters.cpp:79
 #, c++-format
 msgid "{} new upgrades have been installed."
 msgstr "Zainstalowane nowe aktualizacje: {}."
 
-#: emitters.cpp:82
+#: emitters.cpp:87
 msgid "Failed to check for upgrades."
 msgstr "Nie udało się sprawdzić dostępności aktualizacji."
 
-#: emitters.cpp:85
+#: emitters.cpp:90
 msgid "Failed to download upgrades."
 msgstr "Nie udało się pobrać aktualizacji."
 
-#: emitters.cpp:88
+#: emitters.cpp:93
 msgid "Failed to install upgrades."
 msgstr "Nie udało się zainstalować aktualizacji."
 
-#: emitters.cpp:143 emitters.cpp:164
+#: emitters.cpp:148 emitters.cpp:198
 #, c++-format
 msgid "[{}] dnf5-automatic: {}"
 msgstr "[{}] dnf5-automatic: {}"
+
+#: emitters.cpp:188
+#, c++-format
+msgid "Mail command terminated by signal {}"
+msgstr ""
+
+#: emitters.cpp:191
+#, c++-format
+msgid "Mail command exited with status {}"
+msgstr ""
