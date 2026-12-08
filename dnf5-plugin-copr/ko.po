@@ -331,7 +331,7 @@ msgstr "제거 할 수 없습니다"
 #: copr_repo.cpp:518
 #, c++-format
 msgid "copr: Invalid repository id \"{}\": unexpected character '{}'"
-msgstr ""
+msgstr "잘못된 저장소 id \"{}\": 예상치 못한 문자 '{}'"
 
 #: copr_repo.cpp:561
 #, c++-format
