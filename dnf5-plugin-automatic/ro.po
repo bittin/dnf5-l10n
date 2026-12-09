@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-08 11:13+0000\n"
-"PO-Revision-Date: 2026-11-06 13:28+0000\n"
+"PO-Revision-Date: 2026-12-09 09:31+0000\n"
 "Last-Translator: Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>\n"
 "Language-Team: Romanian <https://translate.fedoraproject.org/projects/dnf5/"
 "dnf5-plugin-automatic/ro/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
 "20)) ? 1 : 2;\n"
-"X-Generator: Weblate 2026.11.1\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: automatic.cpp:229
 msgid ""
@@ -97,7 +97,7 @@ msgstr "Emitent necunoscut al raportului pentru dnf5 automatic: „{}”."
 #: automatic.cpp:523
 #, c++-format
 msgid "Failed to send email: {}"
-msgstr ""
+msgstr "Trimiterea mesajului electronic a eșuat: {}"
 
 #: automatic.cpp:537
 #, c++-format
@@ -144,9 +144,9 @@ msgstr "[{}] dnf5-automatic: {}"
 #: emitters.cpp:188
 #, c++-format
 msgid "Mail command terminated by signal {}"
-msgstr ""
+msgstr "Comanda „mail” a fost întreruptă de semnalul {}"
 
 #: emitters.cpp:191
 #, c++-format
 msgid "Mail command exited with status {}"
-msgstr ""
+msgstr "Comanda „mail” s-a încheiat cu starea {}"
