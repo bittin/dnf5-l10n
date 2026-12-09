@@ -8,9 +8,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-08 11:13+0000\n"
-"PO-Revision-Date: 2026-11-08 06:33+0000\n"
-"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
-"memory@weblate.org>\n"
+"PO-Revision-Date: 2026-12-09 06:22+0000\n"
+"Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <https://translate.fedoraproject.org/projects/dnf5/"
 "dnf5-plugin-automatic/ka/>\n"
 "Language: ka\n"
@@ -18,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.11.1\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: automatic.cpp:229
 msgid ""
@@ -98,7 +97,7 @@ msgstr "უცნაური ანგარიშის გამომცე�
 #: automatic.cpp:523
 #, c++-format
 msgid "Failed to send email: {}"
-msgstr ""
+msgstr "ელფოსტის გაგზავნის შეცდომა: {}"
 
 #: automatic.cpp:537
 #, c++-format
@@ -144,9 +143,9 @@ msgstr "[{}] dnf5-automatic: {}"
 #: emitters.cpp:188
 #, c++-format
 msgid "Mail command terminated by signal {}"
-msgstr ""
+msgstr "ელფოსტის ბრძანება შეწყდა სიგნალით {}"
 
 #: emitters.cpp:191
 #, c++-format
 msgid "Mail command exited with status {}"
-msgstr ""
+msgstr "ელფოსტის ბრძანება დასრულდა სტატუსით {}"
