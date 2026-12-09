@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-08 11:13+0000\n"
+"POT-Creation-Date: 2026-12-09 13:17+0000\n"
 "PO-Revision-Date: 2026-12-03 15:57+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/dnf5/"
@@ -1244,7 +1244,7 @@ msgstr "Neizdevās ielādēt XML comps „{}”: {}"
 msgid "Failed to load RPM \"{}\": {}"
 msgstr "Neizdevās ielādēt RPM „{}”: {}"
 
-#: repo/repo_cache.cpp:255
+#: repo/repo_cache.cpp:265
 msgid "Unable to determine id of the repository in the cache."
 msgstr "Nevar noteikt kešatmiņā esošā repozitorija id."
 
