@@ -6,13 +6,15 @@
 # Ali Azbay <aliyapkod@gmail.com>, 2024.
 # Demir Kolak <demirkolak8@gmail.com>, 2025.
 # Emir Bayram <rimru01@proton.me>, 2026.
+# Weblate Translation Memory <noreply-mt-weblate-translation-memory@weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-09 13:17+0000\n"
 "PO-Revision-Date: 2026-12-10 20:34+0000\n"
-"Last-Translator: Emir Bayram <rimru01@proton.me>\n"
+"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
+"memory@weblate.org>\n"
 "Language-Team: Turkish <https://translate.fedoraproject.org/projects/dnf5/"
 "dnf5/tr/>\n"
 "Language: tr\n"
@@ -564,8 +566,7 @@ msgid "Action was not defined"
 msgstr "Eylem tanımlanmadı"
 
 #: commands/do/do.cpp:231
-#, fuzzy, c++-format
-#| msgid "Invalid Environmet/Group specification: {}"
+#, c++-format
 msgid "Invalid Environment/Group specification: {}"
 msgstr "Geçersiz Ortam/Grup belirtimi: {}"
 
@@ -574,8 +575,6 @@ msgid "Downgrading environments and groups is not supported."
 msgstr "Ortamların ve grupların sürümünün düşürülmesi desteklenmiyor."
 
 #: commands/do/do.cpp:332
-#, fuzzy
-#| msgid "Reinstaling environments and groups is not supported."
 msgid "Reinstalling environments and groups is not supported."
 msgstr "Ortamların ve grupların yeniden kurulumu desteklenmiyor."
 
