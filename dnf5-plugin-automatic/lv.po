@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-09 13:17+0000\n"
-"PO-Revision-Date: 2026-12-03 15:57+0000\n"
+"PO-Revision-Date: 2026-12-10 09:02+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/dnf5/"
 "dnf5-plugin-automatic/lv/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.12\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: automatic.cpp:229
 msgid ""
@@ -97,7 +97,7 @@ msgstr "Nezināms dnf5 automatic atskaišu izvadītājs: „{}”."
 #: automatic.cpp:523
 #, c++-format
 msgid "Failed to send email: {}"
-msgstr ""
+msgstr "Neizdevās nosūtīt e-pastu: {}"
 
 #: automatic.cpp:537
 #, c++-format
@@ -143,9 +143,9 @@ msgstr "[{}] dnf5-automatic: {}"
 #: emitters.cpp:188
 #, c++-format
 msgid "Mail command terminated by signal {}"
-msgstr ""
+msgstr "Pasta komandu pārtrauca signāls {}"
 
 #: emitters.cpp:191
 #, c++-format
 msgid "Mail command exited with status {}"
-msgstr ""
+msgstr "Pasta komanda beidza darbu ar statusu {}"
