@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-09 13:17+0000\n"
-"PO-Revision-Date: 2026-12-11 17:08+0000\n"
+"PO-Revision-Date: 2026-12-15 09:18+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/dnf5/"
 "libdnf5/lv/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.12.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: advisory/advisory.cpp:81
 #, c++-format
@@ -728,7 +728,7 @@ msgstr "RPM transakcijas pārbaude neizdevās."
 #: base/transaction.cpp:93
 msgid ""
 "Failed to obtain rpm transaction lock. Another transaction is in progress."
-msgstr "Neizdevās iegūt RPM transakcijas slēgumu. Notiek cita transakcija."
+msgstr "Neizdevās iegūt RPM transakcijas bloķējumu. Notiek cita transakcija."
 
 #: base/transaction.cpp:94
 msgid "Rpm transaction failed."
@@ -774,8 +774,8 @@ msgstr "neizdevās nolasīt skriptleta izvadi no cauruļvada"
 #, c++-format
 msgid "Failed to acquire system repo lock for writing, lock located at \"{}\""
 msgstr ""
-"Neizdevās iegūt sistēmas repozitorija slēgumu rakstīšanai, slēgums atrodas "
-"„{}”"
+"Neizdevās iegūt sistēmas repozitorija bloķējumu rakstīšanai, bloķējums "
+"atrodas „{}”"
 
 #: base/transaction.cpp:1173
 #, c++-format
@@ -832,7 +832,7 @@ msgstr[2] ""
 
 #: base/vendor_change_manager.cpp:115
 msgid "{func}(): Cannot create directory: {path}: {msg}"
-msgstr "{func}(): nevar izveidot mapi: {path}: {msg}"
+msgstr "{func}(): nevar izveidot direktoriju: {path}: {msg}"
 
 #: base/vendor_change_manager.cpp:164
 msgid "{func}(): Cannot remove file: {path}: {msg}"
@@ -893,11 +893,11 @@ msgstr "Vaicājumā jābūt tieši vienam objektam."
 
 #: common/xdg.cpp:43
 msgid "get_user_home_dir(): Cannot determine the user's home directory"
-msgstr "get_user_home_dir(): nevar noteikt lietotāja mājas mapi"
+msgstr "get_user_home_dir(): nevar noteikt lietotāja mājas direktoriju"
 
 #: common/xdg.cpp:98
 msgid "get_user_runtime_dir(): Cannot determine the user's runtime directory"
-msgstr "get_user_runtime_dir(): nevar noteikt lietotāja izpildlaika mapi"
+msgstr "get_user_runtime_dir(): nevar noteikt lietotāja izpildlaika direktoriju"
 
 #: comps/environment/environment.cpp:361
 #, c++-format
@@ -1250,7 +1250,7 @@ msgstr "Nevar noteikt kešatmiņā esošā repozitorija id."
 
 #: repo/repo_cache_private.hpp:59
 msgid "Empty path to the repository cache directory."
-msgstr "Tukšs ceļš uz repozitorija kešatmiņas mapi."
+msgstr "Tukšs ceļš uz repozitorija kešatmiņas direktoriju."
 
 #: repo/repo_config_override.cpp:69
 #, c++-format
@@ -1260,7 +1260,7 @@ msgstr "Nevar iestatīt opciju „{}” repozitorijam „{}”: {}"
 #: repo/repo_config_override.cpp:84
 #, c++-format
 msgid "Cannot create directory \"{}\": {}"
-msgstr "Nevar izveidot mapi „{}”: {}"
+msgstr "Nevar izveidot direktoriju „{}”: {}"
 
 #: repo/repo_config_override.cpp:136 repo/repo_config_override.cpp:143
 #, c++-format
@@ -1363,7 +1363,8 @@ msgstr "Neizdevās ielādēt {} paplašinājumu repozitorijam „{}” no „{}�
 #, c++-format
 msgid "Failed to acquire system repo lock for reading, lock located at \"{}\""
 msgstr ""
-"Neizdevās iegūt sistēmas repozitorija slēgumu lasīšanai, slēgums atrodas „{}”"
+"Neizdevās iegūt sistēmas repozitorija bloķējumu lasīšanai, bloķējums atrodas "
+"„{}”"
 
 #: repo/solv_repo.cpp:455
 #, c++-format
@@ -1468,7 +1469,7 @@ msgstr "Neizdevās importēt publisko atslēgu „{}” rpmdb: {}"
 #: rpm/transaction.cpp:116
 #, c++-format
 msgid "Cannot set root directory \"{}\""
-msgstr "Nevar iestatīt saknes mapi „{}”"
+msgstr "Nevar iestatīt saknes direktoriju „{}”"
 
 #: rpm/transaction.cpp:127
 #, c-format
@@ -2271,7 +2272,7 @@ msgstr "kļūda, iegūstot datnes deskriptoru"
 
 #: utils/fs/temp.cpp:42
 msgid "cannot create temporary directory"
-msgstr "nevar izveidot pagaidu mapi"
+msgstr "nevar izveidot pagaidu direktoriju"
 
 #: utils/fs/temp.cpp:89
 msgid "cannot create temporary file"
@@ -2335,7 +2336,7 @@ msgstr "Nevar iestatīt lokāli „{}”: {}"
 #: utils/locker.cpp:101
 #, c++-format
 msgid "Failed to obtain lock \"{}\""
-msgstr "Neizdevās iegūt slēgumu „{}”"
+msgstr "Neizdevās iegūt bloķējumu „{}”"
 
 #: utils/locker.cpp:111
 msgid "File is already open."
@@ -2344,52 +2345,52 @@ msgstr "Datne jau ir atvērta."
 #: utils/locker.cpp:124
 #, c++-format
 msgid "Failed to open lock file \"{}\""
-msgstr "Neizdevās atvērt slēguma datni „{}”"
+msgstr "Neizdevās atvērt bloķējuma datni „{}”"
 
 #: utils/locker.cpp:130 utils/locker.cpp:167
 #, c++-format
 msgid "The lock file \"{}\" is not opened"
-msgstr "Slēguma datne „{}” nav atvērta"
+msgstr "Bloķējuma datne „{}” nav atvērta"
 
 #: utils/locker.cpp:135
 #, c++-format
 msgid "Failed to truncate lock file \"{}\""
-msgstr "Neizdevās saīsināt slēguma datni „{}”"
+msgstr "Neizdevās saīsināt bloķējuma datni „{}”"
 
 #: utils/locker.cpp:138 utils/locker.cpp:175
 #, c++-format
 msgid "Failed to seek lock file \"{}\""
-msgstr "Neizdevās pārvietoties slēguma datnē „{}”"
+msgstr "Neizdevās pārvietoties bloķējuma datnē „{}”"
 
 #: utils/locker.cpp:146
 #, c++-format
 msgid "Failed to write to lock file \"{}\""
-msgstr "Neizdevās rakstīt slēguma datnē „{}”"
+msgstr "Neizdevās rakstīt bloķējuma datnē „{}”"
 
 #: utils/locker.cpp:153
 #, c++-format
 msgid "Failed to sync lock file \"{}\""
-msgstr "Neizdevās sinhronizēt slēguma datni „{}”"
+msgstr "Neizdevās sinhronizēt bloķējuma datni „{}”"
 
 #: utils/locker.cpp:181
 #, c++-format
 msgid "Failed to read from lock file \"{}\""
-msgstr "Neizdevās nolasīt no slēguma datnes „{}”"
+msgstr "Neizdevās nolasīt no bloķējuma datnes „{}”"
 
 #: utils/locker.cpp:194
 #, c++-format
 msgid "The lock file \"{}\" is not locked"
-msgstr "Slēguma datne „{}” nav slēgta"
+msgstr "Bloķējuma datne „{}” nav bloķēta"
 
 #: utils/locker.cpp:207
 #, c++-format
 msgid "Failed to close lock file \"{}\""
-msgstr "Neizdevās aizvērt slēguma datni „{}”"
+msgstr "Neizdevās aizvērt bloķējuma datni „{}”"
 
 #: utils/locker.cpp:211
 #, c++-format
 msgid "Failed to delete lock file \"{}\""
-msgstr "Neizdevās dzēst slēguma datni „{}”"
+msgstr "Neizdevās dzēst bloķējuma datni „{}”"
 
 #: utils/sqlite3/sqlite3.cpp:29
 #, c++-format
