@@ -1,15 +1,15 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
-# hsu zangmen <chzang55@gmail.com>, 2025.
+# hsu zangmen <chzang55@gmail.com>, 2025, 2026.
 # Cheng-Chia Tseng <pswo10680@gmail.com>, 2025.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-09 13:17+0000\n"
-"PO-Revision-Date: 2025-07-02 18:28+0000\n"
-"Last-Translator: Cheng-Chia Tseng <pswo10680@gmail.com>\n"
+"PO-Revision-Date: 2026-12-15 09:02+0000\n"
+"Last-Translator: hsu zangmen <chzang55@gmail.com>\n"
 "Language-Team: Chinese (Traditional) <https://translate.fedoraproject.org/"
 "projects/dnf5/dnf5daemon-server/zh_TW/>\n"
 "Language: zh_TW\n"
@@ -17,20 +17,19 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.12.2\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: threads_manager.cpp:100
-#, fuzzy, c++-format
-#| msgid "Failed to use locale \"{}\"."
+#, c++-format
 msgid "Invalid locale \"{}\"."
-msgstr "使用語言地區環境「{}」失敗。"
+msgstr "使用語言地區環境 \"{}\" 失敗。"
 
 #: threads_manager.cpp:106
 #, c++-format
 msgid "Failed to create locale \"{}\"."
-msgstr "建立語言地區環境「{}」失敗。"
+msgstr "建立語言地區環境 \"{}\" 失敗。"
 
 #: threads_manager.cpp:111
 #, c++-format
 msgid "Failed to use locale \"{}\"."
-msgstr "使用語言地區環境「{}」失敗。"
+msgstr "使用語言地區環境 \"{}\"失敗。"
