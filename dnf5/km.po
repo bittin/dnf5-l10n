@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-09 13:17+0000\n"
+"POT-Creation-Date: 2026-12-15 13:34+0000\n"
 "PO-Revision-Date: 2026-11-03 09:51+0000\n"
 "Last-Translator: GitHub webhook <noreply-webhook-github@weblate.org>\n"
 "Language-Team: Khmer (Central) <https://translate.fedoraproject.org/projects/"
@@ -395,11 +395,11 @@ msgid ""
 "option."
 msgstr ""
 
-#: commands/check-upgrade/check-upgrade.cpp:47
+#: commands/check-upgrade/check-upgrade.cpp:49
 msgid "Check for available package upgrades"
 msgstr "ពិនិត្យថាតើមាន packages ណាដែលអាចធ្វើកំណែទម្រង់បាន"
 
-#: commands/check-upgrade/check-upgrade.cpp:54
+#: commands/check-upgrade/check-upgrade.cpp:56
 msgid ""
 "Reports the lowest versions of packages that fix advisories of type bugfix, "
 "enhancement, security, or newpackage. In case that any option limiting "
@@ -410,6 +410,13 @@ msgstr ""
 "enhancement, security, ឬ newpackage។ ក្នុងករណីដែលជម្រើសណាមួយបានកំណត់ advisories "
 "ត្រូវបានប្រើប្រាស់របាយការណ៍នៃកំណែទាបបំផុតនៃ packages ដែលកែតម្រូវ advisories "
 "ត្រូវនឹងលក្ខណ:សម្បត្តិនៃ advisory ដែលបានជ្រើសរើស"
+
+#. Note for translators: The argument is the number of available updates.
+#: commands/check-upgrade/check-upgrade.cpp:259
+#, c++-format
+msgid "No security updates needed, but {} update available"
+msgid_plural "No security updates needed, but {} updates available"
+msgstr[0] ""
 
 #: commands/check/check.cpp:247
 msgid "Check for problems in the packagedb"

@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-09 13:17+0000\n"
+"POT-Creation-Date: 2026-12-15 13:34+0000\n"
 "PO-Revision-Date: 2026-11-17 11:08+0000\n"
 "Last-Translator: Lefteris T <lefteris592@gmail.com>\n"
 "Language-Team: Greek <https://translate.fedoraproject.org/projects/dnf5/dnf5/"
@@ -431,11 +431,11 @@ msgid ""
 "option."
 msgstr ""
 
-#: commands/check-upgrade/check-upgrade.cpp:47
+#: commands/check-upgrade/check-upgrade.cpp:49
 msgid "Check for available package upgrades"
 msgstr "Έλεγχος για διαθέσιμες αναβαθμίσεις πακέτων"
 
-#: commands/check-upgrade/check-upgrade.cpp:54
+#: commands/check-upgrade/check-upgrade.cpp:56
 msgid ""
 "Reports the lowest versions of packages that fix advisories of type bugfix, "
 "enhancement, security, or newpackage. In case that any option limiting "
@@ -446,6 +446,14 @@ msgstr ""
 "bugfix, enhancement, security, ή newpackage. Σε περίπτωση χρήσης επιλογής "
 "περιορισμού των ειδοποιήσεων, αναφέρει τις χαμηλότερες εκδόσεις πακέτων που "
 "διορθώνουν ειδοποιήσεις που αντιστοιχούν στις επιλεγμένες ιδιότητες"
+
+#. Note for translators: The argument is the number of available updates.
+#: commands/check-upgrade/check-upgrade.cpp:259
+#, c++-format
+msgid "No security updates needed, but {} update available"
+msgid_plural "No security updates needed, but {} updates available"
+msgstr[0] ""
+msgstr[1] ""
 
 #: commands/check/check.cpp:247
 msgid "Check for problems in the packagedb"

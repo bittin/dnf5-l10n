@@ -20,7 +20,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-09 13:17+0000\n"
+"POT-Creation-Date: 2026-12-15 13:34+0000\n"
 "PO-Revision-Date: 2026-11-03 09:48+0000\n"
 "Last-Translator: Luke Na <narukeu@outlook.com>\n"
 "Language-Team: Chinese (Simplified) <https://translate.fedoraproject.org/"
@@ -386,11 +386,11 @@ msgstr ""
 "受保护的多余软件包：{0}（及其依赖项）无法卸载，可将其标记为用户安装，或修改 "
 "protected_packages 配置项。"
 
-#: commands/check-upgrade/check-upgrade.cpp:47
+#: commands/check-upgrade/check-upgrade.cpp:49
 msgid "Check for available package upgrades"
 msgstr "检查可用的软件包更新"
 
-#: commands/check-upgrade/check-upgrade.cpp:54
+#: commands/check-upgrade/check-upgrade.cpp:56
 msgid ""
 "Reports the lowest versions of packages that fix advisories of type bugfix, "
 "enhancement, security, or newpackage. In case that any option limiting "
@@ -400,6 +400,13 @@ msgstr ""
 "报告修复bugfix、enhancement、security或newpackage类型公告的软件包的最低版本。"
 "如果使用任何限制建议的选项，它会报告修复与所选建议属性匹配的建议的软件包的最"
 "低版本"
+
+#. Note for translators: The argument is the number of available updates.
+#: commands/check-upgrade/check-upgrade.cpp:259
+#, c++-format
+msgid "No security updates needed, but {} update available"
+msgid_plural "No security updates needed, but {} updates available"
+msgstr[0] ""
 
 #: commands/check/check.cpp:247
 msgid "Check for problems in the packagedb"

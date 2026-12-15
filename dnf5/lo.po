@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-09 13:17+0000\n"
+"POT-Creation-Date: 2026-12-15 13:34+0000\n"
 "PO-Revision-Date: 2026-11-03 10:03+0000\n"
 "Last-Translator: Bone NI <bounkirdni@gmail.com>\n"
 "Language-Team: Lao <https://translate.fedoraproject.org/projects/dnf5/dnf5/"
@@ -372,11 +372,11 @@ msgstr ""
 "ແພັກເກດທີ່ຖືກປ້ອງກັນທີ່ບໍ່ຈຳເປັນ: {0} (ແລະ ໂຕທີ່ມັນຕ້ອງການ) ບໍ່ສາມາດລຶບອອກໄດ້, "
 "ໃຫ້ໝາຍມັນເປັນການຕິດຕັ້ງໂດຍຜູ້ໃຊ້ ຫຼື ປ່ຽນຕົວເລືອກການຕັ້ງຄ່າ protected_packages."
 
-#: commands/check-upgrade/check-upgrade.cpp:47
+#: commands/check-upgrade/check-upgrade.cpp:49
 msgid "Check for available package upgrades"
 msgstr "ກວດສອບການອັບເກຣດແພັກເກດທີ່ມີໃຫ້ໃຊ້"
 
-#: commands/check-upgrade/check-upgrade.cpp:54
+#: commands/check-upgrade/check-upgrade.cpp:56
 msgid ""
 "Reports the lowest versions of packages that fix advisories of type bugfix, "
 "enhancement, security, or newpackage. In case that any option limiting "
@@ -386,6 +386,13 @@ msgstr ""
 "ລາຍງານເວີຊັນຕໍ່າສຸດຂອງແພັກເກດທີ່ແກ້ໄຂແຈ້ງການປະເພດ bugfix, enhancement, security, ຫຼື "
 "newpackage. ໃນກໍລະນີທີ່ມີການໃຊ້ທາງເລືອກຈຳກັດແຈ້ງການ "
 "ມັນຈະລາຍງານເວີຊັນຕໍ່າສຸດຂອງແພັກເກດທີ່ແກ້ໄຂແຈ້ງການເຊິ່ງກົງກັບຄຸນສົມບັດແຈ້ງການທີ່ເລືອກໄວ້"
+
+#. Note for translators: The argument is the number of available updates.
+#: commands/check-upgrade/check-upgrade.cpp:259
+#, c++-format
+msgid "No security updates needed, but {} update available"
+msgid_plural "No security updates needed, but {} updates available"
+msgstr[0] ""
 
 #: commands/check/check.cpp:247
 msgid "Check for problems in the packagedb"
