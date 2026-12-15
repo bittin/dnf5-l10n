@@ -1,7 +1,7 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
-# hsu zangmen <chzang55@gmail.com>, 2025.
+# hsu zangmen <chzang55@gmail.com>, 2025, 2026.
 # Weblate Translation Memory <noreply-mt-weblate-translation-memory@weblate.org>, 2025.
 # Cheng-Chia Tseng <pswo10680@gmail.com>, 2025, 2026.
 msgid ""
@@ -9,8 +9,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-09 13:17+0000\n"
-"PO-Revision-Date: 2026-08-25 14:18+0000\n"
-"Last-Translator: Cheng-Chia Tseng <pswo10680@gmail.com>\n"
+"PO-Revision-Date: 2026-12-15 09:02+0000\n"
+"Last-Translator: hsu zangmen <chzang55@gmail.com>\n"
 "Language-Team: Chinese (Traditional) <https://translate.fedoraproject.org/"
 "projects/dnf5/libdnf5-plugin-actions/zh_TW/>\n"
 "Language: zh_TW\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.8.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: actions.cpp:239
 #, c++-format
@@ -74,10 +74,9 @@ msgid "Missing command"
 msgstr "缺少命令"
 
 #: actions.cpp:946
-#, fuzzy, c++-format
-#| msgid "Synax error: Missing equal sign (=) in action output line: {}"
+#, c++-format
 msgid "Syntax error: Missing equal sign (=) in action output line: {}"
-msgstr "語法錯誤：動作輸出列中缺少等號 (=)：{}"
+msgstr "語法錯誤：動作輸出行中缺少等號 (=)：{}"
 
 #: actions.cpp:957
 #, c++-format
