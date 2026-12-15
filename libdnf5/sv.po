@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-09 13:17+0000\n"
+"POT-Creation-Date: 2026-12-15 13:34+0000\n"
 "PO-Revision-Date: 2026-11-19 21:57+0000\n"
 "Last-Translator: Evan Goode <egoode@redhat.com>\n"
 "Language-Team: Swedish <https://translate.fedoraproject.org/projects/dnf5/"
@@ -720,34 +720,34 @@ msgstr "Problem: "
 msgid "Problem {}: "
 msgstr "Problem {}: "
 
-#: base/transaction.cpp:89
+#: base/transaction.cpp:90
 msgid "This transaction has been already run before."
 msgstr "Denna transaktion har redan körts tidigare."
 
-#: base/transaction.cpp:90
+#: base/transaction.cpp:91
 msgid "Cannot run transaction with resolving problems."
 msgstr "Det går inte att köra transaktionen för att lösa problem."
 
-#: base/transaction.cpp:91
+#: base/transaction.cpp:92
 msgid "Rpm transaction check failed."
 msgstr "Rpm transaktionskontroll misslyckades."
 
-#: base/transaction.cpp:93
+#: base/transaction.cpp:94
 msgid ""
 "Failed to obtain rpm transaction lock. Another transaction is in progress."
 msgstr ""
 "Misslyckades att erhålla rpm-transaktionslås. Ytterligare en transaktion "
 "pågår."
 
-#: base/transaction.cpp:94
+#: base/transaction.cpp:95
 msgid "Rpm transaction failed."
 msgstr "Rpm-transaktion misslyckades."
 
-#: base/transaction.cpp:95
+#: base/transaction.cpp:96
 msgid "Signature verification failed."
 msgstr "Signaturverifiering misslyckades."
 
-#: base/transaction.cpp:97
+#: base/transaction.cpp:98
 msgid ""
 "This transaction is no longer valid because the system repository has "
 "changed since it was loaded."
@@ -755,37 +755,37 @@ msgstr ""
 "Denna transaktion är inte längre giltig eftersom systemarkivet har ändrats "
 "sedan det lästes in."
 
-#: base/transaction.cpp:101
+#: base/transaction.cpp:102
 msgid "The repository does not have any OpenPGP keys configured."
 msgstr "Förrådet har inga OpenPGP-nycklar konfigurerade."
 
-#: base/transaction.cpp:102
+#: base/transaction.cpp:103
 msgid "Public key is not installed."
 msgstr "Publik nyckel är inte installerad."
 
-#: base/transaction.cpp:103
+#: base/transaction.cpp:104
 msgid "Canceled by the user."
 msgstr "Avbröts av användaren."
 
-#: base/transaction.cpp:104
+#: base/transaction.cpp:105
 msgid "Public key import failed."
 msgstr "Import av publik nyckel misslyckades."
 
-#: base/transaction.cpp:997
+#: base/transaction.cpp:996
 msgid "poll failed during scriptlets pipe processing"
 msgstr "poll misslyckades under bearbetning av pipe för skriptdelar"
 
-#: base/transaction.cpp:1020
+#: base/transaction.cpp:1019
 msgid "failed to read scriptlet output from pipe"
 msgstr "Misslyckades med att läsa scriptlet-utdata från pipe"
 
-#: base/transaction.cpp:1103
+#: base/transaction.cpp:1102
 #, c++-format
 msgid "Failed to acquire system repo lock for writing, lock located at \"{}\""
 msgstr ""
 "Misslyckades att förvärva systemarkivet för skrivning, låset finns på \"{}\""
 
-#: base/transaction.cpp:1173
+#: base/transaction.cpp:1172
 #, c++-format
 msgid "Invalid tsflag: {}"
 msgstr "Ogiltig tsflag: {}"
@@ -1191,7 +1191,7 @@ msgstr ""
 msgid "Already downloaded"
 msgstr "Redan hämtat"
 
-#: repo/package_downloader.cpp:303
+#: repo/package_downloader.cpp:306
 msgid "Failed to download packages"
 msgstr "Misslyckades med att ladda ner paket"
 
@@ -1221,7 +1221,7 @@ msgstr ""
 msgid "Repository \"{}\" has unsupported type \"{}\", skipping."
 msgstr "Förråd \"{}\" har ostödd typ \"{}\", hoppar över."
 
-#: repo/repo.cpp:222 repo/repo.cpp:242 repo/repo_sack.cpp:374
+#: repo/repo.cpp:222 repo/repo.cpp:242 repo/repo_sack.cpp:375
 #, c++-format
 msgid "Failed to download metadata ({}: \"{}\") for repository \"{}\": {}"
 msgstr "Misslyckades att ladda ner metadata ({}: \"{}\") för förråd \"{}\" {}"
@@ -1332,7 +1332,7 @@ msgstr "Misslyckades att lista OpenPGP nycklar: {}"
 msgid "Failed to import OpenPGP keys: {}"
 msgstr "Misslyckades att importera OpenPGP nycklar: {}"
 
-#: repo/repo_sack.cpp:160
+#: repo/repo_sack.cpp:161
 #, c++-format
 msgid ""
 "Failed to create repo \"{}\": Id is present more than once in the "
@@ -1341,65 +1341,65 @@ msgstr ""
 "Misslyckades att skapa förråd \"{}\": Id finns mer än en gång i "
 "konfigurationen"
 
-#: repo/repo_sack.cpp:641
+#: repo/repo_sack.cpp:642
 #, c++-format
 msgid "Cache-only enabled but no cache for repository \"{}\""
 msgstr "Endast cache aktiverat men ingen cache för förråd \"{}\""
 
-#: repo/solv_repo.cpp:268
+#: repo/solv_repo.cpp:269
 #, c++-format
 msgid "Failed to load repomd for repo \"{}\" from \"{}\": {}."
 msgstr "Misslyckades att ladda repomd för förråd \"{}\" från \"{}\": {}."
 
-#: repo/solv_repo.cpp:276
+#: repo/solv_repo.cpp:277
 #, c++-format
 msgid "Failed to load primary for repo \"{}\" from \"{}\": {}."
 msgstr "Misslyckades att ladda primärt för förråd \"{}\" från \"{}\": {}."
 
-#: repo/solv_repo.cpp:324
+#: repo/solv_repo.cpp:325
 #, c++-format
 msgid "Unsupported extended repodata type for the system repo: \"{}\"."
 msgstr "Utvidgad repodatatyp som inte stöds för systemförråd: \"{}\"."
 
-#: repo/solv_repo.cpp:396
+#: repo/solv_repo.cpp:397
 #, c++-format
 msgid "Failed to load {} extension for repo \"{}\" from \"{}\": {}"
 msgstr "Misslyckades att ladda {} utökning för förråd \"{}\" från \"{}\": {}"
 
-#: repo/solv_repo.cpp:436
+#: repo/solv_repo.cpp:437
 #, c++-format
 msgid "Failed to acquire system repo lock for reading, lock located at \"{}\""
 msgstr ""
 "Misslyckades att förvärva systemarkives lås för skrivning, lås finns på \"{}"
 "\""
 
-#: repo/solv_repo.cpp:455
+#: repo/solv_repo.cpp:456
 #, c++-format
 msgid "Failed to load system repo from root \"{}\": {}"
 msgstr "Misslyckades att ladda systemförråd från root \"{}\": {}"
 
-#: repo/solv_repo.cpp:559
+#: repo/solv_repo.cpp:560
 #, c++-format
 msgid "Failed to load {} cache for repo \"{}\" from \"{}\": {}"
 msgstr "Misslyckades att ladda {} cache för förråd \"{}\" från \"{}\": {}"
 
-#: repo/solv_repo.cpp:613
+#: repo/solv_repo.cpp:614
 #, c++-format
 msgid "Failed to write primary cache for repo \"{}\" to \"{}\": {}"
 msgstr "Misslyckades att skriva primärcache för förråd \"{}\" till \"{}\": {}"
 
-#: repo/solv_repo.cpp:635
+#: repo/solv_repo.cpp:636
 #, c++-format
 msgid "Failed to re-load primary cache for repo \"{}\" from \"{}\": {}"
 msgstr ""
 "Misslyckades att ladda om primär cache för förråd \"{}\" från \"{}\": {}"
 
-#: repo/solv_repo.cpp:700
+#: repo/solv_repo.cpp:701
 #, c++-format
 msgid "Failed to write {} cache for repo \"{}\" to \"{}\": {}"
 msgstr "Misslyckades att skriva {} cache för förråd \"{}\" till \"{}\": {}"
 
-#: repo/solv_repo.cpp:721
+#: repo/solv_repo.cpp:722
 #, c++-format
 msgid "Failed to re-load {} cache for repo \"{}\" from \"{}\": {}"
 msgstr "Misslyckades att ladda om {} cache för förråd \"{}\" från \"{}\": {}"

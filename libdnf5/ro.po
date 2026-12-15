@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-09 13:17+0000\n"
+"POT-Creation-Date: 2026-12-15 13:34+0000\n"
 "PO-Revision-Date: 2026-11-03 09:44+0000\n"
 "Last-Translator: Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>\n"
 "Language-Team: Romanian <https://translate.fedoraproject.org/projects/dnf5/"
@@ -730,34 +730,34 @@ msgstr "Problemă: "
 msgid "Problem {}: "
 msgstr "Problema {}: "
 
-#: base/transaction.cpp:89
+#: base/transaction.cpp:90
 msgid "This transaction has been already run before."
 msgstr "Această tranzacție a fost deja efectuată înainte."
 
-#: base/transaction.cpp:90
+#: base/transaction.cpp:91
 msgid "Cannot run transaction with resolving problems."
 msgstr "Nu se poate executa tranzacția cu rezolvarea problemelor."
 
-#: base/transaction.cpp:91
+#: base/transaction.cpp:92
 msgid "Rpm transaction check failed."
 msgstr "Verificarea tranzacției RPM a eșuat."
 
-#: base/transaction.cpp:93
+#: base/transaction.cpp:94
 msgid ""
 "Failed to obtain rpm transaction lock. Another transaction is in progress."
 msgstr ""
 "Nu s-a reușit obținerea blocării tranzacției RPM. O altă tranzacție este în "
 "desfășurare."
 
-#: base/transaction.cpp:94
+#: base/transaction.cpp:95
 msgid "Rpm transaction failed."
 msgstr "Tranzacția RPM a eșuat."
 
-#: base/transaction.cpp:95
+#: base/transaction.cpp:96
 msgid "Signature verification failed."
 msgstr "Verificarea semnăturii a eșuat."
 
-#: base/transaction.cpp:97
+#: base/transaction.cpp:98
 msgid ""
 "This transaction is no longer valid because the system repository has "
 "changed since it was loaded."
@@ -765,38 +765,38 @@ msgstr ""
 "Această tranzacție nu mai este validă, deoarece depozitul sistemului s-a "
 "modificat de la momentul încărcării acestuia."
 
-#: base/transaction.cpp:101
+#: base/transaction.cpp:102
 msgid "The repository does not have any OpenPGP keys configured."
 msgstr "Depozitul nu are nicio cheie OpenPGP configurată."
 
-#: base/transaction.cpp:102
+#: base/transaction.cpp:103
 msgid "Public key is not installed."
 msgstr "Cheia publică nu este instalată."
 
-#: base/transaction.cpp:103
+#: base/transaction.cpp:104
 msgid "Canceled by the user."
 msgstr "Anulată de către utilizator."
 
-#: base/transaction.cpp:104
+#: base/transaction.cpp:105
 msgid "Public key import failed."
 msgstr "Importarea cheii publice a eșuat."
 
-#: base/transaction.cpp:997
+#: base/transaction.cpp:996
 msgid "poll failed during scriptlets pipe processing"
 msgstr "interogarea în timpul procesării fluxului scriptlet-urilor a eșuat"
 
-#: base/transaction.cpp:1020
+#: base/transaction.cpp:1019
 msgid "failed to read scriptlet output from pipe"
 msgstr "eșec la citirea ieșirii scriptlet-ului din conductă"
 
-#: base/transaction.cpp:1103
+#: base/transaction.cpp:1102
 #, c++-format
 msgid "Failed to acquire system repo lock for writing, lock located at \"{}\""
 msgstr ""
 "Nu s-a putut obține blocarea depozitului de sistem pentru scriere; blocarea "
 "se află la „{}”"
 
-#: base/transaction.cpp:1173
+#: base/transaction.cpp:1172
 #, c++-format
 msgid "Invalid tsflag: {}"
 msgstr "tsflag nevalid: {}"
@@ -1218,7 +1218,7 @@ msgstr ""
 msgid "Already downloaded"
 msgstr "Deja descărcat(e)"
 
-#: repo/package_downloader.cpp:303
+#: repo/package_downloader.cpp:306
 msgid "Failed to download packages"
 msgstr "Descărcarea pachetelor a eșuat"
 
@@ -1248,7 +1248,7 @@ msgstr ""
 msgid "Repository \"{}\" has unsupported type \"{}\", skipping."
 msgstr "Depozitul „{}” are tipul neacceptat „{}”, se omite."
 
-#: repo/repo.cpp:222 repo/repo.cpp:242 repo/repo_sack.cpp:374
+#: repo/repo.cpp:222 repo/repo.cpp:242 repo/repo_sack.cpp:375
 #, c++-format
 msgid "Failed to download metadata ({}: \"{}\") for repository \"{}\": {}"
 msgstr "Descărcarea metadatelor ({}: „{}”) pentru depozitul „{}” a eșuat: {}"
@@ -1359,7 +1359,7 @@ msgstr "Eșec la listarea cheilor OpenPGP: {}"
 msgid "Failed to import OpenPGP keys: {}"
 msgstr "Importare eșuată a cheilor OpenPGP: {}"
 
-#: repo/repo_sack.cpp:160
+#: repo/repo_sack.cpp:161
 #, c++-format
 msgid ""
 "Failed to create repo \"{}\": Id is present more than once in the "
@@ -1368,70 +1368,70 @@ msgstr ""
 "Nu s-a reușit crearea depozitului „{}”: Id-ul este prezent de mai multe ori "
 "în configurație"
 
-#: repo/repo_sack.cpp:641
+#: repo/repo_sack.cpp:642
 #, c++-format
 msgid "Cache-only enabled but no cache for repository \"{}\""
 msgstr ""
 "Opțiunea cache-only este activată, dar nu există cache pentru depozitul „{}”"
 
-#: repo/solv_repo.cpp:268
+#: repo/solv_repo.cpp:269
 #, c++-format
 msgid "Failed to load repomd for repo \"{}\" from \"{}\": {}."
 msgstr "Încărcarea repomd pentru repo „{}” de la „{}” a eșuat: {}."
 
-#: repo/solv_repo.cpp:276
+#: repo/solv_repo.cpp:277
 #, c++-format
 msgid "Failed to load primary for repo \"{}\" from \"{}\": {}."
 msgstr "Încărcarea „primary” pentru repo „{}” de la „{}” a eșuat: {}."
 
-#: repo/solv_repo.cpp:324
+#: repo/solv_repo.cpp:325
 #, c++-format
 msgid "Unsupported extended repodata type for the system repo: \"{}\"."
 msgstr "Tip repodata extins neacceptat pentru depozitul sistemului: „{}”."
 
-#: repo/solv_repo.cpp:396
+#: repo/solv_repo.cpp:397
 #, c++-format
 msgid "Failed to load {} extension for repo \"{}\" from \"{}\": {}"
 msgstr ""
 "Nu s-a reușit încărcarea extensiei {} pentru depozitul „{}” de la „{}”: {}"
 
-#: repo/solv_repo.cpp:436
+#: repo/solv_repo.cpp:437
 #, c++-format
 msgid "Failed to acquire system repo lock for reading, lock located at \"{}\""
 msgstr ""
 "Nu s-a putut obține blocarea depozitului de sistem pentru citire; blocarea "
 "se află la „{}”"
 
-#: repo/solv_repo.cpp:455
+#: repo/solv_repo.cpp:456
 #, c++-format
 msgid "Failed to load system repo from root \"{}\": {}"
 msgstr "Încărcarea depozitului de sistem de la rădăcina „{}” a eșuat: {}"
 
-#: repo/solv_repo.cpp:559
+#: repo/solv_repo.cpp:560
 #, c++-format
 msgid "Failed to load {} cache for repo \"{}\" from \"{}\": {}"
 msgstr ""
 "Nu s-a putut încărca cache-ul {} pentru depozitul repo „{}” din „{}”: {}"
 
-#: repo/solv_repo.cpp:613
+#: repo/solv_repo.cpp:614
 #, c++-format
 msgid "Failed to write primary cache for repo \"{}\" to \"{}\": {}"
 msgstr ""
 "Scrierea cache-ului „primary” pentru depozitul „{}” în „{}” a eșuat: {}"
 
-#: repo/solv_repo.cpp:635
+#: repo/solv_repo.cpp:636
 #, c++-format
 msgid "Failed to re-load primary cache for repo \"{}\" from \"{}\": {}"
 msgstr ""
 "A eșuat reîncărcarea cache-ului „primary” pentru depozitul „{}” din „{}”: {}"
 
-#: repo/solv_repo.cpp:700
+#: repo/solv_repo.cpp:701
 #, c++-format
 msgid "Failed to write {} cache for repo \"{}\" to \"{}\": {}"
 msgstr ""
 "Scrierea cache-ului cache-ul {} pentru depozitul „{}” în „{}”: {} a eșuat"
 
-#: repo/solv_repo.cpp:721
+#: repo/solv_repo.cpp:722
 #, c++-format
 msgid "Failed to re-load {} cache for repo \"{}\" from \"{}\": {}"
 msgstr ""

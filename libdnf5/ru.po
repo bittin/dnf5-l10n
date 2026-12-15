@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-09 13:17+0000\n"
+"POT-Creation-Date: 2026-12-15 13:34+0000\n"
 "PO-Revision-Date: 2026-11-03 09:40+0000\n"
 "Last-Translator: Andrei Stepanov <adem4ik@gmail.com>\n"
 "Language-Team: Russian <https://translate.fedoraproject.org/projects/dnf5/"
@@ -723,33 +723,33 @@ msgstr "Проблема: "
 msgid "Problem {}: "
 msgstr "Проблема {}: "
 
-#: base/transaction.cpp:89
+#: base/transaction.cpp:90
 msgid "This transaction has been already run before."
 msgstr "Эта транзакция уже выполнялась ранее."
 
-#: base/transaction.cpp:90
+#: base/transaction.cpp:91
 msgid "Cannot run transaction with resolving problems."
 msgstr "Невозможно запустить транзакцию с разрешением проблем."
 
-#: base/transaction.cpp:91
+#: base/transaction.cpp:92
 msgid "Rpm transaction check failed."
 msgstr "Сбой проверки транзакций rpm."
 
-#: base/transaction.cpp:93
+#: base/transaction.cpp:94
 msgid ""
 "Failed to obtain rpm transaction lock. Another transaction is in progress."
 msgstr ""
 "Не удалось получить блокировку транзакции rpm. Выполняется другая транзакция."
 
-#: base/transaction.cpp:94
+#: base/transaction.cpp:95
 msgid "Rpm transaction failed."
 msgstr "Сбой транзакции rpm."
 
-#: base/transaction.cpp:95
+#: base/transaction.cpp:96
 msgid "Signature verification failed."
 msgstr "Сбой проверки подписей."
 
-#: base/transaction.cpp:97
+#: base/transaction.cpp:98
 msgid ""
 "This transaction is no longer valid because the system repository has "
 "changed since it was loaded."
@@ -757,38 +757,38 @@ msgstr ""
 "Эта транзакция больше не действительна, поскольку системный репозиторий "
 "изменился с момента его загрузки."
 
-#: base/transaction.cpp:101
+#: base/transaction.cpp:102
 msgid "The repository does not have any OpenPGP keys configured."
 msgstr "В репозитории не настроено ни одного ключа OpenPGP."
 
-#: base/transaction.cpp:102
+#: base/transaction.cpp:103
 msgid "Public key is not installed."
 msgstr "Публичный ключ не установлен."
 
-#: base/transaction.cpp:103
+#: base/transaction.cpp:104
 msgid "Canceled by the user."
 msgstr "Отменено пользователем."
 
-#: base/transaction.cpp:104
+#: base/transaction.cpp:105
 msgid "Public key import failed."
 msgstr "Сбой импорта публичного ключа."
 
-#: base/transaction.cpp:997
+#: base/transaction.cpp:996
 msgid "poll failed during scriptlets pipe processing"
 msgstr "сбой poll во время обработки канала scriptlet'ов"
 
-#: base/transaction.cpp:1020
+#: base/transaction.cpp:1019
 msgid "failed to read scriptlet output from pipe"
 msgstr "не удалось прочитать вывод scriptlet'а из канала"
 
-#: base/transaction.cpp:1103
+#: base/transaction.cpp:1102
 #, c++-format
 msgid "Failed to acquire system repo lock for writing, lock located at \"{}\""
 msgstr ""
 "Не удалось получить блокировку системного репозитория для записи; блокировка "
 "находится по пути \"{}\""
 
-#: base/transaction.cpp:1173
+#: base/transaction.cpp:1172
 #, c++-format
 msgid "Invalid tsflag: {}"
 msgstr "Недопустимый tsflag: {}"
@@ -1209,7 +1209,7 @@ msgstr "Невозможно загрузить пакет \"{0}\", активи
 msgid "Already downloaded"
 msgstr "Уже загружено"
 
-#: repo/package_downloader.cpp:303
+#: repo/package_downloader.cpp:306
 msgid "Failed to download packages"
 msgstr "Не удалось загрузить пакеты"
 
@@ -1240,7 +1240,7 @@ msgstr ""
 msgid "Repository \"{}\" has unsupported type \"{}\", skipping."
 msgstr "Репозиторий \"{}\" имеет неподдерживаемый тип \"{}\", пропуск."
 
-#: repo/repo.cpp:222 repo/repo.cpp:242 repo/repo_sack.cpp:374
+#: repo/repo.cpp:222 repo/repo.cpp:242 repo/repo_sack.cpp:375
 #, c++-format
 msgid "Failed to download metadata ({}: \"{}\") for repository \"{}\": {}"
 msgstr "Не удалось загрузить метаданные ({}: «{}») для репозитория «{}»: {}"
@@ -1349,7 +1349,7 @@ msgstr "Не удалось перечислить OpenPGP-ключи: {}"
 msgid "Failed to import OpenPGP keys: {}"
 msgstr "Не удалось импортировать OpenPGP-ключи: {}"
 
-#: repo/repo_sack.cpp:160
+#: repo/repo_sack.cpp:161
 #, c++-format
 msgid ""
 "Failed to create repo \"{}\": Id is present more than once in the "
@@ -1358,69 +1358,69 @@ msgstr ""
 "Не удалось создать репозиторий \"{}\": Идентификатор присутствует в "
 "конфигурации более одного раза"
 
-#: repo/repo_sack.cpp:641
+#: repo/repo_sack.cpp:642
 #, c++-format
 msgid "Cache-only enabled but no cache for repository \"{}\""
 msgstr "Включено только кэширование, но нет кэша для репозитория \"{}\""
 
-#: repo/solv_repo.cpp:268
+#: repo/solv_repo.cpp:269
 #, c++-format
 msgid "Failed to load repomd for repo \"{}\" from \"{}\": {}."
 msgstr "Не удалось загрузить repomd для репозитория \"{}\" из \"{}\": {}."
 
-#: repo/solv_repo.cpp:276
+#: repo/solv_repo.cpp:277
 #, c++-format
 msgid "Failed to load primary for repo \"{}\" from \"{}\": {}."
 msgstr ""
 "Не удалось загрузить первичные данные для репозитория \"{}\" из \"{}\": {}."
 
-#: repo/solv_repo.cpp:324
+#: repo/solv_repo.cpp:325
 #, c++-format
 msgid "Unsupported extended repodata type for the system repo: \"{}\"."
 msgstr ""
 "Неподдерживаемый расширенный тип репо-данных для системного репозитория: \"{}"
 "\"."
 
-#: repo/solv_repo.cpp:396
+#: repo/solv_repo.cpp:397
 #, c++-format
 msgid "Failed to load {} extension for repo \"{}\" from \"{}\": {}"
 msgstr ""
 "Не удалось загрузить расширение {} для репозитория \"{}\" из \"{}\": {}"
 
-#: repo/solv_repo.cpp:436
+#: repo/solv_repo.cpp:437
 #, c++-format
 msgid "Failed to acquire system repo lock for reading, lock located at \"{}\""
 msgstr ""
 "Не удалось получить блокировку системного репозитория для чтения; блокировка "
 "находится по пути \"{}\""
 
-#: repo/solv_repo.cpp:455
+#: repo/solv_repo.cpp:456
 #, c++-format
 msgid "Failed to load system repo from root \"{}\": {}"
 msgstr "Не удалось загрузить системный репозиторий из корня \"{}\": {}"
 
-#: repo/solv_repo.cpp:559
+#: repo/solv_repo.cpp:560
 #, c++-format
 msgid "Failed to load {} cache for repo \"{}\" from \"{}\": {}"
 msgstr "Не удалось загрузить кеш {} для репозитория \"{}\" из \"{}\": {}"
 
-#: repo/solv_repo.cpp:613
+#: repo/solv_repo.cpp:614
 #, c++-format
 msgid "Failed to write primary cache for repo \"{}\" to \"{}\": {}"
 msgstr "Не удалось записать первичный кэш для репозитория \"{}\" в \"{}\": {}"
 
-#: repo/solv_repo.cpp:635
+#: repo/solv_repo.cpp:636
 #, c++-format
 msgid "Failed to re-load primary cache for repo \"{}\" from \"{}\": {}"
 msgstr ""
 "Не удалось перезагрузить первичный кэш для репозитория \"{}\" из \"{}\": {}"
 
-#: repo/solv_repo.cpp:700
+#: repo/solv_repo.cpp:701
 #, c++-format
 msgid "Failed to write {} cache for repo \"{}\" to \"{}\": {}"
 msgstr "Не удалось записать кеш {} для репозитория \"{}\" в \"{}\": {}"
 
-#: repo/solv_repo.cpp:721
+#: repo/solv_repo.cpp:722
 #, c++-format
 msgid "Failed to re-load {} cache for repo \"{}\" from \"{}\": {}"
 msgstr "Не удалось перезагрузить кеш {} для репозитория \"{}\" из \"{}\": {}"

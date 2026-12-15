@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-09 13:17+0000\n"
+"POT-Creation-Date: 2026-12-15 13:34+0000\n"
 "PO-Revision-Date: 2026-11-05 09:18+0000\n"
 "Last-Translator: Arif Budiman <arifpedia@gmail.com>\n"
 "Language-Team: Indonesian <https://translate.fedoraproject.org/projects/dnf5/"
@@ -731,34 +731,34 @@ msgstr "Masalah: "
 msgid "Problem {}: "
 msgstr "Masalah {}: "
 
-#: base/transaction.cpp:89
+#: base/transaction.cpp:90
 msgid "This transaction has been already run before."
 msgstr "Transaksi ini sudah pernah dilakukan sebelumnya."
 
-#: base/transaction.cpp:90
+#: base/transaction.cpp:91
 msgid "Cannot run transaction with resolving problems."
 msgstr ""
 "Tidak dapat menjalankan transaksi karena masalah yang sedang diselesaikan."
 
-#: base/transaction.cpp:91
+#: base/transaction.cpp:92
 msgid "Rpm transaction check failed."
 msgstr "Pemeriksaan transaksi RPM gagal."
 
-#: base/transaction.cpp:93
+#: base/transaction.cpp:94
 msgid ""
 "Failed to obtain rpm transaction lock. Another transaction is in progress."
 msgstr ""
 "Gagal mendapatkan kunci transaksi RPM. Transaksi lain sedang berlangsung."
 
-#: base/transaction.cpp:94
+#: base/transaction.cpp:95
 msgid "Rpm transaction failed."
 msgstr "Transaksi RPM gagal."
 
-#: base/transaction.cpp:95
+#: base/transaction.cpp:96
 msgid "Signature verification failed."
 msgstr "Verifikasi tanda tangan gagal."
 
-#: base/transaction.cpp:97
+#: base/transaction.cpp:98
 msgid ""
 "This transaction is no longer valid because the system repository has "
 "changed since it was loaded."
@@ -766,38 +766,38 @@ msgstr ""
 "Transaksi ini tidak lagi valid karena repositori sistem telah berubah sejak "
 "dimuat."
 
-#: base/transaction.cpp:101
+#: base/transaction.cpp:102
 msgid "The repository does not have any OpenPGP keys configured."
 msgstr "Repositori ini tidak memiliki kunci OpenPGP yang dikonfigurasi."
 
-#: base/transaction.cpp:102
+#: base/transaction.cpp:103
 msgid "Public key is not installed."
 msgstr "Kunci publik tidak terpasang."
 
-#: base/transaction.cpp:103
+#: base/transaction.cpp:104
 msgid "Canceled by the user."
 msgstr "Dibatalkan oleh pengguna."
 
-#: base/transaction.cpp:104
+#: base/transaction.cpp:105
 msgid "Public key import failed."
 msgstr "Impor kunci publik gagal."
 
-#: base/transaction.cpp:997
+#: base/transaction.cpp:996
 msgid "poll failed during scriptlets pipe processing"
 msgstr "poll gagal selama pemrosesan pipe scriptlet"
 
-#: base/transaction.cpp:1020
+#: base/transaction.cpp:1019
 msgid "failed to read scriptlet output from pipe"
 msgstr "gagal membaca keluaran scriptlet dari pipe"
 
-#: base/transaction.cpp:1103
+#: base/transaction.cpp:1102
 #, c++-format
 msgid "Failed to acquire system repo lock for writing, lock located at \"{}\""
 msgstr ""
 "Gagal memperoleh kunci repositori sistem untuk penulisan, kunci berada di "
 "\"{}\""
 
-#: base/transaction.cpp:1173
+#: base/transaction.cpp:1172
 #, c++-format
 msgid "Invalid tsflag: {}"
 msgstr "Tsflag tidak valid: {}"
@@ -1205,7 +1205,7 @@ msgstr "Tidak dapat mengunduh paket \"{0}\", opsi cacheonly telah diaktifkan."
 msgid "Already downloaded"
 msgstr "Sudah diunduh"
 
-#: repo/package_downloader.cpp:303
+#: repo/package_downloader.cpp:306
 msgid "Failed to download packages"
 msgstr "Gagal mengunduh paket"
 
@@ -1236,7 +1236,7 @@ msgstr ""
 msgid "Repository \"{}\" has unsupported type \"{}\", skipping."
 msgstr "Repositori \"{}\" memiliki tipe yang tidak didukung \"{}\", dilewati."
 
-#: repo/repo.cpp:222 repo/repo.cpp:242 repo/repo_sack.cpp:374
+#: repo/repo.cpp:222 repo/repo.cpp:242 repo/repo_sack.cpp:375
 #, c++-format
 msgid "Failed to download metadata ({}: \"{}\") for repository \"{}\": {}"
 msgstr "Gagal mengunduh metadata ({}: \"{}\") untuk repositori \"{}\": {}"
@@ -1347,7 +1347,7 @@ msgstr "Gagal menampilkan kunci OpenPGP: {}"
 msgid "Failed to import OpenPGP keys: {}"
 msgstr "Gagal mengimpor kunci OpenPGP: {}"
 
-#: repo/repo_sack.cpp:160
+#: repo/repo_sack.cpp:161
 #, c++-format
 msgid ""
 "Failed to create repo \"{}\": Id is present more than once in the "
@@ -1356,65 +1356,65 @@ msgstr ""
 "Gagal membuat repositori \"{}\": ID muncul lebih dari sekali dalam "
 "konfigurasi"
 
-#: repo/repo_sack.cpp:641
+#: repo/repo_sack.cpp:642
 #, c++-format
 msgid "Cache-only enabled but no cache for repository \"{}\""
 msgstr "Cache-only diaktifkan tetapi tidak ada cache untuk repositori \"{}\""
 
-#: repo/solv_repo.cpp:268
+#: repo/solv_repo.cpp:269
 #, c++-format
 msgid "Failed to load repomd for repo \"{}\" from \"{}\": {}."
 msgstr "Gagal memuat repomd untuk repositori \"{}\" dari \"{}\": {}."
 
-#: repo/solv_repo.cpp:276
+#: repo/solv_repo.cpp:277
 #, c++-format
 msgid "Failed to load primary for repo \"{}\" from \"{}\": {}."
 msgstr "Gagal memuat repositori utama \"{}\" dari \"{}\": {}."
 
-#: repo/solv_repo.cpp:324
+#: repo/solv_repo.cpp:325
 #, c++-format
 msgid "Unsupported extended repodata type for the system repo: \"{}\"."
 msgstr ""
 "Tipe data repositori yang tidak didukung untuk repositori sistem: \"{}\"."
 
-#: repo/solv_repo.cpp:396
+#: repo/solv_repo.cpp:397
 #, c++-format
 msgid "Failed to load {} extension for repo \"{}\" from \"{}\": {}"
 msgstr "Gagal memuat ekstensi {} untuk repositori \"{}\" dari \"{}\": {}"
 
-#: repo/solv_repo.cpp:436
+#: repo/solv_repo.cpp:437
 #, c++-format
 msgid "Failed to acquire system repo lock for reading, lock located at \"{}\""
 msgstr ""
 "Gagal memperoleh kunci repositori sistem untuk pembacaan, kunci berada di "
 "\"{}\""
 
-#: repo/solv_repo.cpp:455
+#: repo/solv_repo.cpp:456
 #, c++-format
 msgid "Failed to load system repo from root \"{}\": {}"
 msgstr "Gagal memuat repositori sistem dari direktori akar \"{}\": {}"
 
-#: repo/solv_repo.cpp:559
+#: repo/solv_repo.cpp:560
 #, c++-format
 msgid "Failed to load {} cache for repo \"{}\" from \"{}\": {}"
 msgstr "Gagal memuat cache {} untuk repositori \"{}\" dari \"{}\": {}"
 
-#: repo/solv_repo.cpp:613
+#: repo/solv_repo.cpp:614
 #, c++-format
 msgid "Failed to write primary cache for repo \"{}\" to \"{}\": {}"
 msgstr "Gagal menulis cache utama untuk repositori \"{}\" ke \"{}\": {}"
 
-#: repo/solv_repo.cpp:635
+#: repo/solv_repo.cpp:636
 #, c++-format
 msgid "Failed to re-load primary cache for repo \"{}\" from \"{}\": {}"
 msgstr "Gagal memuat ulang cache utama untuk repositori \"{}\" dari \"{}\": {}"
 
-#: repo/solv_repo.cpp:700
+#: repo/solv_repo.cpp:701
 #, c++-format
 msgid "Failed to write {} cache for repo \"{}\" to \"{}\": {}"
 msgstr "Gagal menulis cache {} untuk repositori \"{}\" ke \"{}\": {}"
 
-#: repo/solv_repo.cpp:721
+#: repo/solv_repo.cpp:722
 #, c++-format
 msgid "Failed to re-load {} cache for repo \"{}\" from \"{}\": {}"
 msgstr "Gagal memuat ulang cache {} untuk repositori \"{}\" dari \"{}\": {}"

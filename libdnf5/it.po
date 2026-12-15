@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-09 13:17+0000\n"
+"POT-Creation-Date: 2026-12-15 13:34+0000\n"
 "PO-Revision-Date: 2026-11-03 09:46+0000\n"
 "Last-Translator: Ali Ciloglu <ali.ciloqlu@murena.io>\n"
 "Language-Team: Italian <https://translate.fedoraproject.org/projects/dnf5/"
@@ -736,60 +736,60 @@ msgstr "Problema: "
 msgid "Problem {}: "
 msgstr "Problema {}: "
 
-#: base/transaction.cpp:89
+#: base/transaction.cpp:90
 msgid "This transaction has been already run before."
 msgstr "Questa transazione è già stata eseguita."
 
-#: base/transaction.cpp:90
+#: base/transaction.cpp:91
 msgid "Cannot run transaction with resolving problems."
 msgstr "Impossibile eseguire la transazione con problemi di risoluzione."
 
-#: base/transaction.cpp:91
+#: base/transaction.cpp:92
 msgid "Rpm transaction check failed."
 msgstr "Controllo della transazione rpm fallito."
 
-#: base/transaction.cpp:93
+#: base/transaction.cpp:94
 msgid ""
 "Failed to obtain rpm transaction lock. Another transaction is in progress."
 msgstr ""
 "Impossibile ottenere il blocco della transazione rpm. Un'altra transazione è "
 "in corso."
 
-#: base/transaction.cpp:94
+#: base/transaction.cpp:95
 msgid "Rpm transaction failed."
 msgstr "Transazione rpm fallita."
 
-#: base/transaction.cpp:95
+#: base/transaction.cpp:96
 msgid "Signature verification failed."
 msgstr "Verifica della firma fallita."
 
-#: base/transaction.cpp:97
+#: base/transaction.cpp:98
 msgid ""
 "This transaction is no longer valid because the system repository has "
 "changed since it was loaded."
 msgstr ""
 
-#: base/transaction.cpp:101
+#: base/transaction.cpp:102
 msgid "The repository does not have any OpenPGP keys configured."
 msgstr "Il repository non ha alcuna chiave OpenPGP configurata."
 
-#: base/transaction.cpp:102
+#: base/transaction.cpp:103
 msgid "Public key is not installed."
 msgstr "La chiave pubblica non è installata."
 
-#: base/transaction.cpp:103
+#: base/transaction.cpp:104
 msgid "Canceled by the user."
 msgstr "Annullato dall'utente."
 
-#: base/transaction.cpp:104
+#: base/transaction.cpp:105
 msgid "Public key import failed."
 msgstr "Importazione della chiave pubblica fallita."
 
-#: base/transaction.cpp:997
+#: base/transaction.cpp:996
 msgid "poll failed during scriptlets pipe processing"
 msgstr ""
 
-#: base/transaction.cpp:1020
+#: base/transaction.cpp:1019
 #, fuzzy
 #| msgid "Failed to set scriptlet output file, cannot open file \"{}\": {}"
 msgid "failed to read scriptlet output from pipe"
@@ -797,13 +797,13 @@ msgstr ""
 "Impossibile impostare il file di output dello scriptlet, impossibile aprire "
 "il file \"{}\": {}"
 
-#: base/transaction.cpp:1103
+#: base/transaction.cpp:1102
 #, fuzzy, c++-format
 #| msgid "Failed to load system repo from root \"{}\": {}"
 msgid "Failed to acquire system repo lock for writing, lock located at \"{}\""
 msgstr "Impossibile caricare il repo di sistema dalla root \"{}\": {}"
 
-#: base/transaction.cpp:1173
+#: base/transaction.cpp:1172
 #, c++-format
 msgid "Invalid tsflag: {}"
 msgstr "tsflag non valido: {}"
@@ -1232,7 +1232,7 @@ msgstr ""
 msgid "Already downloaded"
 msgstr "Già scaricato"
 
-#: repo/package_downloader.cpp:303
+#: repo/package_downloader.cpp:306
 msgid "Failed to download packages"
 msgstr "Impossibile scaricare i pacchetti"
 
@@ -1263,7 +1263,7 @@ msgstr ""
 msgid "Repository \"{}\" has unsupported type \"{}\", skipping."
 msgstr "Il repository \"{}\" ha un tipo non supportato \"{}\", verrà saltato."
 
-#: repo/repo.cpp:222 repo/repo.cpp:242 repo/repo_sack.cpp:374
+#: repo/repo.cpp:222 repo/repo.cpp:242 repo/repo_sack.cpp:375
 #, c++-format
 msgid "Failed to download metadata ({}: \"{}\") for repository \"{}\": {}"
 msgstr ""
@@ -1381,7 +1381,7 @@ msgstr "Impossibile elencare le chiavi OpenPGP: {}"
 msgid "Failed to import OpenPGP keys: {}"
 msgstr "Impossibile importare le chiavi OpenPGP: {}"
 
-#: repo/repo_sack.cpp:160
+#: repo/repo_sack.cpp:161
 #, c++-format
 msgid ""
 "Failed to create repo \"{}\": Id is present more than once in the "
@@ -1390,65 +1390,65 @@ msgstr ""
 "Impossibile creare il repo \"{}\": l'id è presente più di una volta nella "
 "configurazione"
 
-#: repo/repo_sack.cpp:641
+#: repo/repo_sack.cpp:642
 #, c++-format
 msgid "Cache-only enabled but no cache for repository \"{}\""
 msgstr "Cache-only abilitato ma nessuna cache per il repository \"{}\""
 
-#: repo/solv_repo.cpp:268
+#: repo/solv_repo.cpp:269
 #, c++-format
 msgid "Failed to load repomd for repo \"{}\" from \"{}\": {}."
 msgstr "Impossibile caricare repomd per il repo \"{}\" da \"{}\": {}."
 
-#: repo/solv_repo.cpp:276
+#: repo/solv_repo.cpp:277
 #, c++-format
 msgid "Failed to load primary for repo \"{}\" from \"{}\": {}."
 msgstr "Impossibile caricare primary per il repo \"{}\" da \"{}\": {}."
 
-#: repo/solv_repo.cpp:324
+#: repo/solv_repo.cpp:325
 #, c++-format
 msgid "Unsupported extended repodata type for the system repo: \"{}\"."
 msgstr "Tipo di repodata esteso non supportato per il repo di sistema: \"{}\"."
 
-#: repo/solv_repo.cpp:396
+#: repo/solv_repo.cpp:397
 #, c++-format
 msgid "Failed to load {} extension for repo \"{}\" from \"{}\": {}"
 msgstr "Impossibile caricare l'estensione {} per il repo \"{}\" da \"{}\": {}"
 
-#: repo/solv_repo.cpp:436
+#: repo/solv_repo.cpp:437
 #, fuzzy, c++-format
 #| msgid "Failed to load system repo from root \"{}\": {}"
 msgid "Failed to acquire system repo lock for reading, lock located at \"{}\""
 msgstr "Impossibile caricare il repo di sistema dalla root \"{}\": {}"
 
-#: repo/solv_repo.cpp:455
+#: repo/solv_repo.cpp:456
 #, c++-format
 msgid "Failed to load system repo from root \"{}\": {}"
 msgstr "Impossibile caricare il repo di sistema dalla root \"{}\": {}"
 
-#: repo/solv_repo.cpp:559
+#: repo/solv_repo.cpp:560
 #, c++-format
 msgid "Failed to load {} cache for repo \"{}\" from \"{}\": {}"
 msgstr "Impossibile caricare la cache {} per il repo \"{}\" da \"{}\": {}"
 
-#: repo/solv_repo.cpp:613
+#: repo/solv_repo.cpp:614
 #, c++-format
 msgid "Failed to write primary cache for repo \"{}\" to \"{}\": {}"
 msgstr ""
 "Impossibile scrivere la cache primaria per il repo \"{}\" su \"{}\": {}"
 
-#: repo/solv_repo.cpp:635
+#: repo/solv_repo.cpp:636
 #, c++-format
 msgid "Failed to re-load primary cache for repo \"{}\" from \"{}\": {}"
 msgstr ""
 "Impossibile ricaricare la cache primaria per il repo \"{}\" da \"{}\": {}"
 
-#: repo/solv_repo.cpp:700
+#: repo/solv_repo.cpp:701
 #, c++-format
 msgid "Failed to write {} cache for repo \"{}\" to \"{}\": {}"
 msgstr "Impossibile scrivere la cache {} per il repo \"{}\" su \"{}\": {}"
 
-#: repo/solv_repo.cpp:721
+#: repo/solv_repo.cpp:722
 #, c++-format
 msgid "Failed to re-load {} cache for repo \"{}\" from \"{}\": {}"
 msgstr "Impossibile ricaricare la cache {} per il repo \"{}\" da \"{}\": {}"

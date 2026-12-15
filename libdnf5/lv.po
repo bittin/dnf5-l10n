@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-09 13:17+0000\n"
+"POT-Creation-Date: 2026-12-15 13:34+0000\n"
 "PO-Revision-Date: 2026-12-15 09:18+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/dnf5/"
@@ -713,32 +713,32 @@ msgstr "Problēma: "
 msgid "Problem {}: "
 msgstr "Problēma {}: "
 
-#: base/transaction.cpp:89
+#: base/transaction.cpp:90
 msgid "This transaction has been already run before."
 msgstr "Šī transakcija jau ir veikta iepriekš."
 
-#: base/transaction.cpp:90
+#: base/transaction.cpp:91
 msgid "Cannot run transaction with resolving problems."
 msgstr "Transakciju ar atrisināšanas problēmām nevar veikt."
 
-#: base/transaction.cpp:91
+#: base/transaction.cpp:92
 msgid "Rpm transaction check failed."
 msgstr "RPM transakcijas pārbaude neizdevās."
 
-#: base/transaction.cpp:93
+#: base/transaction.cpp:94
 msgid ""
 "Failed to obtain rpm transaction lock. Another transaction is in progress."
 msgstr "Neizdevās iegūt RPM transakcijas bloķējumu. Notiek cita transakcija."
 
-#: base/transaction.cpp:94
+#: base/transaction.cpp:95
 msgid "Rpm transaction failed."
 msgstr "RPM transakcija neizdevās."
 
-#: base/transaction.cpp:95
+#: base/transaction.cpp:96
 msgid "Signature verification failed."
 msgstr "Paraksta pārbaude neizdevās."
 
-#: base/transaction.cpp:97
+#: base/transaction.cpp:98
 msgid ""
 "This transaction is no longer valid because the system repository has "
 "changed since it was loaded."
@@ -746,38 +746,38 @@ msgstr ""
 "Šī transakcija vairs nav derīga, jo sistēmas repozitorijs kopš ielādes ir "
 "mainījies."
 
-#: base/transaction.cpp:101
+#: base/transaction.cpp:102
 msgid "The repository does not have any OpenPGP keys configured."
 msgstr "Repozitorijam nav konfigurēta neviena OpenPGP atslēga."
 
-#: base/transaction.cpp:102
+#: base/transaction.cpp:103
 msgid "Public key is not installed."
 msgstr "Publiskā atslēga nav instalēta."
 
-#: base/transaction.cpp:103
+#: base/transaction.cpp:104
 msgid "Canceled by the user."
 msgstr "Atcēla lietotājs."
 
-#: base/transaction.cpp:104
+#: base/transaction.cpp:105
 msgid "Public key import failed."
 msgstr "Publiskās atslēgas importēšana neizdevās."
 
-#: base/transaction.cpp:997
+#: base/transaction.cpp:996
 msgid "poll failed during scriptlets pipe processing"
 msgstr "poll neizdevās, apstrādājot skriptletu cauruļvadu"
 
-#: base/transaction.cpp:1020
+#: base/transaction.cpp:1019
 msgid "failed to read scriptlet output from pipe"
 msgstr "neizdevās nolasīt skriptleta izvadi no cauruļvada"
 
-#: base/transaction.cpp:1103
+#: base/transaction.cpp:1102
 #, c++-format
 msgid "Failed to acquire system repo lock for writing, lock located at \"{}\""
 msgstr ""
 "Neizdevās iegūt sistēmas repozitorija bloķējumu rakstīšanai, bloķējums "
 "atrodas „{}”"
 
-#: base/transaction.cpp:1173
+#: base/transaction.cpp:1172
 #, c++-format
 msgid "Invalid tsflag: {}"
 msgstr "Nederīgs tsflag: {}"
@@ -897,7 +897,8 @@ msgstr "get_user_home_dir(): nevar noteikt lietotāja mājas direktoriju"
 
 #: common/xdg.cpp:98
 msgid "get_user_runtime_dir(): Cannot determine the user's runtime directory"
-msgstr "get_user_runtime_dir(): nevar noteikt lietotāja izpildlaika direktoriju"
+msgstr ""
+"get_user_runtime_dir(): nevar noteikt lietotāja izpildlaika direktoriju"
 
 #: comps/environment/environment.cpp:361
 #, c++-format
@@ -1186,7 +1187,7 @@ msgstr "Nevar lejupielādēt pakotni „{0}”, aktivizēta opcija cacheonly."
 msgid "Already downloaded"
 msgstr "Jau lejupielādēts"
 
-#: repo/package_downloader.cpp:303
+#: repo/package_downloader.cpp:306
 msgid "Failed to download packages"
 msgstr "Neizdevās lejupielādēt pakotnes"
 
@@ -1216,7 +1217,7 @@ msgstr ""
 msgid "Repository \"{}\" has unsupported type \"{}\", skipping."
 msgstr "Repozitorijam „{}” ir neatbalstīts tips „{}”, tiek izlaists."
 
-#: repo/repo.cpp:222 repo/repo.cpp:242 repo/repo_sack.cpp:374
+#: repo/repo.cpp:222 repo/repo.cpp:242 repo/repo_sack.cpp:375
 #, c++-format
 msgid "Failed to download metadata ({}: \"{}\") for repository \"{}\": {}"
 msgstr "Neizdevās lejupielādēt metadatus ({}: „{}”) repozitorijam „{}”: {}"
@@ -1324,7 +1325,7 @@ msgstr "Neizdevās uzskaitīt OpenPGP atslēgas: {}"
 msgid "Failed to import OpenPGP keys: {}"
 msgstr "Neizdevās importēt OpenPGP atslēgas: {}"
 
-#: repo/repo_sack.cpp:160
+#: repo/repo_sack.cpp:161
 #, c++-format
 msgid ""
 "Failed to create repo \"{}\": Id is present more than once in the "
@@ -1333,66 +1334,66 @@ msgstr ""
 "Neizdevās izveidot repozitoriju „{}”: konfigurācijā id ir vairāk nekā vienu "
 "reizi"
 
-#: repo/repo_sack.cpp:641
+#: repo/repo_sack.cpp:642
 #, c++-format
 msgid "Cache-only enabled but no cache for repository \"{}\""
 msgstr ""
 "Iespējots tikai kešatmiņas režīms, bet repozitorijam „{}” nav kešatmiņas"
 
-#: repo/solv_repo.cpp:268
+#: repo/solv_repo.cpp:269
 #, c++-format
 msgid "Failed to load repomd for repo \"{}\" from \"{}\": {}."
 msgstr "Neizdevās ielādēt repozitorija „{}” repomd no „{}”: {}."
 
-#: repo/solv_repo.cpp:276
+#: repo/solv_repo.cpp:277
 #, c++-format
 msgid "Failed to load primary for repo \"{}\" from \"{}\": {}."
 msgstr "Neizdevās ielādēt repozitorija „{}” primary no „{}”: {}."
 
-#: repo/solv_repo.cpp:324
+#: repo/solv_repo.cpp:325
 #, c++-format
 msgid "Unsupported extended repodata type for the system repo: \"{}\"."
 msgstr "Neatbalstīts paplašināto repodata tips sistēmas repozitorijam: „{}”."
 
-#: repo/solv_repo.cpp:396
+#: repo/solv_repo.cpp:397
 #, c++-format
 msgid "Failed to load {} extension for repo \"{}\" from \"{}\": {}"
 msgstr "Neizdevās ielādēt {} paplašinājumu repozitorijam „{}” no „{}”: {}"
 
-#: repo/solv_repo.cpp:436
+#: repo/solv_repo.cpp:437
 #, c++-format
 msgid "Failed to acquire system repo lock for reading, lock located at \"{}\""
 msgstr ""
 "Neizdevās iegūt sistēmas repozitorija bloķējumu lasīšanai, bloķējums atrodas "
 "„{}”"
 
-#: repo/solv_repo.cpp:455
+#: repo/solv_repo.cpp:456
 #, c++-format
 msgid "Failed to load system repo from root \"{}\": {}"
 msgstr "Neizdevās ielādēt sistēmas repozitoriju no saknes „{}”: {}"
 
-#: repo/solv_repo.cpp:559
+#: repo/solv_repo.cpp:560
 #, c++-format
 msgid "Failed to load {} cache for repo \"{}\" from \"{}\": {}"
 msgstr "Neizdevās ielādēt {} kešatmiņu repozitorijam „{}” no „{}”: {}"
 
-#: repo/solv_repo.cpp:613
+#: repo/solv_repo.cpp:614
 #, c++-format
 msgid "Failed to write primary cache for repo \"{}\" to \"{}\": {}"
 msgstr "Neizdevās ierakstīt repozitorija „{}” primary kešatmiņu „{}”: {}"
 
-#: repo/solv_repo.cpp:635
+#: repo/solv_repo.cpp:636
 #, c++-format
 msgid "Failed to re-load primary cache for repo \"{}\" from \"{}\": {}"
 msgstr ""
 "Neizdevās atkārtoti ielādēt repozitorija „{}” primary kešatmiņu no „{}”: {}"
 
-#: repo/solv_repo.cpp:700
+#: repo/solv_repo.cpp:701
 #, c++-format
 msgid "Failed to write {} cache for repo \"{}\" to \"{}\": {}"
 msgstr "Neizdevās ierakstīt {} kešatmiņu repozitorijam „{}” uz „{}”: {}"
 
-#: repo/solv_repo.cpp:721
+#: repo/solv_repo.cpp:722
 #, c++-format
 msgid "Failed to re-load {} cache for repo \"{}\" from \"{}\": {}"
 msgstr ""
