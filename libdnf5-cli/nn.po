@@ -4,13 +4,14 @@
 # Languages add-on <noreply-addon-languages@weblate.org>, 2026.
 # Weblate Translation Memory <noreply-mt-weblate-translation-memory@weblate.org>, 2026.
 # Eskil Gerdrup <eskil.gerdrup@outlook.com>, 2026.
+# Adaline Simonian <adalinesimonian@pm.me>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-15 13:34+0000\n"
-"PO-Revision-Date: 2026-06-10 15:38+0000\n"
-"Last-Translator: Eskil Gerdrup <eskil.gerdrup@outlook.com>\n"
+"PO-Revision-Date: 2026-12-17 08:06+0000\n"
+"Last-Translator: Adaline Simonian <adalinesimonian@pm.me>\n"
 "Language-Team: Norwegian Nynorsk <https://translate.fedoraproject.org/"
 "projects/dnf5/libdnf5-cli/nn/>\n"
 "Language: nn\n"
@@ -18,62 +19,62 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.6.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: argument_parser.cpp:68
 #, c++-format
 msgid "Misconfigured alias \"{}\": cannot convert \"{}\" to a number"
-msgstr ""
+msgstr "Feilkonfigurert alias «{}»: kan ikkje konvertere «{}» til eit tal"
 
 #: argument_parser.cpp:76
 #, c++-format
 msgid "Misconfigured alias \"{}\": index \"{}\" out of range"
-msgstr ""
+msgstr "Feilkonfigurert alias «{}»: indeks «{}» utanfor intervallet"
 
 #: argument_parser.cpp:98
 #, c++-format
 msgid "\"{}\" not allowed together with named argument \"{}\""
-msgstr ""
+msgstr "«{}» er ikkje tillate saman med namngjeve argument «{}»"
 
 #: argument_parser.cpp:100
 #, c++-format
 msgid "\"{}\" not allowed in command \"{}\""
-msgstr ""
+msgstr "«{}» er ikkje tillate i kommando «{}»"
 
 #: argument_parser.cpp:102
 #, c++-format
 msgid "\"{}\" not allowed together with positional argument \"{}\""
-msgstr ""
+msgstr "«{}» er ikkje tillate saman med posisjonsargument «{}»"
 
 #: argument_parser.cpp:147
 #, c++-format
 msgid "Argument id \"{}\" already registered in group \"{}\""
-msgstr ""
+msgstr "Argument-ID «{}» er alt registrert i gruppe «{}»"
 
 #: argument_parser.cpp:274
 #, c++-format
 msgid "Invalid character '.' in argument id \"{}\""
-msgstr ""
+msgstr "Ugildt teikn «.» i argument-ID «{}»"
 
 #: argument_parser.cpp:383 argument_parser.cpp:388
 #, c++-format
 msgid "Too few values for positional argument \"{}\""
-msgstr ""
+msgstr "For få verdiar for posisjonsargument «{}»"
 
 #: argument_parser.cpp:549
 #, c++-format
 msgid "Missing value for named argument \"--{}\""
-msgstr ""
+msgstr "Saknar verdi for namngjeve argument «--{}»"
 
 #: argument_parser.cpp:557
 #, c++-format
 msgid "Unexpected value for named argument \"--{}\""
-msgstr ""
+msgstr "Uventa verdi for namngjeve argument «--{}»"
 
 #: argument_parser.cpp:599
 #, c++-format
 msgid "Missing value for named argument \"-{}\""
-msgstr ""
+msgstr "Saknar verdi for namngjeve argument «-{}»"
 
 #. print usage
 #: argument_parser.cpp:696
@@ -87,89 +88,91 @@ msgstr "Skildring:"
 #: argument_parser.cpp:997
 #, c++-format
 msgid "Command id \"{}\" already registered for command \"{}\""
-msgstr ""
+msgstr "Kommando-ID «{}» er alt registrert for kommando «{}»"
 
 #: argument_parser.cpp:1008
 #, c++-format
 msgid "Named argument id \"{}\" already registered for command \"{}\""
-msgstr ""
+msgstr "Namngjeven argument-ID «{}» er alt registrert for kommando «{}»"
 
 #: argument_parser.cpp:1018
 #, c++-format
 msgid "Positional argument id \"{}\" already registered for command \"{}\""
-msgstr ""
+msgstr "Posisjonsargument-ID «{}» er alt registrert for kommando «{}»"
 
 #: argument_parser.cpp:1028
 #, c++-format
 msgid "Group id \"{}\" already registered for command \"{}\""
-msgstr ""
+msgstr "Gruppe-ID «{}» er alt registrert for kommando «{}»"
 
 #: argument_parser.cpp:1055
 #, c++-format
 msgid "Command id \"{}\" does not contain subcommand with id \"{}\""
-msgstr ""
+msgstr "Kommando-ID «{}» inneheld ikkje underkommando med ID «{}»"
 
 #: argument_parser.cpp:1063
 #, c++-format
 msgid "Command id \"{}\" does not contain named argument with id \"{}\""
-msgstr ""
+msgstr "Kommando-ID «{}» inneheld ikkje namngjeve argument med ID «{}»"
 
 #: argument_parser.cpp:1071
 #, c++-format
 msgid "Command id \"{}\" does not contain positional argument with id \"{}\""
-msgstr ""
+msgstr "Kommando-ID «{}» inneheld ikkje posisjonsargument med ID «{}»"
 
 #: argument_parser.cpp:1078
 #, c++-format
 msgid "Command id \"{}\" does not contain group with id \"{}\""
-msgstr ""
+msgstr "Kommando-ID «{}» inneheld ikkje gruppe med ID «{}»"
 
 #: argument_parser.cpp:1204 argument_parser.cpp:1440
 #, c++-format
 msgid "Unknown argument \"{}\" for command \"{}\""
-msgstr ""
+msgstr "Ukjent argument «{}» for kommando «{}»"
 
 #: argument_parser.cpp:1219 argument_parser.cpp:1455
 #, c++-format
 msgid "Missing positional argument \"{}\" for command \"{}\""
-msgstr ""
+msgstr "Saknar posisjonsargument «{}» for kommando «{}»"
 
 #: argument_parser.cpp:1305
 #, c++-format
 msgid "Missing value for command alias \"{}\""
-msgstr ""
+msgstr "Saknar verdi for kommandoaliaset «{}»"
 
 #: argument_parser.cpp:1662
 #, c++-format
 msgid "Named argument with path id \"{}\" not found"
-msgstr ""
+msgstr "Det vart ikkje funne noko namngjeve argument med bane-ID «{}»"
 
 #: argument_parser.cpp:1672
 #, c++-format
 msgid "Positional argument with path id \"{}\" not found"
-msgstr ""
+msgstr "Det vart ikkje funne noko posisjonsargument med bane-ID «{}»"
 
 #: exception.cpp:30
 msgid "Operation aborted by the user."
-msgstr ""
+msgstr "Operasjon vart avbroten av brukaren."
 
 #: exception.cpp:33
 msgid "Failed to resolve the transaction"
-msgstr ""
+msgstr "Forsøk på å løyse transaksjonen mislukkast"
 
 #: output/moduleinfo.cpp:36
 msgid "Hint: [d]efault, [e]nabled, [x]disabled, [i]nstalled, [a]ctive"
 msgstr ""
+"Leietråd: [d] standard, [e] aktivert, [x] deaktivert, [i] installert, [a] "
+"aktiv"
 
 #: output/modulelist.cpp:39
 msgid "Hint: [d]efault, [e]nabled, [x]disabled, [i]nstalled"
-msgstr ""
+msgstr "Leietråd: [d] standard, [e] aktivert, [x] deaktivert, [i] installert"
 
 #. Note for translators: This is a right-aligned column separator in
 #. a package properties table as in "Name    : bash".
 #: output/packageinfo.cpp:57
 msgid " : "
-msgstr ""
+msgstr " : "
 
 #. Add package
 #: output/packageinfo.cpp:63
@@ -178,11 +181,11 @@ msgstr "Namn"
 
 #: output/packageinfo.cpp:68
 msgid "Epoch"
-msgstr ""
+msgstr "Epoke"
 
 #: output/packageinfo.cpp:69 output/transaction_table.cpp:291
 msgid "Version"
-msgstr ""
+msgstr "Versjon"
 
 #: output/packageinfo.cpp:70
 msgid "Release"
@@ -194,15 +197,15 @@ msgstr "Arkitektur"
 
 #: output/packageinfo.cpp:75
 msgid "Obsoletes"
-msgstr ""
+msgstr "Forelda"
 
 #: output/packageinfo.cpp:85
 msgid "Download size"
-msgstr "Storleik på nedlasting"
+msgstr "Nedlastingsstorleik"
 
 #: output/packageinfo.cpp:89
 msgid "Installed size"
-msgstr ""
+msgstr "Installert storleik"
 
 #: output/packageinfo.cpp:91
 msgid "Source"
@@ -210,20 +213,20 @@ msgstr "Kjelde"
 
 #: output/packageinfo.cpp:94
 msgid "From repository"
-msgstr ""
+msgstr "Frå pakkelager"
 
 #: output/packageinfo.cpp:96 output/transaction_table.cpp:297
 #: output/transactioninfo.cpp:76
 msgid "Repository"
-msgstr ""
+msgstr "Pakkelager"
 
 #: output/packageinfo.cpp:98
 msgid "Summary"
-msgstr ""
+msgstr "Samandrag"
 
 #: output/packageinfo.cpp:99
 msgid "URL"
-msgstr ""
+msgstr "URL"
 
 #: output/packageinfo.cpp:100
 msgid "License"
@@ -235,7 +238,7 @@ msgstr "Skildring"
 
 #: output/packageinfo.cpp:109
 msgid "Vendor"
-msgstr ""
+msgstr "Leverandør"
 
 #. Note for translators: Item of the color legend printed after a section
 #. heading in the package list, e.g. "Available packages (available for
@@ -245,145 +248,145 @@ msgstr ""
 #: output/pkg_colorizer.cpp:136
 #, c++-format
 msgid "available for {}install{}"
-msgstr ""
+msgstr "tilgjengelege for {}installasjon{}"
 
 #. Note for translators: See "available for {}install{}".
 #: output/pkg_colorizer.cpp:138
 #, c++-format
 msgid "available for {}downgrade{}"
-msgstr ""
+msgstr "tilgjengelege for {}nedgradering{}"
 
 #. Note for translators: See "available for {}install{}".
 #: output/pkg_colorizer.cpp:140
 #, c++-format
 msgid "available for {}reinstall{}"
-msgstr ""
+msgstr "tilgjengelege for {}ominstallasjon{}"
 
 #. Note for translators: See "available for {}install{}".
 #: output/pkg_colorizer.cpp:142
 #, c++-format
 msgid "available for {}upgrade{}"
-msgstr ""
+msgstr "tilgjengelege for {}oppgradering{}"
 
 #: output/search.cpp:45
 msgid " (exact)"
-msgstr ""
+msgstr " (eksakt)"
 
 #: output/search.cpp:100
 msgid "Matched fields: "
-msgstr ""
+msgstr "Treff i felt: "
 
 #: output/status.cpp:45
 msgid "Groups"
-msgstr ""
+msgstr "Grupper"
 
 #: output/status.cpp:46 output/status.cpp:55 output/status.cpp:72
 msgid "installed"
-msgstr ""
+msgstr "installerte"
 
 #: output/status.cpp:47 output/status.cpp:56 output/status.cpp:73
 msgid "available"
-msgstr ""
+msgstr "tilgjengelege"
 
 #: output/status.cpp:54
 msgid "Environments"
-msgstr ""
+msgstr "Miljø"
 
 #: output/status.cpp:71
 msgid "Packages"
-msgstr ""
+msgstr "Pakker"
 
 #: output/status.cpp:74
 msgid "user-installed"
-msgstr ""
+msgstr "brukarinstallerte"
 
 #: output/status.cpp:84
 msgid "Installed Size"
-msgstr ""
+msgstr "Installert storleik"
 
 #: output/status.cpp:90
 msgid "Enabled Repositories"
-msgstr ""
+msgstr "Aktiverte pakkelager"
 
 #: output/status.cpp:101
 msgid "Last Transaction"
-msgstr ""
+msgstr "Siste transaksjon"
 
 #: output/transaction_table.cpp:129
 msgid "Transaction Summary:\n"
-msgstr ""
+msgstr "Transaksjonssamandrag:\n"
 
 #. Keep the replaceble number aligned across all messages.
 #: output/transaction_table.cpp:134
 #, c++-format
 msgid " Installing:      {:4} package\n"
 msgid_plural " Installing:      {:4} packages\n"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] " Installerer:      {:4} pakke\n"
+msgstr[1] " Installerer:      {:4} pakker\n"
 
 #. Keep the replaceble number aligned across all messages.
 #: output/transaction_table.cpp:143
 #, c++-format
 msgid " Reinstalling:    {:4} package\n"
 msgid_plural " Reinstalling:    {:4} packages\n"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] " Installerer om:   {:4} pakke\n"
+msgstr[1] " Installerer om:   {:4} pakker\n"
 
 #. Keep the replaceble number aligned across all messages.
 #: output/transaction_table.cpp:152
 #, c++-format
 msgid " Upgrading:       {:4} package\n"
 msgid_plural " Upgrading:       {:4} packages\n"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] " Oppgraderer:      {:4} pakke\n"
+msgstr[1] " Oppgraderer:      {:4} pakker\n"
 
 #. Keep the replaceble number aligned across all messages.
 #: output/transaction_table.cpp:161
 #, c++-format
 msgid " Replacing:       {:4} package\n"
 msgid_plural " Replacing:       {:4} packages\n"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] " Erstattar:        {:4} pakke\n"
+msgstr[1] " Erstattar:        {:4} pakker\n"
 
 #. Keep the replaceble number aligned across all messages.
 #: output/transaction_table.cpp:170
 #, c++-format
 msgid " Removing:        {:4} package\n"
 msgid_plural " Removing:        {:4} packages\n"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] " Slettar:          {:4} pakke\n"
+msgstr[1] " Slettar:          {:4} pakker\n"
 
 #. Keep the replaceble number aligned across all messages.
 #: output/transaction_table.cpp:179
 #, c++-format
 msgid " Downgrading:     {:4} package\n"
 msgid_plural " Downgrading:     {:4} packages\n"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] " Nedgraderer:      {:4} pakke\n"
+msgstr[1] " Nedgraderer:      {:4} pakker\n"
 
 #. Keep the replaceble number aligned across all messages.
 #: output/transaction_table.cpp:188
 #, c++-format
 msgid " Changing reason: {:4} package\n"
 msgid_plural " Changing reason: {:4} packages\n"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] " Endrar årsak:     {:4} pakke\n"
+msgstr[1] " Endrar årsak:     {:4} pakker\n"
 
 #. Keep the replaceble number aligned across all messages.
 #: output/transaction_table.cpp:197
 #, c++-format
 msgid " Skipping:        {:4} package\n"
 msgid_plural " Skipping:        {:4} packages\n"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] " Hoppar over:      {:4} pakke\n"
+msgstr[1] " Hoppar over:      {:4} pakker\n"
 
 #: output/transaction_table.cpp:279 output/transactioninfo.cpp:74
 msgid "Package"
-msgstr ""
+msgstr "Pakke"
 
 #: output/transaction_table.cpp:285
 msgid "Arch"
-msgstr ""
+msgstr "Arkitektur"
 
 #: output/transaction_table.cpp:303
 msgid "Size"
@@ -393,242 +396,244 @@ msgstr "Storleik"
 #: output/transaction_table.cpp:476
 #, c++-format
 msgid "{} -> {}"
-msgstr ""
+msgstr "{} -> {}"
 
 #: output/transaction_table.cpp:381
 #, c++-format
 msgid "replacing {}"
-msgstr ""
+msgstr "erstattar {}"
 
 #: output/transaction_table.cpp:423 output/transaction_table.cpp:451
 msgid " <name-unset>"
-msgstr ""
+msgstr " <namn-ikkje-sett>"
 
 #: output/transaction_table.cpp:482
 msgid "replacing "
-msgstr ""
+msgstr "erstattar "
 
 #: output/transaction_table.cpp:495
 msgid "Skipping packages with conflicts:"
-msgstr ""
+msgstr "Hoppar over pakker med konfliktar:"
 
 #: output/transaction_table.cpp:497
 msgid "Skipping packages with broken dependencies:"
-msgstr ""
+msgstr "Hoppar over pakker med brotne avhengnader:"
 
 #: output/transaction_table.cpp:559
 msgid "Installing dependencies:"
-msgstr ""
+msgstr "Installerer avhengnader:"
 
 #: output/transaction_table.cpp:561
 msgid "Installing weak dependencies:"
-msgstr ""
+msgstr "Installerer svake avhengnader:"
 
 #: output/transaction_table.cpp:563
 msgid "Installing group/module packages:"
-msgstr ""
+msgstr "Installerer gruppe-/modulpakker:"
 
 #: output/transaction_table.cpp:565
 msgid "Installing:"
-msgstr ""
+msgstr "Installerer:"
 
 #: output/transaction_table.cpp:569
 msgid "Upgrading:"
-msgstr ""
+msgstr "Oppgraderer:"
 
 #: output/transaction_table.cpp:572
 msgid "Downgrading:"
-msgstr ""
+msgstr "Nedgraderer:"
 
 #: output/transaction_table.cpp:575
 msgid "Reinstalling:"
-msgstr ""
+msgstr "Installerer om:"
 
 #: output/transaction_table.cpp:579
 msgid "Removing dependent packages:"
-msgstr ""
+msgstr "Fjernar avhengige pakker:"
 
 #: output/transaction_table.cpp:581
 msgid "Removing unused dependencies:"
-msgstr ""
+msgstr "Fjernar ubruka avhengnader:"
 
 #: output/transaction_table.cpp:583
 msgid "Removing:"
-msgstr ""
+msgstr "Fjernar:"
 
 #: output/transaction_table.cpp:587
 msgid "Changing reason:"
-msgstr ""
+msgstr "Endrar årsak:"
 
 #: output/transaction_table.cpp:619
 msgid "Installing groups dependencies:"
-msgstr ""
+msgstr "Installerer gruppeavhengnader:"
 
 #: output/transaction_table.cpp:621
 msgid "Installing groups:"
-msgstr ""
+msgstr "Installerer grupper:"
 
 #: output/transaction_table.cpp:625
 msgid "Removing groups:"
-msgstr ""
+msgstr "Fjernar grupper:"
 
 #: output/transaction_table.cpp:628
 msgid "Upgrading groups:"
-msgstr ""
+msgstr "Oppgraderer grupper:"
 
 #: output/transaction_table.cpp:631
 msgid "Changing reason of installed groups:"
-msgstr ""
+msgstr "Endrar årsak til installerte grupper:"
 
 #: output/transaction_table.cpp:658
 msgid "Installing environmental groups:"
-msgstr ""
+msgstr "Installerer miljøgrupper:"
 
 #: output/transaction_table.cpp:661
 msgid "Removing environmental groups:"
-msgstr ""
+msgstr "Fjernar miljøgrupper:"
 
 #: output/transaction_table.cpp:664
 msgid "Upgrading environmental groups:"
-msgstr ""
+msgstr "Oppgraderer miljøgrupper:"
 
 #: output/transaction_table.cpp:691
 msgid "Enabling module streams:"
-msgstr ""
+msgstr "Aktiverer modulstraumar:"
 
 #: output/transaction_table.cpp:694
 msgid "Disabling modules:"
-msgstr ""
+msgstr "Deaktiverer modular:"
 
 #: output/transaction_table.cpp:697
 msgid "Resetting modules:"
-msgstr ""
+msgstr "Tilbakestiller modular:"
 
 #: output/transaction_table.cpp:700
 msgid "Switching module streams:"
-msgstr ""
+msgstr "Byter modulstraumar:"
 
 #: output/transaction_table.cpp:776 output/transaction_table.cpp:777
 msgid "(none)"
-msgstr ""
+msgstr "(ingen)"
 
 #: output/transaction_table.cpp:783
 #, c++-format
 msgid "Skipping {0} package due to vendor change restriction: {1}."
 msgid_plural "Skipping {0} packages due to vendor change restriction: {1}."
 msgstr[0] ""
+"Hoppar over pakke {0} på grunn av avgrensingar knytt til byte av leverandør: "
+"{1}."
 msgstr[1] ""
+"Hoppar over pakker {0} på grunn av avgrensingar knytt til byte av "
+"leverandør: {1}."
 
 #: output/transaction_table.cpp:812
 msgid "Nothing to do."
-msgstr ""
+msgstr "Ingenting å gjera."
 
 #. The two spaces indent the table the same way as child lines in KeyValueTable
 #: output/transactioninfo.cpp:73
 msgid "Action"
-msgstr ""
+msgstr "Handling"
 
 #: output/transactioninfo.cpp:75
 msgid "Reason"
-msgstr ""
+msgstr "Årsak"
 
 #: output/transactioninfo.cpp:98
 msgid "Transaction ID"
-msgstr ""
+msgstr "Transaksjons-ID"
 
 #: output/transactioninfo.cpp:99
 msgid "Begin time"
-msgstr ""
+msgstr "Starttid"
 
 #: output/transactioninfo.cpp:100
 msgid "Begin rpmdb"
-msgstr ""
+msgstr "Start-rpmdb"
 
 #: output/transactioninfo.cpp:101
 msgid "End time"
-msgstr ""
+msgstr "Sluttid"
 
 #: output/transactioninfo.cpp:102
 msgid "End rpmdb"
-msgstr ""
+msgstr "Slutt-rpmdb"
 
 #: output/transactioninfo.cpp:104
 msgid "User"
-msgstr ""
+msgstr "Brukar"
 
 #: output/transactioninfo.cpp:105
 msgid "Status"
-msgstr ""
+msgstr "Status"
 
 #: output/transactioninfo.cpp:106
-#, fuzzy
-#| msgid "Release"
 msgid "Releasever"
-msgstr "Utgjeving"
+msgstr "Releasever"
 
 #: output/transactioninfo.cpp:108
 msgid "Comment"
-msgstr ""
+msgstr "Kommentar"
 
 #: output/transactioninfo.cpp:111
 msgid "Packages altered:"
-msgstr ""
+msgstr "Endra pakker:"
 
 #: output/transactioninfo.cpp:112
 msgid "Groups altered:"
-msgstr ""
+msgstr "Endra grupper:"
 
 #: output/transactioninfo.cpp:113
 msgid "Environments altered:"
-msgstr ""
+msgstr "Endra miljø:"
 
 #: output/transactionlist.cpp:65
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #: output/transactionlist.cpp:66
 msgid "Command line"
-msgstr ""
+msgstr "Kommandolinje"
 
 #: output/transactionlist.cpp:67
 msgid "Date and time"
-msgstr ""
+msgstr "Dato og klokkeslett"
 
 #: output/transactionlist.cpp:68
 msgid "Action(s)"
-msgstr ""
+msgstr "Handling(ar)"
 
 #: output/transactionlist.cpp:69
 msgid "Altered"
-msgstr ""
+msgstr "Endra"
 
 #. namespace
 #: progressbar/multi_progress_bar.cpp:85
 msgid "Total"
-msgstr ""
+msgstr "Totalt"
 
 #: session.cpp:153
 msgid "Missing command"
-msgstr ""
+msgstr "Saknar kommando"
 
 #: session.cpp:260
 #, c++-format
 msgid ""
 "Invalid date passed: \"{}\". Dates in \"YYYY-MM-DD\" format are expected"
-msgstr ""
+msgstr "Ugild dato oppgjeven: «{}». Datoar i formatet «ÅÅÅÅ-MM-DD» er forventa"
 
 #: session.cpp:270
 #, c++-format
 msgid "\"{}\" date cannot be represented by time_t type on this platform"
-msgstr ""
+msgstr "Dato «{}» kan ikkje representerast av typen time_t på denne plattforma"
 
 #: utils/userconfirm.cpp:57
 msgid "Is this ok [Y/n]: "
-msgstr ""
+msgstr "Er dette greitt [J/n]: "
 
 #: utils/userconfirm.cpp:60
 msgid "Is this ok [y/N]: "
-msgstr ""
+msgstr "Er dette greitt [j/N]: "
 
 #~ msgid "No matches found."
 #~ msgstr "Ingen treff funne."
