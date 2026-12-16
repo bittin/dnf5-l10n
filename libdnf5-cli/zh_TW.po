@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-15 13:34+0000\n"
-"PO-Revision-Date: 2026-12-15 05:09+0000\n"
+"PO-Revision-Date: 2026-12-16 09:57+0000\n"
 "Last-Translator: hsu zangmen <chzang55@gmail.com>\n"
 "Language-Team: Chinese (Traditional) <https://translate.fedoraproject.org/"
 "projects/dnf5/libdnf5-cli/zh_TW/>\n"
@@ -170,7 +170,7 @@ msgstr "提示：[d] 預設、[e] 已啟用、[x] 已停用、[i] 已安裝"
 #. a package properties table as in "Name    : bash".
 #: output/packageinfo.cpp:57
 msgid " : "
-msgstr " : "
+msgstr " ： "
 
 #. Add package
 #: output/packageinfo.cpp:63
