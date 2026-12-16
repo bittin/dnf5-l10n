@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-15 13:34+0000\n"
-"PO-Revision-Date: 2026-09-02 16:15+0000\n"
+"PO-Revision-Date: 2026-12-17 08:06+0000\n"
 "Last-Translator: Adaline Simonian <adalinesimonian@pm.me>\n"
 "Language-Team: Norwegian Nynorsk <https://translate.fedoraproject.org/"
 "projects/dnf5/dnf5-plugin-config-manager/nn/>\n"
@@ -18,17 +18,17 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.8.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: addrepo.cpp:115
 #, c++-format
 msgid "from-repofile: \"{}\" file does not exist"
-msgstr ""
+msgstr "from-repofile: fil «{}» finst ikkje"
 
 #: addrepo.cpp:118
 #, c++-format
 msgid "from-repofile: {}"
-msgstr ""
+msgstr "from-repofile: {}"
 
 #: addrepo.cpp:148 setopt.cpp:53 setvar.cpp:49
 #, c++-format
@@ -38,12 +38,12 @@ msgstr "{}: Dåleg formatert argumentverdi «{}»"
 #: addrepo.cpp:158
 #, c++-format
 msgid "Cannot set repository option \"{}={}\": {}"
-msgstr ""
+msgstr "Kan ikkje setja pakkelagersalternativ «{}={}»: {}"
 
 #: addrepo.cpp:166 setopt.cpp:108
 #, c++-format
 msgid "Sets the \"{}\" option again with a different value: \"{}\" != \"{}\""
-msgstr ""
+msgstr "Set «{}»-alternativet att med ein annan verdi: \"{}\" != \"{}\""
 
 #: addrepo.cpp:232
 msgid "Missing path to repository configuration directory"
@@ -52,12 +52,12 @@ msgstr "Saknar sti til konfigurasjonsmappa for pakkekjelde"
 #: addrepo.cpp:282
 #, c++-format
 msgid "Failed to copy repository configuration file \"{}\": {}"
-msgstr ""
+msgstr "Forsøk på å kopiere pakkelagerkonfigurasjonsfil «{}» mislukkast: {}"
 
 #: addrepo.cpp:293
 #, c++-format
 msgid "Failed to download repository configuration file \"{}\": {}"
-msgstr ""
+msgstr "Forsøk på å laste ned pakkelagerkonfigurasjonsfil «{}» mislukkast: {}"
 
 #: addrepo.cpp:321
 #, c++-format
@@ -65,22 +65,26 @@ msgid ""
 "Error in added repository configuration file. Cannot set repository option "
 "\"{}={}\": {}"
 msgstr ""
+"Feil i pakkelagerkonfigurasjonsfil som vart lagd til. Kan ikkje setja "
+"pakkelagersalternativet «{}={}»: {}"
 
 #: addrepo.cpp:355
 #, c++-format
 msgid "Bad baseurl: {}={}"
-msgstr ""
+msgstr "Dåleg baseurl: {}={}"
 
 #: addrepo.cpp:363
 msgid ""
 "One of --from-repofile=<URL>, --set=baseurl=<URL>, --set=mirrorlist=<URL>, --"
 "set=metalink=<URL> must be set to a non-empty URL"
 msgstr ""
+"Ein av --from-repofile=<URL>, --set=baseurl=<URL>, --set=mirrorlist=<URL>, --"
+"set=metalink=<URL> må vera sett til ein URL som ikkje er tom"
 
 #: addrepo.cpp:408
 #, c++-format
 msgid "Failed to save repository configuration file \"{}\": {}"
-msgstr ""
+msgstr "Forsøk på å lagre pakkelagerkonfigurasjonsfil «{}» mislukkast: {}"
 
 #: addrepo.cpp:430
 #, c++-format
@@ -88,6 +92,8 @@ msgid ""
 "File \"{}\" already exists and configures repositories with IDs \"{}\". Add "
 "\"--add-or-replace\" or \"--overwrite\"."
 msgstr ""
+"Fil «{}» finst alt og konfigurerer pakkelager med ID-ar «{}». Legg til «--"
+"add-or-replace» eller «--overwrite»."
 
 #: addrepo.cpp:433
 #, c++-format
@@ -95,205 +101,223 @@ msgid ""
 "File \"{}\" already exists and configures repositories with IDs \"{}\". Add "
 "\"--overwrite\" to overwrite."
 msgstr ""
+"Fil «{}» finst alt og konfigurerer pakkelager med ID-ar «{}». Legg til «--"
+"overwrite» for å skrive over."
 
 #: addrepo.cpp:453 addrepo.cpp:479
 #, c++-format
 msgid "A repository with id \"{}\" already configured in file: {}"
-msgstr ""
+msgstr "Eit pakkelager med ID «{}» er alt konfigurert i fil: {}"
 
 #: addrepo.cpp:465 shared.hpp:156
 #, c++-format
 msgid "Cannot read repositories from directory \"{}\": {}"
-msgstr ""
+msgstr "Kan ikkje lesa pakkelager frå mappe «{}»: {}"
 
 #: addvendorpolicy.cpp:23
 msgid "Add a vendor change policy from a TOML file or compact format string"
 msgstr ""
+"Legg til ein leverandørbytespolicy frå ei TOML-fil eller ein streng i "
+"kompakt format"
 
 #: addvendorpolicy.cpp:29
 msgid "Policy base filename (without .conf extension)"
-msgstr ""
+msgstr "Basisnamn på policyfil (utan .conf-filending)"
 
 #: addvendorpolicy.cpp:40
 msgid "URL or local path to the source TOML policy file"
-msgstr ""
+msgstr "URL eller lokal bane til kjelde-TOML-policyfila"
 
 #: addvendorpolicy.cpp:52
 msgid "Vendor change policy in compact format"
-msgstr ""
+msgstr "Leverandørbytespolicy i kompakt format"
 
 #: addvendorpolicy.cpp:64
 msgid "Allow masking a distribution policy"
-msgstr ""
+msgstr "Tillat maskering av ein distribusjonspolicy"
 
 #: addvendorpolicy.cpp:73
 msgid "Allow replacing an existing policy file"
-msgstr ""
+msgstr "Tillat erstatning av ei eksisterande policyfil"
 
 #: addvendorpolicy.cpp:82
 msgid "Require that the new policy masks a distribution policy"
-msgstr ""
+msgstr "Krev at den nye policyen maskerer ein distribusjonspolicy"
 
 #: addvendorpolicy.cpp:94
 msgid "Require that the new policy replaces an existing system policy file"
-msgstr ""
+msgstr "Krev at den nye policyen erstattar ei eksisterande systempolicyfil"
 
 #: addvendorpolicy.cpp:123
 msgid "Option \"{option}\" with nonempty value is required"
-msgstr ""
+msgstr "Alternativ «{option}» er påkravd og må ha ein verdi som ikkje er tom"
 
 #: addvendorpolicy.cpp:129
 msgid "Either \"{option1}\" or non-empty \"{option2}\" is required"
 msgstr ""
+"Anten «{option1}» eller «{option2}» med ein verdi som ikkje er tom er påkravd"
 
 #: addvendorpolicy.cpp:142
 msgid ""
 "Policy file \"{path}\" already exists. Use \"{option}\" to allow replacing "
 "it."
 msgstr ""
+"Policyfil «{path}» finst alt. Bruk «{option}» for å tillata at ho vert "
+"erstatta."
 
 #: addvendorpolicy.cpp:150
 msgid ""
 "Distribution policy \"{name}\" already exists. Use \"{option}\" to allow "
 "masking it."
 msgstr ""
+"Distribusjonspolicy «{name}» finst alt. Bruk «{option}» for å tillata at han "
+"vert maskert."
 
 #: addvendorpolicy.cpp:165
 msgid ""
 "Cannot add policy: option \"{option}\" requires masking a distribution "
 "policy, but no distribution policy named \"{name}\" exists."
 msgstr ""
+"Kan ikkje leggje til policy: alternativet «{option}» krev at ein "
+"distribusjonspolicy vert maskert, men det finst ingen distribusjonspolicy "
+"med namnet «{name}»."
 
 #: addvendorpolicy.cpp:172
 msgid ""
 "Cannot add policy: option \"{option}\" requires replacing an existing system "
 "policy, but no system policy file named \"{name}\" exists."
 msgstr ""
+"Kan ikkje leggje til policy: alternativet «{option}» krev at ein "
+"eksisterande systempolicy vert erstatta, men det finst inga systempolicyfil "
+"med namnet «{name}»."
 
 #: addvendorpolicy.cpp:191 addvendorpolicy.cpp:215 addvendorpolicy.cpp:244
 msgid "Replaced vendor policy file: {path}"
-msgstr ""
+msgstr "Erstatta leverandørspolicyfil: {path}"
 
 #: addvendorpolicy.cpp:196
 msgid "Created vendor policy file: {path}"
-msgstr ""
+msgstr "Oppretta leverandørspolicyfil: {path}"
 
 #: addvendorpolicy.cpp:204
 msgid "Source file does not exist: {path}"
-msgstr ""
+msgstr "Kjeldefil finst ikkje: {path}"
 
 #: addvendorpolicy.cpp:222 addvendorpolicy.cpp:251
 msgid "Saved vendor policy file: {path}"
-msgstr ""
+msgstr "Lagra leverandørspolicyfil: {path}"
 
 #: addvendorpolicy.cpp:260
 msgid "Masked distribution policy file: {path}"
-msgstr ""
+msgstr "Maskert distribusjonspolicyfil: {path}"
 
 #: addvendorpolicy.cpp:264
 msgid "Failed to add vendor policy"
-msgstr ""
+msgstr "Mislukkast med å leggje til leverandørspolicy"
 
 #: config-manager.cpp:47
 msgid "Manage configuration"
-msgstr ""
+msgstr "Handsam konfigurasjon"
 
 #: listvendorpolicies.cpp:27
 msgid "List vendor change policy files"
-msgstr ""
+msgstr "List opp leverandørbytespolicyfiler"
 
 #: listvendorpolicies.cpp:33 removevendorpolicy.cpp:29
 msgid "Policy base filename pattern (supports globs)"
-msgstr ""
+msgstr "Mønster for basisnamn på policyfiler (stør globar)"
 
 #: listvendorpolicies.cpp:42
 msgid "Show detailed information about the policies"
-msgstr ""
+msgstr "Vis detaljert informasjon om policyane"
 
 #: listvendorpolicies.cpp:61 removevendorpolicy.cpp:49
 msgid "No vendor policy files found"
-msgstr ""
+msgstr "Ingen leverandørbytespolicyfiler funne"
 
 #: listvendorpolicies.cpp:80 removevendorpolicy.cpp:63
 msgid "No matching vendor policy files found for pattern: {pattern}"
 msgstr ""
+"Ingen samsvarande leverandørbytespolicyfiler funne for mønster: {pattern}"
 
 #. Note for translators: This is a right-aligned column separator in
 #. a package properties table as in "Name    : bash".
 #: listvendorpolicies.cpp:149
 msgid " : "
-msgstr ""
+msgstr " : "
 
 #. Add policy info
 #: listvendorpolicies.cpp:155
 msgid "Policy"
-msgstr ""
+msgstr "Policy"
 
 #: listvendorpolicies.cpp:156
 msgid "Source"
-msgstr ""
+msgstr "Kjelde"
 
 #: listvendorpolicies.cpp:157
 msgid "Distribution (read-only)"
-msgstr ""
+msgstr "Distribusjon (skriveverna)"
 
 #: listvendorpolicies.cpp:157
 msgid "System (manageable)"
-msgstr ""
+msgstr "System (handsamleg)"
 
 #: listvendorpolicies.cpp:157
 msgid "Type"
-msgstr ""
+msgstr "Type"
 
 #: listvendorpolicies.cpp:160
 msgid "Masks"
-msgstr ""
+msgstr "Maskeringar"
 
 #: listvendorpolicies.cpp:165
 msgid "Masked by"
-msgstr ""
+msgstr "Maskert av"
 
 #: listvendorpolicies.cpp:174
 msgid "<conversion failed: {what}>"
-msgstr ""
+msgstr "<konvertering mislukkast: {what}>"
 
 #: listvendorpolicies.cpp:178 listvendorpolicies.cpp:183
 msgid "Compact"
-msgstr ""
+msgstr "Kompakt"
 
 #: removevendorpolicy.cpp:23
 msgid "Remove vendor change policy files"
-msgstr ""
+msgstr "Fjern leverandørbytespolicyfiler"
 
 #: removevendorpolicy.cpp:74
 msgid "Removed vendor policy file: {path}"
-msgstr ""
+msgstr "Fjerna leverandørbytespolicyfil: {path}"
 
 #: removevendorpolicy.cpp:78
 msgid "Unmasked distribution policy file: {path}"
-msgstr ""
+msgstr "Demaskert distribusjonspolicyfil: {path}"
 
 #: removevendorpolicy.cpp:83
 msgid "Failed to remove policy file: {path}"
-msgstr ""
+msgstr "Mislukkast med å slette policyfil: {path}"
 
 #: removevendorpolicy.cpp:87
 msgid ""
 "Cannot remove distribution policy file \"{path}\". To mask it, use: {command}"
 msgstr ""
+"Kan ikkje slette distribusjonspolicyfil «{path}». For å maskere ho, nytt: "
+"{command}"
 
 #: repos.cpp:56 setopt.cpp:140
 #, c++-format
 msgid "No matching repository to modify: {}"
-msgstr ""
+msgstr "Inkje samsvarande pakkelager å endre: {}"
 
 #: repos.hpp:42
 msgid "Enables repositories"
-msgstr ""
+msgstr "Aktiverer pakkelager"
 
 #: repos.hpp:50
 msgid "Disables repositories"
-msgstr ""
+msgstr "Deaktiverer pakkelager"
 
 #: setopt.cpp:61 unsetopt.cpp:73
 #, c++-format
@@ -305,12 +329,12 @@ msgstr ""
 #: setopt.cpp:70 unsetopt.cpp:82
 #, c++-format
 msgid "{}: Empty repository id is not allowed: {}"
-msgstr ""
+msgstr "{}: Tom pakkerlagers-ID er ikkje tillaten: {}"
 
 #: setopt.cpp:79
 #, c++-format
 msgid "Cannot set repository option \"{}\": {}"
-msgstr ""
+msgstr "Kan ikkje stille inn pakkelagersalternativ «{}»: {}"
 
 #: setopt.cpp:86 setopt.cpp:149
 #, c++-format
@@ -318,30 +342,32 @@ msgid ""
 "Sets the \"{}\" option of the repository \"{}\" again with a different "
 "value: \"{}\" != \"{}\""
 msgstr ""
+"Set alternativ «{}» for pakkelageret «{}» att med ein annan verdi: \"{}\" != "
+"\"{}\""
 
 #: setopt.cpp:100
 #, c++-format
 msgid "Cannot set option: \"{}\": {}"
-msgstr ""
+msgstr "Kan ikkje stille inn alternativ: «{}»: {}"
 
 #: setvar.cpp:60
 #, c++-format
 msgid "Cannot set \"{}\": Variable \"{}\" is read-only"
-msgstr ""
+msgstr "Kan ikkje stille inn «{}»: Variabelen «{}» er skriveverna"
 
 #: setvar.cpp:68
 #, c++-format
 msgid "Sets the \"{}\" variable again with a different value: \"{}\" != \"{}\""
-msgstr ""
+msgstr "Stiller inn variabelen «{}» att med ein annan verdi: \"{}\" != \"{}\""
 
 #: setvar.cpp:97 unsetvar.cpp:63
 msgid "Missing path to vars directory"
-msgstr ""
+msgstr "Saknar bane til vars-mappe"
 
 #: setvar.cpp:110
 #, c++-format
 msgid "Cannot write variable to file \"{}\": {}"
-msgstr ""
+msgstr "Kan ikkje skrive variabel til fil «{}»: {}"
 
 #: shared.hpp:65
 #, c++-format
@@ -349,11 +375,14 @@ msgid ""
 "The path \"{}\" exists, but it is not a directory or a symlink to a "
 "directory."
 msgstr ""
+"Bana «{}» finst, men ho er verken ei mappe eller ei symbolsk lenkje til ei "
+"mappe."
 
 #: shared.hpp:70
 #, c++-format
 msgid "The path \"{}\" exists, but it is a symlink to a non-existent object."
 msgstr ""
+"Bana «{}» finst, men ho er ei symbolsk lenkje til eit objekt som ikkje finst."
 
 #: shared.hpp:76
 #, c++-format
@@ -361,21 +390,27 @@ msgid ""
 "Directory \"{}\" does not exist. Add \"--create-missing-dir\" to create "
 "missing directories."
 msgstr ""
+"Mappa «{}» finst ikkje. Legg til «--create-missing-dir» for å opprette "
+"manglande mapper."
 
 #: shared.hpp:87
 #, c++-format
 msgid "Variable name can contain only ASCII letters, numbers and '_': {}"
-msgstr ""
+msgstr "Variabelnamn kan berre innehalde ASCII-bokstavar, talteikn og «_»: {}"
 
 #: unsetopt.cpp:94
 #, c++-format
 msgid "config-manager: Request to remove unsupported repository option: {}"
 msgstr ""
+"config-manager: Førespurnad om å fjerne pakkelagersalternativ som ikkje er "
+"støtt: {}"
 
 #: unsetopt.cpp:106
 #, c++-format
 msgid "config-manager: Request to remove unsupported main option: {}"
 msgstr ""
+"config-manager: Førespurnad om å fjerne hovudalternativ som ikkje er støtt: "
+"{}"
 
 #: unsetopt.cpp:140
 #, c++-format
@@ -383,12 +418,16 @@ msgid ""
 "config-manager: Request to remove main option but it is not present in the "
 "config file: {}"
 msgstr ""
+"config-manager: Førespurnad om å fjerne hovudalternativ som ikkje finst i "
+"konfigurasjonsfila: {}"
 
 #: unsetopt.cpp:152
 #, c++-format
 msgid ""
 "config-manager: Request to remove main option but config file not found: {}"
 msgstr ""
+"config-manager: Førespurnad om å fjerne hovudalternativ, men "
+"konfigurasjonsfila vart ikkje funnen: {}"
 
 #: unsetopt.cpp:186
 #, c++-format
@@ -396,6 +435,8 @@ msgid ""
 "config-manager: Request to remove repository option but repoid is not "
 "present in the overrides: {}"
 msgstr ""
+"config-manager: Førespurnad om å fjerne pakkelagersalternativ, men repoid "
+"finst ikkje i overstyringane: {}"
 
 #: unsetopt.cpp:194
 #, c++-format
@@ -403,6 +444,8 @@ msgid ""
 "config-manager: Request to remove repository option but it is not present in "
 "the overrides: {}.{}"
 msgstr ""
+"config-manager: Førespurnad om å fjerne pakkelagersalternativ, men det finst "
+"ikkje i overstyringane: {}.{}"
 
 #: unsetopt.cpp:208
 #, c++-format
@@ -410,6 +453,8 @@ msgid ""
 "config-manager: Request to remove repository option but file with overrides "
 "not found: {}"
 msgstr ""
+"config-manager: Førespurnad om å fjerne pakkelagersalternativ, men fil med "
+"overstyringar er ikkje funnen: {}"
 
 #: unsetvar.cpp:69
 #, c++-format
@@ -417,6 +462,8 @@ msgid ""
 "config-manager: Request to remove variable but vars directory was not found: "
 "{}"
 msgstr ""
+"config-manager: Førespurnad om å fjerne variabel, men vars-mappe vart ikkje "
+"funnen: {}"
 
 #: unsetvar.cpp:82
 #, c++-format
@@ -424,8 +471,10 @@ msgid ""
 "config-manager: Request to remove variable but it is not present in the vars "
 "directory: {}"
 msgstr ""
+"config-manager: Førespurnad om å fjerne variabel, men han finst ikkje i vars-"
+"mappe: {}"
 
 #: unsetvar.cpp:88
 #, c++-format
 msgid "Cannot remove variable file \"{}\": {}"
-msgstr ""
+msgstr "Kan ikkje slette variabelfil «{}»: {}"
