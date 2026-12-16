@@ -1,15 +1,15 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
-# hsu zangmen <chzang55@gmail.com>, 2025.
+# hsu zangmen <chzang55@gmail.com>, 2025, 2026.
 # Cheng-Chia Tseng <pswo10680@gmail.com>, 2025.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-15 13:34+0000\n"
-"PO-Revision-Date: 2025-07-02 18:28+0000\n"
-"Last-Translator: Cheng-Chia Tseng <pswo10680@gmail.com>\n"
+"PO-Revision-Date: 2026-12-17 08:06+0000\n"
+"Last-Translator: hsu zangmen <chzang55@gmail.com>\n"
 "Language-Team: Chinese (Traditional) <https://translate.fedoraproject.org/"
 "projects/dnf5/dnf5-plugin-needs-restarting/zh_TW/>\n"
 "Language: zh_TW\n"
@@ -17,16 +17,16 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.12.2\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: needs_restarting.cpp:112
 msgid "Select the boot time source for the reboot hint"
-msgstr ""
+msgstr "選擇重新啟動提示的開機時間來源"
 
 #: needs_restarting.cpp:251
 #, c++-format
 msgid "Cannot determine boot time from source \"{}\"."
-msgstr ""
+msgstr "無法從來源 \"{}\" 確定開機時間。"
 
 #: needs_restarting.cpp:405
 #, c++-format
@@ -36,8 +36,8 @@ msgstr "無法與 D-Bus 連線：{}"
 #: needs_restarting.cpp:516
 msgid ""
 "Warning: The following services should not be restarted but require a reboot:"
-msgstr ""
+msgstr "警告：下列服務不應重新啟動，但需要重新開機："
 
 #: needs_restarting.cpp:562
 msgid "Cannot determine the kernel boot time or clock tick rate."
-msgstr ""
+msgstr "無法確定核心啟動時間或時鐘滴答速率。"
