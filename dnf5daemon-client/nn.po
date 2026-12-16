@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-15 13:34+0000\n"
-"PO-Revision-Date: 2026-09-02 16:15+0000\n"
+"PO-Revision-Date: 2026-12-17 08:06+0000\n"
 "Last-Translator: Adaline Simonian <adalinesimonian@pm.me>\n"
 "Language-Team: Norwegian Nynorsk <https://translate.fedoraproject.org/"
 "projects/dnf5/dnf5daemon-client/nn/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.8.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: commands/advisory/advisory.cpp:35
 msgid "Manage advisories"
@@ -148,7 +148,7 @@ msgstr "CVE_ID,…"
 #: commands/clean/clean.cpp:88
 #, c++-format
 msgid "Error cleaning the cache: {}"
-msgstr ""
+msgstr "Feil ved opprydding av mellomlageret: {}"
 
 #: commands/distro-sync/distro-sync.cpp:48
 msgid ""
@@ -159,7 +159,7 @@ msgstr ""
 
 #: commands/group/group.cpp:41
 msgid "Manage comps groups"
-msgstr ""
+msgstr "Handsam comps-grupper"
 
 #: commands/group/group_list.hpp:37
 msgid "Show only available groups."
@@ -187,18 +187,20 @@ msgstr "Handter pakkebrunnar"
 
 #: commands/repoquery/repoquery.cpp:95
 msgid "search for packages matching various criteria"
-msgstr ""
+msgstr "søk etter pakker som samsvarar med ymse kriterium"
 
 #: commands/repoquery/repoquery.cpp:159
 #, c++-format
 msgid "Error parsing JSON object \"{}\": {}"
-msgstr ""
+msgstr "Feil ved lesing av JSON-objekt «{}»: {}"
 
 #: exception.cpp:28
 msgid ""
 "This command has to be run with superuser privileges (under the root user on "
 "most systems)."
 msgstr ""
+"Denne kommandoen må køyrast med superbrukarrettar (under root-brukaren på "
+"dei fleste systema)."
 
 #: main.cpp:172
 #, c++-format
@@ -209,4 +211,4 @@ msgstr ""
 
 #: main.cpp:272 main.cpp:322
 msgid ". Add \"--help\" for more information about the arguments."
-msgstr ""
+msgstr ". Legg til «--help» for meir informasjon om argumenta."
