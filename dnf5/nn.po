@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-15 13:34+0000\n"
-"PO-Revision-Date: 2026-12-14 21:20+0000\n"
+"PO-Revision-Date: 2026-12-17 08:06+0000\n"
 "Last-Translator: Adaline Simonian <adalinesimonian@pm.me>\n"
 "Language-Team: Norwegian Nynorsk <https://translate.fedoraproject.org/"
 "projects/dnf5/dnf5/nn/>\n"
@@ -427,7 +427,9 @@ msgstr ""
 msgid "No security updates needed, but {} update available"
 msgid_plural "No security updates needed, but {} updates available"
 msgstr[0] ""
+"Ingen tryggingsoppdateringar trengst, men {} oppdatering er tilgjengeleg"
 msgstr[1] ""
+"Ingen tryggingsoppdateringar trengst, men {} oppdateringar er tilgjengelege"
 
 #: commands/check/check.cpp:247
 msgid "Check for problems in the packagedb"
@@ -487,12 +489,12 @@ msgstr ""
 #: commands/clean/clean.cpp:177
 #, c++-format
 msgid "Cache directory \"{}\" does not exist. Nothing to clean."
-msgstr "Cache-katalog \"{}\" finst ikkje. Ingenting å rydde opp i."
+msgstr "Cachemappe «{}» finst ikkje. Ingenting å rydde opp i."
 
 #: commands/clean/clean.cpp:182
 #, c++-format
 msgid "Cannot iterate cache directory \"{}\": {}"
-msgstr "Kan ikkje gjennomsøkja cache-katalogen \"{}\": {}"
+msgstr "Kan ikkje gjennomsøkja cachemappe «{}»: {}"
 
 #. Note for translators: The argument is a counter.
 #: commands/clean/clean.cpp:189
@@ -507,8 +509,8 @@ msgstr[1] "{} filer"
 #, c++-format
 msgid "{} directory"
 msgid_plural "{} directories"
-msgstr[0] "{} katalog"
-msgstr[1] "{} katalogar"
+msgstr[0] "{} mappe"
+msgstr[1] "{} mapper"
 
 #. Note for translators: The first two arguments are "{} files" and
 #. "{} directories" translated above. The third and forth arguments are
@@ -1004,7 +1006,7 @@ msgstr "Systemet er ikkje budd til fråkopla transaksjon."
 #: commands/offline/offline.cpp:441
 #, c++-format
 msgid "Data directory {} does not exist."
-msgstr "Data-katalog {} finst ikkje."
+msgstr "Datamappe {} finst ikkje."
 
 #: commands/offline/offline.cpp:466
 #, c++-format
@@ -1199,7 +1201,7 @@ msgstr ""
 
 #: commands/replay/replay.cpp:38
 msgid "Replay a transaction that was previously stored to a directory"
-msgstr "Ta opp att ein transaksjon som tidlegare vart lagra i ein katalog"
+msgstr "Ta opp att ein transaksjon som tidlegare vart lagra i ei mappe"
 
 #: commands/repo/arguments.hpp:35
 msgid "Show all repositories."
@@ -1847,31 +1849,31 @@ msgid ""
 "Allow vendor changes for packages matching PKG_NAME (bidirectional). List "
 "option. Supports globs, can be specified multiple times."
 msgstr ""
-"Tillat leverandørsendringar for pakker som matchar PKG_NAME (tovegs). "
-"Listalternativ. Stør glob-ar; kan gjevast fleire gongar."
+"Tillat leverandørbyte for pakker som matchar PKG_NAME (tovegs). "
+"Listalternativ. Stør globar; kan oppgjevast fleire gongar."
 
 #: main.cpp:442
 msgid ""
 "Add a vendor change policy for this run. Can be specified multiple times."
 msgstr ""
-"Legg til ein leverandørsendringspolicy for denne køyringa. Kan gjevast "
-"fleire gongar."
+"Legg til ein leverandørbytespolicy for denne køyringa. Kan oppgjevast fleire "
+"gongar."
 
 #: main.cpp:457
 #, c++-format
 msgid ""
 "Remove all vendor change policies. Can be combined with {} to replace them."
 msgstr ""
-"Fjern alle leverandørsendringspolicyar. Kan brukast saman med {} for å "
-"erstatte dei."
+"Fjern alle leverandørbytepolicyar. Kan brukast saman med {} for å erstatte "
+"dei."
 
 #: main.cpp:476
 msgid ""
 "Disable vendor change policies whose source matches the specified pattern. "
 "Supports globs, can be specified multiple times."
 msgstr ""
-"Deaktiver leverandørsendringspolicyar med kjelder som matchar det oppgjevne "
-"mønsteret. Stør glob-ar, kan gjevast fleire gongar."
+"Deaktiver leverandørbytespolicyar med kjelder som matchar det oppgjevne "
+"mønsteret. Stør globar, kan oppgjevast fleire gongar."
 
 #: main.cpp:493
 msgid ""
@@ -2001,7 +2003,7 @@ msgstr "Skriv ut verdiar til variablar til stdout"
 
 #: main.cpp:784
 msgid "Print loaded vendor change policies to stdout"
-msgstr "Skriv ut innlasta leverandørsendringspolicyar til stdout"
+msgstr "Skriv ut innlasta leverandørbytespolicyar til stdout"
 
 #: main.cpp:798
 msgid "Show DNF5 version and exit"
@@ -2139,7 +2141,7 @@ msgid ""
 "vendor change policies will be ignored."
 msgstr ""
 "allow_vendor_change er slått på. Pakker kan ersattast av kva som helst "
-"leverandør, og leverandørsendringspolicyar skal ignorerast."
+"leverandør, og leverandørbytespolicyar skal ignorerast."
 
 #: main.cpp:1215
 msgid "New leaves:"
@@ -2204,12 +2206,12 @@ msgstr "{} for å tillata å erstatte pakker frå VENDOR"
 #: main.cpp:1396
 #, c++-format
 msgid "{} to add specific vendor change rules"
-msgstr "{} for å leggje til spesifikke leverandørsendringsreglar"
+msgstr "{} for å leggje til spesifikke reglar for leverandørbyte"
 
 #: main.cpp:1397
 #, c++-format
 msgid "{} to allow all vendor changes"
-msgstr "{} for å tillata alle leverandørsendringar"
+msgstr "{} for å tillata alle leverandørbyte"
 
 #: main.cpp:1401
 msgid "You can try to add to command line:"
@@ -2273,7 +2275,7 @@ msgstr ""
 
 #: main.cpp:1652
 msgid "No read/execute access in current directory, moving to /"
-msgstr "Ingen lese-/køyretilgang i den noverande katalogen; flyttar til /"
+msgstr "Ingen lese-/køyretilgang i den noverande mappa; flyttar til /"
 
 #: main.cpp:1694
 #, c++-format
@@ -2389,7 +2391,7 @@ msgid ""
 msgstr ""
 "Eit forbigåande overlag vil opprettast på /usr som skal forkastast når "
 "systemet startar på nytt. Merk at endringar i /etc og /var vil uansett vare "
-"ved og at pakker ofte endrar desse katalogane."
+"ved og at pakker ofte endrar desse mappene."
 
 #: main.cpp:1968
 #, c++-format
