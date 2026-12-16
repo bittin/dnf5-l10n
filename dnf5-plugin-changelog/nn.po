@@ -3,13 +3,14 @@
 # This file is distributed under the same license as the PACKAGE package.
 # Languages add-on <noreply-addon-languages@weblate.org>, 2026.
 # Eskil Gerdrup <eskil.gerdrup@outlook.com>, 2026.
+# Adaline Simonian <adalinesimonian@pm.me>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-26 03:48+0000\n"
-"PO-Revision-Date: 2026-06-10 15:38+0000\n"
-"Last-Translator: Eskil Gerdrup <eskil.gerdrup@outlook.com>\n"
+"PO-Revision-Date: 2026-12-17 08:06+0000\n"
+"Last-Translator: Adaline Simonian <adalinesimonian@pm.me>\n"
 "Language-Team: Norwegian Nynorsk <https://translate.fedoraproject.org/"
 "projects/dnf5/dnf5-plugin-changelog/nn/>\n"
 "Language: nn\n"
@@ -17,10 +18,10 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.6.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: changelog.cpp:60
 #, c++-format
 msgid ""
 "Invalid date passed: \"{}\". Dates in \"YYYY-MM-DD\" format are expected"
-msgstr "Ugild dato oppgjeven: \"{}\". Venta format: \"ÅÅÅÅ-MM-DD\""
+msgstr "Ugild dato oppgjeven: «{}». Datoar i formatet «ÅÅÅÅ-MM-DD» er forventa"
