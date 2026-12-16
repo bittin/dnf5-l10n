@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-15 13:34+0000\n"
-"PO-Revision-Date: 2026-09-02 07:20+0000\n"
+"PO-Revision-Date: 2026-12-17 08:06+0000\n"
 "Last-Translator: Adaline Simonian <adalinesimonian@pm.me>\n"
 "Language-Team: Norwegian Nynorsk <https://translate.fedoraproject.org/"
 "projects/dnf5/dnf5-plugin-copr/nn/>\n"
@@ -17,11 +17,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.8.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: copr.cpp:48
 msgid "Copr hub (the web-UI/API server) hostname"
-msgstr ""
+msgstr "Vertsnamn til Copr-hubb (brukargrensesnitt/API-tenar)"
 
 #: copr.cpp:88
 #, c++-format
@@ -34,11 +34,18 @@ msgid ""
 "copr.fedorainfracloud.org ) or the shortcut (e.g. fedora).  Example: 'fedora/"
 "@footeam/coolproject'."
 msgstr ""
+"Copr-prosjekt-ID til {}.  Nytt anten formatet EIGAR/PROSJEKT eller HUBB/"
+"EIGAR/PROSJEKT (om HUBB er ikkje oppgjeven, den standard, eller --hub <ARG>, "
+"vert bruka.  EIGAR er anten eit brukarnamn eller eit @gruppenamn.  PROSJEKT "
+"kan vera eit enkelt prosjektnamn eller ein «prosjektkatalog» med kolon, t.d. "
+"«prosjekt:mitteige:123».  HUBB kan anten vera vertsnamnet til Copr-"
+"grenseflata (t.d. copr.fedorainfracloud.org) eller snarvegen (t.d. fedora).  "
+"Til dømes: «fedora/@footeam/kultprosjekt»."
 
 #: copr.cpp:106
 #, c++-format
 msgid "Invalid PROJECT_SPEC format '{}'"
-msgstr ""
+msgstr "Ugildt PROJECT_SPEC-format «{}»"
 
 #: copr_config.cpp:134
 #, c++-format
@@ -46,11 +53,15 @@ msgid ""
 "vendor_change config: Invalid value \"{}\" (expected \"auto\", \"to-repo\", "
 "\"from-repo\", or a boolean value)"
 msgstr ""
+"vendor_change-konfigurasjon: Ugild verdi «{}» (forventa «auto», «to-repo», «"
+"from-repo» eller ein boolsk verdi)"
 
 #: copr_constants.hpp:27
 msgid ""
 "Manage Copr repositories (add-ons provided by users/community/third-party)"
 msgstr ""
+"Handsam Copr-pakkelager (programtillegg som vert tilbodne av brukarar/"
+"fellesskapet/tredjepartar)"
 
 #: copr_constants.hpp:29
 msgid ""
@@ -66,6 +77,18 @@ msgid ""
 "Please do not file bug reports about these packages in Fedora\n"
 "Bugzilla. In case of problems, contact the owner of this repository.\n"
 msgstr ""
+"Aktiverer eit Copr-pakkelager. Ver oppmerksam på at dette kodelageret\n"
+"ikkje er ein del av hovuddistribusjonen og kvaliteten kan variere.\n"
+"\n"
+"Fedora-prosjektet utøvar ingen makt over innhaldet av dette kodelageret\n"
+"utover reglane som vert skildra i Copr-OSS på\n"
+"<https://docs.copr.fedorainfracloud.org/user_documentation.html#what-i-can-"
+"build-in-copr>\n"
+"og Fedora-prosjektet garanterer ikkje at pakkene oppfyller eit viss\n"
+"kvalitets- eller tryggleiksnivå.\n"
+"\n"
+"Ver venleg og ikkje send inn feilrapportar om desse pakkene i Fedora-\n"
+"Bugzilla. Ved problem, ta kontakt med eigaren av dette pakkelageret.\n"
 
 #: copr_constants.hpp:41
 #, c++-format
@@ -83,10 +106,22 @@ msgid ""
 "These repositories are being enabled together with the main\n"
 "repository.\n"
 msgstr ""
+"Den vedlikehaldsansvarleg for det aktiverte Copr-pakkelageret\n"
+"har valt å gjera det avhengig av andre pakkelager. Slike\n"
+"pakkelager er vanlegvis nødvendige for at installasjonen av\n"
+"RPM-ar frå hovud-Copr-pakkelageret skal lukkast (dei leverer\n"
+"pakker som krevst under køyretid).\n"
+"\n"
+"Ver oppmerksam på at merknaden ovanfor om kvalitet og feil-\n"
+"rapportering gjeld her òg; Fedora-prosjektet har ikkje\n"
+"kontroll over innhaldet. Ver venleg og gå nøye gjennom lista:\n"
+"\n"
+"{}\n"
+"Desse pakkelagera vert aktiverte saman med hovudlageret.\n"
 
 #: copr_debug.cpp:30
 msgid "print useful info about the system, useful for debugging"
-msgstr ""
+msgstr "skriv ut nyttig informasjon om systemet, nyttig for feilsøking"
 
 #: copr_disable.cpp:35
 #, c++-format
@@ -94,42 +129,49 @@ msgid ""
 "disable specified Copr repository (if exists), keep {}/*.repo file - just "
 "mark enabled=0"
 msgstr ""
+"deaktivere oppgjeve Copr-pakkelager (om det finst), ta vare på {}/*.repo-"
+"fil - berre merk enabled=0"
 
 #: copr_enable.cpp:70
 #, c++-format
 msgid "Failed to save vendor policy file '{}': {}"
-msgstr ""
+msgstr "Mislukkast med å lagre leverandørspolicyfil «{}»: {}"
 
 #: copr_enable.cpp:73
 #, c++-format
 msgid "Saved vendor policy file: {}\n"
-msgstr ""
+msgstr "Lagra leverandørspolicyfil: {}\n"
 
 #: copr_enable.cpp:83
 msgid ""
 "allow packages from these repositories to replace an already installed "
 "package from a different vendor"
 msgstr ""
+"tillata pakker frå desse pakkelagera å erstatte ei pakke frå ein annan "
+"leverandør som alt er installert"
 
 #: copr_enable.cpp:87
 msgid ""
 "allow a package installed from these repositories to be replaced by a "
 "package from a different vendor"
 msgstr ""
+"tillata ei pakke installer frå desse pakkelagera å erstattast av ei pakke "
+"frå ein annan leverandør"
 
 #: copr_enable.cpp:90
 msgid "allow a vendor change in both directions"
-msgstr ""
+msgstr "tillata leverandørbyte i båe leier"
 
 #: copr_enable.cpp:92
 msgid "do not allow a vendor change in either direction"
-msgstr ""
+msgstr "tillata ikkje leverandørbyte i noka lei"
 
 #: copr_enable.cpp:143
 #, c++-format
 msgid ""
 "Using --vendor-change for the repositories enabled by this command: {}\n"
 msgstr ""
+"Brukar --vendor-change for pakkelagera aktiverte av denne kommandoen: {}\n"
 
 #: copr_enable.cpp:148
 #, c++-format
@@ -138,6 +180,9 @@ msgid ""
 "for the\n"
 "repositories enabled by this command: {}\n"
 msgstr ""
+"Brukar leverandørbytesinnstillinga frå Copr-konfigurasjonen (eller "
+"standardverdien)\n"
+"for pakkelagera aktiverte av denne kommandoen: {}\n"
 
 #: copr_enable.cpp:154
 msgid ""
@@ -145,36 +190,43 @@ msgid ""
 "replace, or be replaced by, packages from a different vendor during package\n"
 "replacement (upgrade/downgrade/reinstall) operations:\n"
 msgstr ""
+"Pakker frå pakkelagera som denne kommandoen aktiverer, kan tillatast å\n"
+"erstatte, eller verta erstatta av, pakker frå ein annan leverandør under\n"
+"pakkebytehandlingar (oppgradering/nedgradering/ominstallasjon):\n"
 
 #: copr_enable.cpp:157
 msgid "  1. Do not allow a vendor change in either direction\n"
-msgstr ""
+msgstr "  1. Tillat ikkje byte av leverandør i noka lei\n"
 
 #: copr_enable.cpp:159
 msgid ""
 "  2. Allow packages from the repositories enabled by this command to\n"
 "     replace an already installed package from a different vendor\n"
 msgstr ""
+"  2. Tillat pakker frå pakkelagera som denne kommandoen aktiverer, å\n"
+"     erstatte ei pakke frå ein annan leverandør som alt er installert\n"
 
 #: copr_enable.cpp:162
 msgid ""
 "  3. Allow a package installed from the repositories enabled by this\n"
 "     command to be replaced by a package from a different vendor\n"
 msgstr ""
+"  3. Tillat ei pakke installert frå pakkelagera som denne kommandoen\n"
+"     aktiverer, å erstattast av ei pakke frå ein annan leverandør\n"
 
 #: copr_enable.cpp:164
 msgid ""
 "  4. Allow both of the above (vendor change allowed in both directions)\n"
-msgstr ""
+msgstr "  4. Tillat båe av dei ovanemnde (leverandørbyte tillate i båe leier)\n"
 
 #: copr_enable.cpp:176
 #, c++-format
 msgid "Enter your choice [1-4, default {}]: "
-msgstr ""
+msgstr "Oppgjev valet ditt [1-4, standard {}]: "
 
 #: copr_enable.cpp:193
 msgid "Invalid choice, please enter a number between 1 and 4.\n"
-msgstr ""
+msgstr "Ugildt val; oppgjev eit nummer mellom 1 og 4.\n"
 
 #: copr_enable.cpp:202
 msgid ""
@@ -183,6 +235,10 @@ msgid ""
 "The vendor change policy is saved, but will only be enforced once this "
 "option is changed to false.\n"
 msgstr ""
+"Åtvaring: allow_vendor_change er nett no sett til «true», som tillèt alle "
+"leverandørbyte.\n"
+"Leverandørbytespolicyen er lagra, men vil berre handhevast når dette "
+"alternativet vert endra til «false».\n"
 
 #: copr_enable.cpp:230
 #, c++-format
@@ -190,12 +246,16 @@ msgid ""
 "download the repository info from a Copr server and install it as a {}/"
 "*.repo file"
 msgstr ""
+"last ned pakkelageresinformasjonen frå ein Copr-tenar og installer han som "
+"ei {}/*.repo-fil"
 
 #: copr_enable.cpp:238
 msgid ""
 "Chroot specified in the NAME-RELEASE-ARCH format, e.g. 'fedora-rawhide-"
 "ppc64le'.  When not specified, the 'dnf copr' command attempts to detect it."
 msgstr ""
+"Chroot oppgjeven i formatet NAMN-UTGÅVE-ARKITEKTUR, t.d. «fedora-rawhide-"
+"ppc64le».  Når ikkje oppgjeven, prøver «dnf copr»-kommandoen å oppdaga han."
 
 #: copr_enable.cpp:255
 msgid ""
@@ -207,6 +267,13 @@ msgid ""
 "\"false\" allows neither; \"auto\" (the default) follows the global "
 "allow_vendor_change setting."
 msgstr ""
+"Tillat byte av leverandør for pakker frå dei pakkelagera som vert aktiverte "
+"av denne kommandoen, utan å spørja interaktivt. «to-repo» tillèt pakker frå "
+"desse pakkelagera å ersttate ei pakke frå ein annan leverandør som alt er "
+"installert; «from-repo» tillèt ei pakke installert frå desse pakkelagera å "
+"erstattast av ei pakke frå ein annan leverandør; «true» tillèt båe; «false» "
+"tillèt ikkje noko leverandørbyte; «auto» (standarden) fylgjer den globale "
+"allow_vendor_change-innstillinga."
 
 #: copr_enable.cpp:270
 #, c++-format
@@ -214,10 +281,12 @@ msgid ""
 "--vendor-change: Invalid value \"{}\" (expected \"auto\", \"to-repo\", "
 "\"from-repo\", or a boolean value)"
 msgstr ""
+"--vendor-change: Ugild verdi «{}» (forventa «auto», «to-repo», «from-repo» "
+"eller ein boolsk verdi)"
 
 #: copr_list.cpp:53
 msgid "list Copr repositories"
-msgstr ""
+msgstr "list opp Copr-pakkelager"
 
 #: copr_list.cpp:86
 msgid ""
@@ -231,65 +300,65 @@ msgstr ""
 #, c++-format
 msgid ""
 "remove specified Copr repository from the system (removes the {}/*.repo file)"
-msgstr ""
+msgstr "fjern oppgjeve Copr-pakkelager frå systemet (slettar {}/*.repo-fila)"
 
 #: copr_repo.cpp:98
 #, c++-format
 msgid "Directory '{}' not found in '{}' Copr project."
-msgstr ""
+msgstr "Mappe «{}» ikkje funnen i Copr-prosjekt «{}»."
 
 #: copr_repo.cpp:104
 msgid "You can use one of these available directories:"
-msgstr ""
+msgstr "Du kan nytte ei av dei tilgjengelege mappene:"
 
 #: copr_repo.cpp:120
 msgid "Chroot not found in the given Copr project"
-msgstr ""
+msgstr "Chroot ikkje funnen i det oppgjevne Copr-prosjektet"
 
 #: copr_repo.cpp:122
 msgid "Unable to detect chroot, specify it explicitly."
-msgstr ""
+msgstr "Kunne ikkje oppdaga chroot; oppgjev han eksplisitt."
 
 #: copr_repo.cpp:128
 msgid "We tried to find these repos without a success:"
-msgstr ""
+msgstr "Me prøvde å finne desse pakkelagera, men utan hell:"
 
 #: copr_repo.cpp:133
 msgid "You can choose one of the available chroots explicitly:"
-msgstr ""
+msgstr "Du kan velja ein av dei tilgjengelege chroot-ane eksplisitt:"
 
 #: copr_repo.cpp:212
 msgid "Can't parse Copr repo spec: "
-msgstr ""
+msgstr "Kunne ikkje lesa Copr-pakkelagersspesifikasjonen: "
 
 #: copr_repo.cpp:372
 #, c++-format
 msgid "Can't remove the {} repo file"
-msgstr ""
+msgstr "Kan ikkje slette pakkelagersfil {}"
 
 #: copr_repo.cpp:375
 #, c++-format
 msgid "Repo file {} successfully removed"
-msgstr ""
+msgstr "Sletta pakkelagersfil {}"
 
 #: copr_repo.cpp:421
 #, c++-format
 msgid "Can't find item {} in {}"
-msgstr ""
+msgstr "Kan ikkje finne element {} i {}"
 
 #: copr_repo.cpp:478
 #, c++-format
 msgid "Removing old config file '{}'"
-msgstr ""
+msgstr "Slettar gamal konfigurasjonsfil «{}»"
 
 #: copr_repo.cpp:481
 msgid "Can't remove"
-msgstr ""
+msgstr "Kan ikkje slette"
 
 #: copr_repo.cpp:518
 #, c++-format
 msgid "copr: Invalid repository id \"{}\": unexpected character '{}'"
-msgstr ""
+msgstr "copr: Ugild pakkelagers-ID «{}»: uventa teikn «{}»"
 
 #: copr_repo.cpp:561
 #, c++-format
@@ -297,43 +366,45 @@ msgid ""
 "Copr repofile '{}' has an old format, fix by re-enabling it $ {} copr enable "
 "{}"
 msgstr ""
+"Copr-pakkelagersfil «{}» har eit gamalt format; fiks dette ved å aktivere ho "
+"på nytt $ {} copr enable {}"
 
 #: copr_repo.cpp:595
 #, c++-format
 msgid "Repo id '{}' in '{}' is suspicious"
-msgstr ""
+msgstr "Pakkelagers-ID «{}» i «{}» er mistenkt"
 
 #: copr_repo.cpp:602
 #, c++-format
 msgid "Repo id '{}' doesn't belong to '{}' repofile"
-msgstr ""
+msgstr "Pakkelagers-ID «{}» tilhøyrer ikkje pakkelagersfila «{}»"
 
 #: copr_repo.cpp:650
 #, c++-format
 msgid "Failed to update vendor policy file '{}': {}"
-msgstr ""
+msgstr "Mislukkast med å oppdatere leverandørspolicyfil «{}»: {}"
 
 #: copr_repo.cpp:653
 #, c++-format
 msgid "Vendor policy file updated: {}"
-msgstr ""
+msgstr "Leverandørspolicyfil oppdatert: {}"
 
 #: copr_repo.cpp:672
 #, c++-format
 msgid "Failed to remove vendor policy file '{}': {}"
-msgstr ""
+msgstr "Mislukkast med å slette leverandørspolicyfil «{}»: {}"
 
 #: copr_repo.cpp:675
 #, c++-format
 msgid "Removed vendor policy file: {}"
-msgstr ""
+msgstr "Sletta leverandørspolicyfil: {}"
 
 #: copr_repo.cpp:699
 #, c++-format
 msgid "Copr repository '{}' in '{}' disabled."
-msgstr ""
+msgstr "Copr-pakkelageret «{}» i «{}» er deaktivert."
 
 #: copr_repo.cpp:719 copr_repo.cpp:751
 #, c++-format
 msgid "Repository '{}' not found on this system"
-msgstr ""
+msgstr "Pakkelager «{}» ikkje funne på dette systemet"
