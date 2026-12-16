@@ -3,13 +3,14 @@
 # This file is distributed under the same license as the PACKAGE package.
 # Languages add-on <noreply-addon-languages@weblate.org>, 2026.
 # Eskil Gerdrup <eskil.gerdrup@outlook.com>, 2026.
+# Adaline Simonian <adalinesimonian@pm.me>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-15 13:34+0000\n"
-"PO-Revision-Date: 2026-06-10 15:38+0000\n"
-"Last-Translator: Eskil Gerdrup <eskil.gerdrup@outlook.com>\n"
+"PO-Revision-Date: 2026-12-17 08:06+0000\n"
+"Last-Translator: Adaline Simonian <adalinesimonian@pm.me>\n"
 "Language-Team: Norwegian Nynorsk <https://translate.fedoraproject.org/"
 "projects/dnf5/dnf5-plugin-needs-restarting/nn/>\n"
 "Language: nn\n"
@@ -17,16 +18,16 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.6.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: needs_restarting.cpp:112
 msgid "Select the boot time source for the reboot hint"
-msgstr ""
+msgstr "Vel oppstartstidskjelde for omstartstipset"
 
 #: needs_restarting.cpp:251
 #, c++-format
 msgid "Cannot determine boot time from source \"{}\"."
-msgstr ""
+msgstr "Kan ikkje fastslå oppstartstida frå kjelde «{}»."
 
 #: needs_restarting.cpp:405
 #, c++-format
@@ -37,7 +38,9 @@ msgstr "Kunne ikkje kopla seg til D-Bus: {}"
 msgid ""
 "Warning: The following services should not be restarted but require a reboot:"
 msgstr ""
+"Åtvaring: Dei fylgjande tenestene bør ikkje startast om, men krev eit "
+"systemomstart:"
 
 #: needs_restarting.cpp:562
 msgid "Cannot determine the kernel boot time or clock tick rate."
-msgstr ""
+msgstr "Kan ikkje fastslå oppstartstida eller klokkefrekvensen til kjernen."
