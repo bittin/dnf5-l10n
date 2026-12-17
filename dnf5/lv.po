@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-15 13:34+0000\n"
-"PO-Revision-Date: 2026-12-15 09:02+0000\n"
+"PO-Revision-Date: 2026-12-17 09:56+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/dnf5/"
 "dnf5/lv/>\n"
@@ -419,9 +419,9 @@ msgstr ""
 #, c++-format
 msgid "No security updates needed, but {} update available"
 msgid_plural "No security updates needed, but {} updates available"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Drošības atjauninājumi nav vajadzīgi, bet pieejami {} atjauninājumu"
+msgstr[1] "Drošības atjauninājumi nav vajadzīgi, bet pieejams {} atjauninājums"
+msgstr[2] "Drošības atjauninājumi nav vajadzīgi, bet pieejami {} atjauninājumi"
 
 #: commands/check/check.cpp:247
 msgid "Check for problems in the packagedb"
@@ -1746,7 +1746,7 @@ msgid ""
 "              they do not override it. However, specifying an empty value "
 "(e.g. --setopt=tsflags=) will clear the option."
 msgstr ""
-"Pārrakstīt konfigurācijas datnes konfigurācijas opciju. Lai pārrakstītu "
+"Pārdefinēt konfigurācijas datnes konfigurācijas opciju. Lai pārdefinētu "
 "repozitoriju konfigurācijas opcijas, kā\n"
 "              <option> lietojiet repoid.option. Tādu konfigurācijas opciju "
 "kā excludepkgs, includepkgs, installonlypkgs un tsflags vērtības tiek "
@@ -1937,17 +1937,17 @@ msgstr ""
 
 #: main.cpp:676
 msgid "override the value of $releasever in config and repo files"
-msgstr "pārrakstīt $releasever vērtību konfigurācijas un repozitoriju datnēs"
+msgstr "pārdefinēt $releasever vērtību konfigurācijas un repozitoriju datnēs"
 
 #: main.cpp:689
 msgid "override the value of $releasever_major in config and repo files"
 msgstr ""
-"pārrakstīt $releasever_major vērtību konfigurācijas un repozitoriju datnēs"
+"pārdefinēt $releasever_major vērtību konfigurācijas un repozitoriju datnēs"
 
 #: main.cpp:702
 msgid "override the value of $releasever_minor in config and repo files"
 msgstr ""
-"pārrakstīt $releasever_minor vērtību konfigurācijas un repozitoriju datnēs"
+"pārdefinēt $releasever_minor vērtību konfigurācijas un repozitoriju datnēs"
 
 #: main.cpp:715
 msgid ""
