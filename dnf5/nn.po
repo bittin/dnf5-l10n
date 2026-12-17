@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-15 13:34+0000\n"
-"PO-Revision-Date: 2026-12-17 08:06+0000\n"
+"PO-Revision-Date: 2026-12-17 21:02+0000\n"
 "Last-Translator: Adaline Simonian <adalinesimonian@pm.me>\n"
 "Language-Team: Norwegian Nynorsk <https://translate.fedoraproject.org/"
 "projects/dnf5/dnf5/nn/>\n"
@@ -1680,7 +1680,7 @@ msgstr "Feil i {}-scriptlet: {}"
 
 #: context.cpp:1238
 msgid "Verify package files"
-msgstr "Verifiser pakkefiler"
+msgstr "Kontrollere pakkefiler"
 
 #: library.cpp:33
 #, c++-format
