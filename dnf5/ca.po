@@ -3,7 +3,7 @@
 # This file is distributed under the same license as the PACKAGE package.
 # Joan Aymà <joan@ayma.cat>, 2024, 2025, 2026.
 # David Medina <dmedinacpnl@gmail.com>, 2025, 2026.
-# Weblate Translation Memory <noreply-mt-weblate-translation-memory@weblate.org>, 2025.
+# Weblate Translation Memory <noreply-mt-weblate-translation-memory@weblate.org>, 2025, 2026.
 # naly zzwd <xeanhort007@gmail.com>, 2025, 2026.
 # Evan Goode <egoode@redhat.com>, 2026.
 msgid ""
@@ -11,8 +11,9 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-15 13:34+0000\n"
-"PO-Revision-Date: 2026-12-07 06:18+0000\n"
-"Last-Translator: naly zzwd <xeanhort007@gmail.com>\n"
+"PO-Revision-Date: 2026-12-18 13:35+0000\n"
+"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
+"memory@weblate.org>\n"
 "Language-Team: Catalan <https://translate.fedoraproject.org/projects/dnf5/"
 "dnf5/ca/>\n"
 "Language: ca\n"
@@ -20,7 +21,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.12.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: cmdline_aliases.cpp:68 commands/clean/clean.cpp:82 context.cpp:222
 #: main.cpp:1617
@@ -447,7 +448,11 @@ msgstr ""
 msgid "No security updates needed, but {} update available"
 msgid_plural "No security updates needed, but {} updates available"
 msgstr[0] ""
+"No es requereix cap actualització de seguretat, però hi ha {} actualització "
+"disponible"
 msgstr[1] ""
+"No es requereix cap actualització de seguretat, però hi ha {} "
+"actualitzacions disponibles"
 
 #: commands/check/check.cpp:247
 msgid "Check for problems in the packagedb"
