@@ -7,8 +7,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-15 13:34+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
+"PO-Revision-Date: 2026-12-18 02:41+0000\n"
+"Last-Translator: hsu zangmen <chzang55@gmail.com>\n"
 "Language-Team: Chinese (Traditional) <https://translate.fedoraproject.org/"
 "projects/dnf5/dnf5-plugin-reposync/zh_TW/>\n"
 "Language: zh_TW\n"
@@ -16,24 +16,25 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: reposync.cpp:67
 msgid "Synchronize a remote DNF repository to a local directory."
-msgstr ""
+msgstr "將遠端 DNF 軟體庫同步至本機目錄。"
 
 #: reposync.cpp:122
 #, c++-format
 msgid ""
 "Invalid value \"{}\" for \"--latest-limit\", a positive integer is required"
-msgstr ""
+msgstr "「--latest-limit」的值「{}」無效，必須為正整數"
 
 #: reposync.cpp:191
 msgid "Can't use --norepopath with multiple repositories enabled"
-msgstr ""
+msgstr "當啟用多個軟體庫時，無法使用 --norepopath 選項"
 
 #: reposync.cpp:196
 msgid "Can't use --safe-write-path with multiple repositories enabled"
-msgstr ""
+msgstr "當啟用多個軟體庫時，無法使用 --safe-write-path 選項"
 
 #: reposync.cpp:292
 #, c++-format
@@ -41,45 +42,47 @@ msgid ""
 "Download destination '{0}' for location '{1}' of '{2}' package from '{3}' "
 "repo is outside of safe write path '{4}'."
 msgstr ""
+"從「{3}」儲存庫下載「{2}」套件中位於「{1}」位置的檔案至「{0}」目標位置，該位"
+"置位於安全寫入路徑「{4}」之外。"
 
 #: reposync.cpp:320
 #, c++-format
 msgid "Failed to download package: {}"
-msgstr ""
+msgstr "無法下載軟體包：{}"
 
 #: reposync.cpp:323
 msgid "Failed to download one or more packages"
-msgstr ""
+msgstr "無法下載一個或多個軟體包"
 
 #: reposync.cpp:335
 #, c++-format
 msgid "Failed to create directory '{0}' iterator: {1}"
-msgstr ""
+msgstr "無法建立目錄 '{0}'，迭代器：{1}"
 
 #: reposync.cpp:348
 #, c++-format
 msgid "Failed to delete file {0}: {1}"
-msgstr ""
+msgstr "無法刪除檔案 {0}：{1}"
 
 #: reposync.cpp:351
 #, c++-format
 msgid "[DELETED] {}"
-msgstr ""
+msgstr "[已刪除] {}"
 
 #: reposync.cpp:367
 #, c++-format
 msgid "Removing '{}' with failing OpenPGP check: {}"
-msgstr ""
+msgstr "移除 OpenPGP 驗證失敗的 '{}'：{}"
 
 #: reposync.cpp:430
 msgid "Failed to get mirror for metadata."
-msgstr ""
+msgstr "無法取得中繼資料的鏡像。"
 
 #: reposync.cpp:440
 #, c++-format
 msgid "Failed to get mirror for package: \"{}\""
-msgstr ""
+msgstr "無法取得軟體包 \"{}\" 的鏡像"
 
 #: reposync.cpp:456
 msgid "OpenPGP signature check failed"
-msgstr ""
+msgstr "OpenPGP 簽名驗證失敗"
