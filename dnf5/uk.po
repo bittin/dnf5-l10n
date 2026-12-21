@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-15 13:34+0000\n"
-"PO-Revision-Date: 2026-12-21 23:37+0000\n"
+"PO-Revision-Date: 2026-12-21 23:48+0000\n"
 "Last-Translator: w s <gilfobert@gmail.com>\n"
 "Language-Team: Ukrainian <https://translate.fedoraproject.org/projects/dnf5/"
 "dnf5/uk/>\n"
@@ -1453,7 +1453,7 @@ msgstr " Причина    : {}\n"
 #: context.cpp:174
 #, c++-format
 msgid " Fingerprint: {}\n"
-msgstr " Відбиток   : {}\n"
+msgstr " Відбиток   : {}\n"
 
 #: context.cpp:176
 msgid "As a result, installing packages signed with this key will fail."
