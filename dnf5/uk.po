@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-15 13:34+0000\n"
-"PO-Revision-Date: 2026-11-30 12:20+0000\n"
+"PO-Revision-Date: 2026-12-21 23:37+0000\n"
 "Last-Translator: w s <gilfobert@gmail.com>\n"
 "Language-Team: Ukrainian <https://translate.fedoraproject.org/projects/dnf5/"
 "dnf5/uk/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 2026.11.2\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: cmdline_aliases.cpp:68 commands/clean/clean.cpp:82 context.cpp:222
 #: main.cpp:1617
@@ -427,9 +427,9 @@ msgstr ""
 #, c++-format
 msgid "No security updates needed, but {} update available"
 msgid_plural "No security updates needed, but {} updates available"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Оновлень безпеки не потрібно, але доступне {} оновлення"
+msgstr[1] "Оновлень безпеки не потрібно, але доступні {} оновлення"
+msgstr[2] "Оновлень безпеки не потрібно, але доступні {} оновлень"
 
 #: commands/check/check.cpp:247
 msgid "Check for problems in the packagedb"
@@ -442,19 +442,19 @@ msgstr "Перевірка виявила {} проблем(и) у {} пакун
 
 #: commands/clean/clean.cpp:52
 msgid "Delete all cached data from the repositories cache"
-msgstr "Видалити всі кешовані дані з кешу репозиторіїв"
+msgstr "Вилучити всі кешовані дані з кешу репозиторіїв"
 
 #: commands/clean/clean.cpp:53
 msgid "Delete packages from the repositories cache"
-msgstr "Видалити пакунки з кешу репозиторіїв"
+msgstr "Вилучити пакунки з кешу репозиторіїв"
 
 #: commands/clean/clean.cpp:55
 msgid "Delete the metadata and dbcache from the repositories cache"
-msgstr "Видалити метадані й кеш бази даних з кешу репозиторіїв"
+msgstr "Вилучити метадані й кеш бази даних з кешу репозиторіїв"
 
 #: commands/clean/clean.cpp:57
 msgid "Delete dbcache from the repositories cache"
-msgstr "Видалити кеш бази даних з кешу репозиторіїв"
+msgstr "Вилучити кеш бази даних з кешу репозиторіїв"
 
 #: commands/clean/clean.cpp:58
 msgid "Mark the repositories cache as expired"
@@ -1425,7 +1425,7 @@ msgstr "Імпортування ключа OpenPGP 0x{}:\n"
 #: context.cpp:147 context.cpp:172
 #, c++-format
 msgid " UserID     : \"{}\"\n"
-msgstr " UserID     : \"{}\"\n"
+msgstr " Користувач : \"{}\"\n"
 
 #: context.cpp:150
 #, c++-format
