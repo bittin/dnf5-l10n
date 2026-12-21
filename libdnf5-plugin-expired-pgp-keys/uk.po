@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-15 13:34+0000\n"
-"PO-Revision-Date: 2026-12-21 23:37+0000\n"
+"PO-Revision-Date: 2026-12-21 23:48+0000\n"
 "Last-Translator: w s <gilfobert@gmail.com>\n"
 "Language-Team: Ukrainian <https://translate.fedoraproject.org/projects/dnf5/"
 "libdnf5-plugin-expired-pgp-keys/uk/>\n"
@@ -42,7 +42,7 @@ msgstr " Користувач : \"{}\"\n"
 #: expired-pgp-keys.cpp:117
 #, c++-format
 msgid " Fingerprint: {}\n"
-msgstr " Відбиток   : {}\n"
+msgstr " Відбиток   : {}\n"
 
 #: expired-pgp-keys.cpp:123
 msgid ""
