@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-15 13:34+0000\n"
-"PO-Revision-Date: 2026-12-15 09:02+0000\n"
+"PO-Revision-Date: 2026-12-21 16:17+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/dnf5/"
 "dnf5-plugin-config-manager/lv/>\n"
@@ -428,8 +428,8 @@ msgid ""
 "config-manager: Request to remove repository option but repoid is not "
 "present in the overrides: {}"
 msgstr ""
-"config-manager: pieprasīts noņemt repozitorija opciju, bet pārrakstīšanas "
-"iestatījumos nav šī repoid: {}"
+"config-manager: pieprasīts noņemt repozitorija opciju, bet pārdefinējumos "
+"nav šī repoid: {}"
 
 #: unsetopt.cpp:194
 #, c++-format
@@ -437,8 +437,8 @@ msgid ""
 "config-manager: Request to remove repository option but it is not present in "
 "the overrides: {}.{}"
 msgstr ""
-"config-manager: pieprasīts noņemt repozitorija opciju, bet pārrakstīšanas "
-"iestatījumos tās nav: {}.{}"
+"config-manager: pieprasīts noņemt repozitorija opciju, bet pārdefinējumos "
+"tās nav: {}.{}"
 
 #: unsetopt.cpp:208
 #, c++-format
@@ -446,8 +446,8 @@ msgid ""
 "config-manager: Request to remove repository option but file with overrides "
 "not found: {}"
 msgstr ""
-"config-manager: pieprasīts noņemt repozitorija opciju, bet pārrakstīšanas "
-"iestatījumu datne nav atrasta: {}"
+"config-manager: pieprasīts noņemt repozitorija opciju, bet pārdefinējumu "
+"datne nav atrasta: {}"
 
 #: unsetvar.cpp:69
 #, c++-format
