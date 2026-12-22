@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-15 13:34+0000\n"
-"PO-Revision-Date: 2026-12-22 23:34+0000\n"
+"PO-Revision-Date: 2026-12-22 23:54+0000\n"
 "Last-Translator: Hyeonmin Oh <hyunmin860@gmail.com>\n"
 "Language-Team: Korean <https://translate.fedoraproject.org/projects/dnf5/"
 "dnf5-plugin-copr/ko/>\n"
@@ -208,20 +208,22 @@ msgid ""
 "  3. Allow a package installed from the repositories enabled by this\n"
 "     command to be replaced by a package from a different vendor\n"
 msgstr ""
+"  3. 이 명령으로 활성화한 저장소에서 설치한 꾸러미를 \n"
+"다른 공급업체의 꾸러미로 대체하도록 허용\n"
 
 #: copr_enable.cpp:164
 msgid ""
 "  4. Allow both of the above (vendor change allowed in both directions)\n"
-msgstr ""
+msgstr "  4. 위 두 가지 모두 허용(양방향 공급업체 변경 허용)\n"
 
 #: copr_enable.cpp:176
 #, c++-format
 msgid "Enter your choice [1-4, default {}]: "
-msgstr ""
+msgstr "선택 사항을 입력하세요 [1-4, 기본값 {}]: "
 
 #: copr_enable.cpp:193
 msgid "Invalid choice, please enter a number between 1 and 4.\n"
-msgstr ""
+msgstr "잘못된 선택입니다. 1에서 4 사이의 숫자를 입력하세요.\n"
 
 #: copr_enable.cpp:202
 msgid ""
@@ -230,6 +232,9 @@ msgid ""
 "The vendor change policy is saved, but will only be enforced once this "
 "option is changed to false.\n"
 msgstr ""
+"경고: 현재 allow_vendor_change가 true로 설정되어 있어 모든 공급업체 변경이 "
+"허용됩니다.\n"
+"공급업체 변경 정책은 저장되지만, 이 선택을 false로 변경해야 적용됩니다.\n"
 
 #: copr_enable.cpp:230
 #, c++-format
@@ -257,6 +262,12 @@ msgid ""
 "\"false\" allows neither; \"auto\" (the default) follows the global "
 "allow_vendor_change setting."
 msgstr ""
+"사용자에게 묻지 않고 이 명령으로 활성화한 저장소의 꾸러미에 공급업체 변경을 "
+"허용합니다. \"to-repo\"는 이 저장소의 꾸러미가 다른 공급업체의 이미 설치된 "
+"꾸러미를 대체하도록 허용합니다. \"from-repo\"는 이 저장소에서 설치한 "
+"꾸러미를 다른 공급업체의 꾸러미로 대체하도록 허용합니다. \"true\"는 양방향 "
+"변경을 허용하고, \"false\"는 어느 방향으로도 변경을 허용하지 않습니다. "
+"기본값인 \"auto\"는 전역 allow_vendor_change 설정을 따릅니다."
 
 #: copr_enable.cpp:270
 #, c++-format
@@ -264,6 +275,8 @@ msgid ""
 "--vendor-change: Invalid value \"{}\" (expected \"auto\", \"to-repo\", "
 "\"from-repo\", or a boolean value)"
 msgstr ""
+"--vendor-change: 잘못된 값 \"{}\" (\"auto\", \"to-repo\", \"from-repo\" 또는 "
+"참/거짓 값이어야 합니다)"
 
 #: copr_list.cpp:53
 msgid "list Copr repositories"
@@ -369,7 +382,7 @@ msgstr "공급업체 정책 파일을 최신화하는 데 실패함 '{}': {}"
 #: copr_repo.cpp:653
 #, c++-format
 msgid "Vendor policy file updated: {}"
-msgstr ""
+msgstr "공급업체 정책 파일 갱신됨: {}"
 
 #: copr_repo.cpp:672
 #, c++-format
