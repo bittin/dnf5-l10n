@@ -9,8 +9,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-15 13:34+0000\n"
-"PO-Revision-Date: 2026-12-12 11:10+0000\n"
-"Last-Translator: 김인수 <simmon@nplob.com>\n"
+"PO-Revision-Date: 2026-12-22 23:34+0000\n"
+"Last-Translator: Hyeonmin Oh <hyunmin860@gmail.com>\n"
 "Language-Team: Korean <https://translate.fedoraproject.org/projects/dnf5/"
 "dnf5-plugin-copr/ko/>\n"
 "Language: ko\n"
@@ -148,27 +148,27 @@ msgstr "저장된 공급업체 정책 파일: {}\n"
 msgid ""
 "allow packages from these repositories to replace an already installed "
 "package from a different vendor"
-msgstr ""
+msgstr "이 저장소의 꾸러미가 다른 공급업체의 이미 설치된 꾸러미를 대체하도록 허용"
 
 #: copr_enable.cpp:87
 msgid ""
 "allow a package installed from these repositories to be replaced by a "
 "package from a different vendor"
-msgstr ""
+msgstr "이 저장소에서 설치한 꾸러미를 다른 공급업체의 꾸러미로 대체하도록 허용"
 
 #: copr_enable.cpp:90
 msgid "allow a vendor change in both directions"
-msgstr ""
+msgstr "양방향 공급업체 변경 허용"
 
 #: copr_enable.cpp:92
 msgid "do not allow a vendor change in either direction"
-msgstr ""
+msgstr "어느 방향으로도 공급업체 변경을 허용하지 않음"
 
 #: copr_enable.cpp:143
 #, c++-format
 msgid ""
 "Using --vendor-change for the repositories enabled by this command: {}\n"
-msgstr ""
+msgstr "이 명령으로 활성화한 저장소에 --vendor-change 적용: {}\n"
 
 #: copr_enable.cpp:148
 #, c++-format
@@ -177,6 +177,8 @@ msgid ""
 "for the\n"
 "repositories enabled by this command: {}\n"
 msgstr ""
+"이 명령으로 활성화한 저장소에 Copr 구성의 공급업체 변경 설정(또는 기본값) "
+"적용: {}\n"
 
 #: copr_enable.cpp:154
 msgid ""
@@ -184,16 +186,22 @@ msgid ""
 "replace, or be replaced by, packages from a different vendor during package\n"
 "replacement (upgrade/downgrade/reinstall) operations:\n"
 msgstr ""
+"이 명령으로 활성화한 저장소의 꾸러미가 꾸러미 교체 작업(판올림/판내림/"
+"재설치) 중에 \n"
+"다른 공급업체의 꾸러미를 대체하거나 \n"
+"다른 공급업체의 꾸러미로 대체되도록 허용할 수 있습니다:\n"
 
 #: copr_enable.cpp:157
 msgid "  1. Do not allow a vendor change in either direction\n"
-msgstr ""
+msgstr "  1. 어느 방향으로도 공급업체 변경을 허용하지 않음\n"
 
 #: copr_enable.cpp:159
 msgid ""
 "  2. Allow packages from the repositories enabled by this command to\n"
 "     replace an already installed package from a different vendor\n"
 msgstr ""
+"  2. 이 명령으로 활성화한 저장소의 꾸러미가 다른 공급업체의 이미 설치된 "
+"꾸러미를 대체하도록 허용\n"
 
 #: copr_enable.cpp:162
 msgid ""
