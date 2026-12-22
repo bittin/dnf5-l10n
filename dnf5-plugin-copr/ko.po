@@ -200,8 +200,8 @@ msgid ""
 "  2. Allow packages from the repositories enabled by this command to\n"
 "     replace an already installed package from a different vendor\n"
 msgstr ""
-"  2. 이 명령으로 활성화한 저장소의 꾸러미가 다른 공급업체의 이미 설치된 "
-"꾸러미를 대체하도록 허용\n"
+"  2. 이 명령으로 활성화한 저장소의 꾸러미가 \n"
+"다른 공급업체의 이미 설치된 꾸러미를 대체하도록 허용\n"
 
 #: copr_enable.cpp:162
 msgid ""
