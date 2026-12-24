@@ -2,13 +2,14 @@
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
 # Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>, 2024, 2026.
+# Petru Rebeja <petru@rebeja.eu>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-15 13:34+0000\n"
-"PO-Revision-Date: 2026-12-09 09:31+0000\n"
-"Last-Translator: Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>\n"
+"PO-Revision-Date: 2026-12-24 16:15+0000\n"
+"Last-Translator: Petru Rebeja <petru@rebeja.eu>\n"
 "Language-Team: Romanian <https://translate.fedoraproject.org/projects/dnf5/"
 "dnf5-plugin-needs-restarting/ro/>\n"
 "Language: ro\n"
@@ -17,11 +18,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
 "20)) ? 1 : 2;\n"
-"X-Generator: Weblate 2026.12.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: needs_restarting.cpp:112
 msgid "Select the boot time source for the reboot hint"
-msgstr "Selectează sursa de timp de pornire pentru indicația de repornire"
+msgstr "Selectați sursa de timp de pornire pentru indicația de repornire"
 
 #: needs_restarting.cpp:251
 #, c++-format
@@ -43,5 +44,4 @@ msgstr ""
 #: needs_restarting.cpp:562
 msgid "Cannot determine the kernel boot time or clock tick rate."
 msgstr ""
-"Nu se poate determina timpul de pornire al nucleului sau frecvența tic-"
-"tacului ceasului."
+"Nu se poate determina timpul de pornire al nucleului sau frecvența ceasului."
