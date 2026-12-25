@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-15 13:34+0000\n"
-"PO-Revision-Date: 2026-12-24 16:15+0000\n"
-"Last-Translator: Petru Rebeja <petru@rebeja.eu>\n"
+"PO-Revision-Date: 2026-12-25 01:10+0000\n"
+"Last-Translator: Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>\n"
 "Language-Team: Romanian <https://translate.fedoraproject.org/projects/dnf5/"
 "dnf5-plugin-automatic/ro/>\n"
 "Language: ro\n"
@@ -145,7 +145,7 @@ msgstr "[{}] dnf5-automatic: {}"
 #: emitters.cpp:188
 #, c++-format
 msgid "Mail command terminated by signal {}"
-msgstr "Comanda „mail” a fost oprită de semnalul {}"
+msgstr "Comanda „mail” a fost terminată de semnalul {}"
 
 #: emitters.cpp:191
 #, c++-format
